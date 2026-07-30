@@ -1,0 +1,2900 @@
+[
+  {
+    "sensor": "AR0521",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "Global & Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.04",
+    "camera_count": 14,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S; Dragonfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-50Y2C; 灰点/FLIR:BFS-PGE-50Y2M; 灰点/FLIR:DR-U3-50Y2C-B1; 灰点/FLIR:DR-U3-50Y2C-B3; 灰点/FLIR:DR-U3-50Y2C-C1-CS; 灰点/FLIR:DR-U3-50Y2C-C1-S; 灰点/FLIR:DR-U3-50Y2C-C3-CS; 灰点/FLIR:DR-U3-50Y2C-C3-S; 灰点/FLIR:DR-U3-50Y2M-B1; 灰点/FLIR:DR-U3-50Y2M-B3; 灰点/FLIR:DR-U3-50Y2M-C1-CS; 灰点/FLIR:DR-U3-50Y2M-C1-S; 灰点/FLIR:DR-U3-50Y2M-C3-CS; 灰点/FLIR:DR-U3-50Y2M-C3-S",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-50Y2C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-50Y2C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-50Y2M",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-50Y2M&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50Y2C-B1",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 49.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50Y2C-B1&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50Y2C-B3",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 49.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50Y2C-B3&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50Y2C-C1-CS",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 49.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50Y2C-C1-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50Y2C-C1-S",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 49.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50Y2C-C1-S&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50Y2C-C3-CS",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 49.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50Y2C-C3-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50Y2C-C3-S",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 49.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50Y2C-C3-S&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50Y2M-B1",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 49.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50Y2M-B1&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50Y2M-B3",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 49.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50Y2M-B3&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50Y2M-C1-CS",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 49.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50Y2M-C1-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50Y2M-C1-S",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 49.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50Y2M-C1-S&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50Y2M-C3-CS",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 49.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50Y2M-C3-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50Y2M-C3-S",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 49.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50Y2M-C3-S&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX568",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 12,
+    "brands": "灰点/FLIR",
+    "series": "Dragonfly S",
+    "camera_models": "灰点/FLIR:DR-U3-50S4C-B1; 灰点/FLIR:DR-U3-50S4C-B3; 灰点/FLIR:DR-U3-50S4C-C1-C; 灰点/FLIR:DR-U3-50S4C-C1-S; 灰点/FLIR:DR-U3-50S4C-C3-C; 灰点/FLIR:DR-U3-50S4C-C3-S; 灰点/FLIR:DR-U3-50S4M-B1; 灰点/FLIR:DR-U3-50S4M-B3; 灰点/FLIR:DR-U3-50S4M-C1-C; 灰点/FLIR:DR-U3-50S4M-C1-S; 灰点/FLIR:DR-U3-50S4M-C3-C; 灰点/FLIR:DR-U3-50S4M-C3-S",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50S4C-B1",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50S4C-B1&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50S4C-B3",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50S4C-B3&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50S4C-C1-C",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50S4C-C1-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50S4C-C1-S",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50S4C-C1-S&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50S4C-C3-C",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50S4C-C3-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50S4C-C3-S",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50S4C-C3-S&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50S4M-B1",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50S4M-B1&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50S4M-B3",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50S4M-B3&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50S4M-C1-C",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50S4M-C1-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50S4M-C1-S",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50S4M-C1-S&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50S4M-C3-C",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50S4M-C3-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "DR-U3-50S4M-C3-S",
+        "series": "Dragonfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/dragonfly-s-usb3/?model=DR-U3-50S4M-C3-S&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 10,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S; Forge",
+    "camera_models": "灰点/FLIR:BFS-GE-50S5C-BD2; 灰点/FLIR:BFS-GE-50S5M-BD2; 灰点/FLIR:BFS-PGE-50S5C-C; 灰点/FLIR:BFS-PGE-50S5M-C; 灰点/FLIR:BFS-U3-50S5C-BD2; 灰点/FLIR:BFS-U3-50S5C-C; 灰点/FLIR:BFS-U3-50S5M-BD2; 灰点/FLIR:BFS-U3-50S5M-C; 灰点/FLIR:FG-PGE-50S5C-C-IP; 灰点/FLIR:FG-PGE-50S5M-C-IP",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-GE-50S5C-BD2",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-GE-50S5C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-GE-50S5M-BD2",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-GE-50S5M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-50S5C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-50S5C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-50S5M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-50S5M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-50S5C-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-50S5C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-50S5C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-50S5C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-50S5M-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-50S5M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-50S5M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-50S5M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-PGE-50S5C-C-IP",
+        "series": "Forge",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-1gige-ip67/?model=FG-PGE-50S5C-C-IP&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-PGE-50S5M-C-IP",
+        "series": "Forge",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-1gige-ip67/?model=FG-PGE-50S5M-C-IP&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX547",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 10,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S; Forge",
+    "camera_models": "灰点/FLIR:BFS-PGE-50S4C-C; 灰点/FLIR:BFS-PGE-50S4M-C; 灰点/FLIR:BFS-U3-50S4C-BD2; 灰点/FLIR:BFS-U3-50S4C-C; 灰点/FLIR:BFS-U3-50S4C-CS; 灰点/FLIR:BFS-U3-50S4M-BD2; 灰点/FLIR:BFS-U3-50S4M-C; 灰点/FLIR:BFS-U3-50S4M-CS; 灰点/FLIR:FG-P5G-50S4C-C; 灰点/FLIR:FG-P5G-50S4M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-50S4C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-50S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-50S4M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-50S4M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-50S4C-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 73.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-50S4C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-50S4C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-50S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-50S4C-CS",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-50S4C-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-50S4M-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 73.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-50S4M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-50S4M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-50S4M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-50S4M-CS",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-50S4M-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-P5G-50S4C-C",
+        "series": "Forge",
+        "interface": "5 GigE",
+        "fps": 122.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-5gige/?model=FG-P5G-50S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-P5G-50S4M-C",
+        "series": "Forge",
+        "interface": "5 GigE",
+        "fps": 122.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-5gige/?model=FG-P5G-50S4M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.85",
+    "camera_count": 8,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-GE-88S6C-BD2; 灰点/FLIR:BFS-GE-88S6M-BD2; 灰点/FLIR:BFS-PGE-88S6C-C; 灰点/FLIR:BFS-PGE-88S6M-C; 灰点/FLIR:BFS-U3-88S6C-BD2; 灰点/FLIR:BFS-U3-88S6C-C; 灰点/FLIR:BFS-U3-88S6M-BD2; 灰点/FLIR:BFS-U3-88S6M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-GE-88S6C-BD2",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 8.85,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-GE-88S6C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-GE-88S6M-BD2",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-GE-88S6M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-88S6C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 13.9,
+        "color": "Color",
+        "mp": 8.85,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-88S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-88S6M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 13.9,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-88S6M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-88S6C-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 8.85,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-88S6C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-88S6C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 8.85,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-88S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-88S6M-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-88S6M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-88S6M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-88S6M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.56",
+    "camera_count": 8,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-GE-16S2C-BD2; 灰点/FLIR:BFS-GE-16S2M-BD2; 灰点/FLIR:BFS-PGE-16S2C-CS; 灰点/FLIR:BFS-PGE-16S2M-CS; 灰点/FLIR:BFS-U3-16S2C-BD2; 灰点/FLIR:BFS-U3-16S2C-CS; 灰点/FLIR:BFS-U3-16S2M-BD2; 灰点/FLIR:BFS-U3-16S2M-CS",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-GE-16S2C-BD2",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 78.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-GE-16S2C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-GE-16S2M-BD2",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 78.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-GE-16S2M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-16S2C-CS",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 78.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-16S2C-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-16S2M-CS",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 78.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-16S2M-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-16S2C-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 226.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-16S2C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-16S2C-CS",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 226.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-16S2C-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-16S2M-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 226.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-16S2M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-16S2M-CS",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 226.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-16S2M-CS&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.29",
+    "camera_count": 8,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-GE-122S6C-BD2; 灰点/FLIR:BFS-GE-122S6M-BD2; 灰点/FLIR:BFS-PGE-122S6C-C; 灰点/FLIR:BFS-PGE-122S6M-C; 灰点/FLIR:BFS-U3-122S6C-BD2; 灰点/FLIR:BFS-U3-122S6C-C; 灰点/FLIR:BFS-U3-122S6M-BD2; 灰点/FLIR:BFS-U3-122S6M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-GE-122S6C-BD2",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-GE-122S6C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-GE-122S6M-BD2",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-GE-122S6M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-122S6C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-122S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-122S6M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-122S6M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-122S6C-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-122S6C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-122S6C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-122S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-122S6M-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-122S6M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-122S6M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-122S6M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX545",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.29",
+    "camera_count": 8,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S; Forge",
+    "camera_models": "灰点/FLIR:BFS-PGE-120S6C-C; 灰点/FLIR:BFS-PGE-120S6M-C; 灰点/FLIR:BFS-U3-120S6C-BD2; 灰点/FLIR:BFS-U3-120S6C-C; 灰点/FLIR:BFS-U3-120S6M-BD2; 灰点/FLIR:BFS-U3-120S6M-C; 灰点/FLIR:FG-P5G-120S6C-C; 灰点/FLIR:FG-P5G-120S6M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-120S6C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-120S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-120S6M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-120S6M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-120S6C-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-120S6C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-120S6C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-120S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-120S6M-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-120S6M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-120S6M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-120S6M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-P5G-120S6C-C",
+        "series": "Forge",
+        "interface": "5 GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-5gige/?model=FG-P5G-120S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-P5G-120S6M-C",
+        "series": "Forge",
+        "interface": "5 GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-5gige/?model=FG-P5G-120S6M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "Global & Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "19.96",
+    "camera_count": 6,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-200S6C-C; 灰点/FLIR:BFS-PGE-200S6M-C; 灰点/FLIR:BFS-U3-200S6C-BD2; 灰点/FLIR:BFS-U3-200S6C-C; 灰点/FLIR:BFS-U3-200S6M-BD2; 灰点/FLIR:BFS-U3-200S6M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-200S6C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 6.1,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-200S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-200S6M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 6.1,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-200S6M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-200S6C-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 17.0,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-200S6C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-200S6C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-200S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-200S6M-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 17.0,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-200S6M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-200S6M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-200S6M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 6,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S; Oryx",
+    "camera_models": "灰点/FLIR:BFS-U3-51S5C-BD2; 灰点/FLIR:BFS-U3-51S5C-C; 灰点/FLIR:BFS-U3-51S5M-BD2; 灰点/FLIR:BFS-U3-51S5M-C; 灰点/FLIR:ORX-10GS-51S5C-C; 灰点/FLIR:ORX-10GS-51S5M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-51S5C-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 73.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-51S5C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-51S5C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-51S5C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-51S5M-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 73.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-51S5M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-51S5M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-51S5M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10GS-51S5C-C",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 162.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10GS-51S5C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10GS-51S5M-C",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 162.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10GS-51S5M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.15",
+    "camera_count": 6,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S; Oryx",
+    "camera_models": "灰点/FLIR:BFS-U3-32S4C-BD2; 灰点/FLIR:BFS-U3-32S4C-C; 灰点/FLIR:BFS-U3-32S4M-BD2; 灰点/FLIR:BFS-U3-32S4M-C; 灰点/FLIR:ORX-10GS-32S4C-C; 灰点/FLIR:ORX-10GS-32S4M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-32S4C-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 118.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-32S4C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-32S4C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 118.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-32S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-32S4M-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 118.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-32S4M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-32S4M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 118.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-32S4M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10GS-32S4C-C",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 216.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10GS-32S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10GS-32S4M-C",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 216.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10GS-32S4M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.15",
+    "camera_count": 6,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-31S4C-C; 灰点/FLIR:BFS-PGE-31S4M-C; 灰点/FLIR:BFS-U3-31S4C-BD2; 灰点/FLIR:BFS-U3-31S4C-C; 灰点/FLIR:BFS-U3-31S4M-BD2; 灰点/FLIR:BFS-U3-31S4M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-31S4C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-31S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-31S4M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-31S4M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-31S4C-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-31S4C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-31S4C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-31S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-31S4M-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-31S4M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-31S4M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-31S4M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX287",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 6.9,
+    "res_w": 720,
+    "res_h": 540,
+    "res_text": "720x540",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.39",
+    "camera_count": 6,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-04S2C-CS; 灰点/FLIR:BFS-PGE-04S2M-CS; 灰点/FLIR:BFS-U3-04S2C-C; 灰点/FLIR:BFS-U3-04S2C-CS; 灰点/FLIR:BFS-U3-04S2M-C; 灰点/FLIR:BFS-U3-04S2M-CS",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-04S2C-CS",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 291.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-04S2C-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-04S2M-CS",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 291.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-04S2M-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-04S2C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 522.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-04S2C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-04S2C-CS",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 522.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-04S2C-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-04S2M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 522.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-04S2M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-04S2M-CS",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 522.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-04S2M-CS&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX296",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.56",
+    "camera_count": 6,
+    "brands": "灰点/FLIR",
+    "series": "Firefly S",
+    "camera_models": "灰点/FLIR:FFY-U3-16S2C-C; 灰点/FLIR:FFY-U3-16S2C-CS; 灰点/FLIR:FFY-U3-16S2C-S; 灰点/FLIR:FFY-U3-16S2M-C; 灰点/FLIR:FFY-U3-16S2M-CS; 灰点/FLIR:FFY-U3-16S2M-S",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "FFY-U3-16S2C-C",
+        "series": "Firefly S",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/firefly-s/?model=FFY-U3-16S2C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FFY-U3-16S2C-CS",
+        "series": "Firefly S",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/firefly-s/?model=FFY-U3-16S2C-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FFY-U3-16S2C-S",
+        "series": "Firefly S",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/firefly-s/?model=FFY-U3-16S2C-S&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FFY-U3-16S2M-C",
+        "series": "Firefly S",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/firefly-s/?model=FFY-U3-16S2M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FFY-U3-16S2M-CS",
+        "series": "Firefly S",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/firefly-s/?model=FFY-U3-16S2M-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FFY-U3-16S2M-S",
+        "series": "Firefly S",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.teledynevisionsolutions.com/products/firefly-s/?model=FFY-U3-16S2M-S&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX297",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 6.9,
+    "res_w": 750,
+    "res_h": 540,
+    "res_text": "750x540",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.41",
+    "camera_count": 6,
+    "brands": "灰点/FLIR",
+    "series": "Firefly S",
+    "camera_models": "灰点/FLIR:FFY-U3-04S2C-C; 灰点/FLIR:FFY-U3-04S2C-CS; 灰点/FLIR:FFY-U3-04S2C-S; 灰点/FLIR:FFY-U3-04S2M-C; 灰点/FLIR:FFY-U3-04S2M-CS; 灰点/FLIR:FFY-U3-04S2M-S",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "FFY-U3-04S2C-C",
+        "series": "Firefly S",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 0.41,
+        "url": "https://www.teledynevisionsolutions.com/products/firefly-s/?model=FFY-U3-04S2C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FFY-U3-04S2C-CS",
+        "series": "Firefly S",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 0.41,
+        "url": "https://www.teledynevisionsolutions.com/products/firefly-s/?model=FFY-U3-04S2C-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FFY-U3-04S2C-S",
+        "series": "Firefly S",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 0.41,
+        "url": "https://www.teledynevisionsolutions.com/products/firefly-s/?model=FFY-U3-04S2C-S&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FFY-U3-04S2M-C",
+        "series": "Firefly S",
+        "interface": "USB3",
+        "fps": 121.0,
+        "color": "Mono",
+        "mp": 0.41,
+        "url": "https://www.teledynevisionsolutions.com/products/firefly-s/?model=FFY-U3-04S2M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FFY-U3-04S2M-CS",
+        "series": "Firefly S",
+        "interface": "USB3",
+        "fps": 121.0,
+        "color": "Mono",
+        "mp": 0.41,
+        "url": "https://www.teledynevisionsolutions.com/products/firefly-s/?model=FFY-U3-04S2M-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FFY-U3-04S2M-S",
+        "series": "Firefly S",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 0.41,
+        "url": "https://www.teledynevisionsolutions.com/products/firefly-s/?model=FFY-U3-04S2M-S&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5320,
+    "res_h": 4600,
+    "res_text": "5320x4600",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.47",
+    "camera_count": 6,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S; Forge",
+    "camera_models": "灰点/FLIR:BFS-PGE-244S8C-C; 灰点/FLIR:BFS-PGE-244S8M-C; 灰点/FLIR:BFS-U3-244S8C-C; 灰点/FLIR:BFS-U3-244S8M-C; 灰点/FLIR:FG-P5G-244S8C-C; 灰点/FLIR:FG-P5G-244S8M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-244S8C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 5.0,
+        "color": "Color",
+        "mp": 24.47,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-244S8C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-244S8M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 5.0,
+        "color": "Mono",
+        "mp": 24.47,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-244S8M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-244S8C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 24.47,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-244S8C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-244S8M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 24.47,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-244S8M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-P5G-244S8C-C",
+        "series": "Forge",
+        "interface": "5 GigE",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 24.47,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-5gige/?model=FG-P5G-244S8C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-P5G-244S8M-C",
+        "series": "Forge",
+        "interface": "5 GigE",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 24.47,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-5gige/?model=FG-P5G-244S8M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX542",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 5320,
+    "res_h": 3032,
+    "res_text": "5320x3032",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.13",
+    "camera_count": 6,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S; Forge",
+    "camera_models": "灰点/FLIR:BFS-PGE-161S7C-C; 灰点/FLIR:BFS-PGE-161S7M-C; 灰点/FLIR:BFS-U3-161S7C-C; 灰点/FLIR:BFS-U3-161S7M-C; 灰点/FLIR:FG-P5G-161S7C-C; 灰点/FLIR:FG-P5G-161S7M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-161S7C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 7.0,
+        "color": "Color",
+        "mp": 16.13,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-161S7C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-161S7M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 7.0,
+        "color": "Mono",
+        "mp": 16.13,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-161S7M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-161S7C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 16.13,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-161S7C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-161S7M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 16.13,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-161S7M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-P5G-161S7C-C",
+        "series": "Forge",
+        "interface": "5 GigE",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 16.13,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-5gige/?model=FG-P5G-161S7C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-P5G-161S7M-C",
+        "series": "Forge",
+        "interface": "5 GigE",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 16.13,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-5gige/?model=FG-P5G-161S7M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.4,
+    "res_w": 3072,
+    "res_h": 2048,
+    "res_text": "3072x2048",
+    "shutter_variants": "Global & Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.29",
+    "camera_count": 5,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-63S4C-C; 灰点/FLIR:BFS-PGE-63S4M-C; 灰点/FLIR:BFS-U3-63S4C-C; 灰点/FLIR:BFS-U3-63S4C-CS; 灰点/FLIR:BFS-U3-63S4M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-63S4C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-63S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-63S4M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 6.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-63S4M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-63S4C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 59.6,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-63S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-63S4C-CS",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 59.6,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-63S4C-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-63S4M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 59.6,
+        "color": "Mono",
+        "mp": 6.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-63S4M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 1.85,
+    "res_w": 4000,
+    "res_h": 3000,
+    "res_text": "4000x3000",
+    "shutter_variants": "Global & Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 5,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-120S4C-CS; 灰点/FLIR:BFS-PGE-120S4M-C; 灰点/FLIR:BFS-PGE-120S4M-CS; 灰点/FLIR:BFS-U3-120S4C-CS; 灰点/FLIR:BFS-U3-120S4M-CS",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-120S4C-CS",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-120S4C-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-120S4M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-120S4M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-120S4M-CS",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-120S4M-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-120S4C-CS",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-120S4C-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-120S4M-CS",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-120S4M-CS&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX392",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.3\"",
+    "pixel_um": 3.45,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 5,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-23S3C-C; 灰点/FLIR:BFS-PGE-23S3C-CS; 灰点/FLIR:BFS-PGE-23S3M-C; 灰点/FLIR:BFS-U3-23S3C-C; 灰点/FLIR:BFS-U3-23S3M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-23S3C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 53.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-23S3C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-23S3C-CS",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 53.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-23S3C-CS&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-23S3M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 53.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-23S3M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-23S3C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 163.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-23S3C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-23S3M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 163.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-23S3M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 4,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-23S6C-C; 灰点/FLIR:BFS-PGE-23S6M-C; 灰点/FLIR:BFS-U3-23S6C-C; 灰点/FLIR:BFS-U3-23S6M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-23S6C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-23S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-23S6M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-23S6M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-23S6C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-23S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-23S6M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-23S6M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.29",
+    "camera_count": 4,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S; Oryx",
+    "camera_models": "灰点/FLIR:BFS-U3-123S6C-C; 灰点/FLIR:BFS-U3-123S6M-C; 灰点/FLIR:ORX-10GS-123S6C-C; 灰点/FLIR:ORX-10GS-123S6M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-123S6C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-123S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-123S6M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-123S6M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10GS-123S6C-C",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 68.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10GS-123S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10GS-123S6M-C",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 68.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10GS-123S6M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX255",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.85",
+    "camera_count": 4,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S; Oryx",
+    "camera_models": "灰点/FLIR:BFS-U3-89S6C-C; 灰点/FLIR:BFS-U3-89S6M-C; 灰点/FLIR:ORX-10GS-89S6C-C; 灰点/FLIR:ORX-10GS-89S6M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-89S6C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 42.0,
+        "color": "Color",
+        "mp": 8.85,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-89S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-89S6M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 42.0,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-89S6M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10GS-89S6C-C",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 93.0,
+        "color": "Color",
+        "mp": 8.85,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10GS-89S6C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10GS-89S6M-C",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 93.0,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10GS-89S6M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX421",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.5,
+    "res_w": 1936,
+    "res_h": 1464,
+    "res_text": "1936x1464",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.83",
+    "camera_count": 4,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-U3-28S5C-BD2; 灰点/FLIR:BFS-U3-28S5C-C; 灰点/FLIR:BFS-U3-28S5M-BD2; 灰点/FLIR:BFS-U3-28S5M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-28S5C-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 130.0,
+        "color": "Color",
+        "mp": 2.83,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-28S5C-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-28S5C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 130.0,
+        "color": "Color",
+        "mp": 2.83,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-28S5C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-28S5M-BD2",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 130.0,
+        "color": "Mono",
+        "mp": 2.83,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-board-level/?model=BFS-U3-28S5M-BD2&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-28S5M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 130.0,
+        "color": "Mono",
+        "mp": 2.83,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-28S5M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX428",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 4.5,
+    "res_w": 3208,
+    "res_h": 2200,
+    "res_text": "3208x2200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "7.06",
+    "camera_count": 4,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-70S7C-C; 灰点/FLIR:BFS-PGE-70S7M-C; 灰点/FLIR:BFS-U3-70S7C-C; 灰点/FLIR:BFS-U3-70S7M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-70S7C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 17.4,
+        "color": "Color",
+        "mp": 7.06,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-70S7C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-70S7M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 17.4,
+        "color": "Mono",
+        "mp": 7.06,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-70S7M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-70S7C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 51.0,
+        "color": "Color",
+        "mp": 7.06,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-70S7C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-70S7M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 51.0,
+        "color": "Mono",
+        "mp": 7.06,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-70S7M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX429",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.5,
+    "res_w": 1936,
+    "res_h": 1464,
+    "res_text": "1936x1464",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.83",
+    "camera_count": 4,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-27S5C-C; 灰点/FLIR:BFS-PGE-27S5M-C; 灰点/FLIR:BFS-U3-27S5C-C; 灰点/FLIR:BFS-U3-27S5M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-27S5C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 43.0,
+        "color": "Color",
+        "mp": 2.83,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-27S5C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-27S5M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 43.0,
+        "color": "Mono",
+        "mp": 2.83,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-27S5M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-27S5C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 95.0,
+        "color": "Color",
+        "mp": 2.83,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-27S5C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-27S5M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 95.0,
+        "color": "Mono",
+        "mp": 2.83,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-27S5M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX430",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 4.5,
+    "res_w": 1616,
+    "res_h": 1240,
+    "res_text": "1616x1240",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 4,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-19S4C-C; 灰点/FLIR:BFS-PGE-19S4M-C; 灰点/FLIR:BFS-U3-19S4C-C; 灰点/FLIR:BFS-U3-19S4M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-19S4C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-19S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-19S4M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-19S4M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-19S4C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 131.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-19S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-19S4M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 131.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-19S4M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX432",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 9.0,
+    "res_w": 1600,
+    "res_h": 1100,
+    "res_text": "1600x1100",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.76",
+    "camera_count": 4,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-16S7C-C; 灰点/FLIR:BFS-PGE-16S7M-C; 灰点/FLIR:BFS-U3-16S7C-C; 灰点/FLIR:BFS-U3-16S7M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-16S7C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 69.0,
+        "color": "Color",
+        "mp": 1.76,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-16S7C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-16S7M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 69.0,
+        "color": "Mono",
+        "mp": 1.76,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-16S7M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-16S7C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 97.0,
+        "color": "Color",
+        "mp": 1.76,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-16S7C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-16S7M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 97.0,
+        "color": "Mono",
+        "mp": 1.76,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-16S7M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX541",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4504,
+    "res_h": 4504,
+    "res_text": "4504x4504",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.29",
+    "camera_count": 4,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-200S7C-C; 灰点/FLIR:BFS-PGE-200S7M-C; 灰点/FLIR:BFS-U3-200S7C-C; 灰点/FLIR:BFS-U3-200S7M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-200S7C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 20.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-200S7C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-200S7M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 20.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-200S7M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-200S7C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 20.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-200S7C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-200S7M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 20.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-200S7M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX546",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.74,
+    "res_w": 2840,
+    "res_h": 2840,
+    "res_text": "2840x2840",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.07",
+    "camera_count": 4,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-80S5C-C; 灰点/FLIR:BFS-PGE-80S5M-C; 灰点/FLIR:BFS-U3-80S5C-C; 灰点/FLIR:BFS-U3-80S5M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-80S5C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 8.07,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-80S5C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-80S5M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 8.07,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-80S5M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-80S5C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Color",
+        "mp": 8.07,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-80S5C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-80S5M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Mono",
+        "mp": 8.07,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-80S5M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "Python 1300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.31",
+    "camera_count": 4,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-13Y3C-C; 灰点/FLIR:BFS-PGE-13Y3M-C; 灰点/FLIR:BFS-U3-13Y3C-C; 灰点/FLIR:BFS-U3-13Y3M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-13Y3C-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 85.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-13Y3C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-13Y3M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 85.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-13Y3M-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-13Y3C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 170.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-13Y3C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-13Y3M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 170.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-13Y3M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250MYR",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Polarized",
+    "mp_variants": "5.01",
+    "camera_count": 2,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-51S5PC-C; 灰点/FLIR:BFS-U3-51S5PC-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-51S5PC-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 24.0,
+        "color": "Polarized",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-51S5PC-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-51S5PC-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Polarized",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-51S5PC-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250MZR",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Polarized",
+    "mp_variants": "5.01",
+    "camera_count": 2,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-51S5P-C; 灰点/FLIR:BFS-U3-51S5P-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-51S5P-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 24.0,
+        "color": "Polarized",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-51S5P-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-51S5P-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Polarized",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-51S5P-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX342",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "APS-C",
+    "pixel_um": 3.45,
+    "res_w": 6464,
+    "res_h": 4852,
+    "res_text": "6464x4852",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "31.36",
+    "camera_count": 2,
+    "brands": "灰点/FLIR",
+    "series": "Oryx",
+    "camera_models": "灰点/FLIR:ORX-10G-310S9C; 灰点/FLIR:ORX-10G-310S9M",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10G-310S9C",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 26.0,
+        "color": "Color",
+        "mp": 31.36,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10G-310S9C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10G-310S9M",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 26.0,
+        "color": "Mono",
+        "mp": 31.36,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10G-310S9M&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX420",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 4.5,
+    "res_w": 3208,
+    "res_h": 2200,
+    "res_text": "3208x2200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "7.06",
+    "camera_count": 2,
+    "brands": "灰点/FLIR",
+    "series": "Oryx",
+    "camera_models": "灰点/FLIR:ORX-10G-71S7C-C; 灰点/FLIR:ORX-10G-71S7M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10G-71S7C-C",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 112.0,
+        "color": "Color",
+        "mp": 7.06,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10G-71S7C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10G-71S7M-C",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 112.0,
+        "color": "Mono",
+        "mp": 7.06,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10G-71S7M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX422",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 4.5,
+    "res_w": 1616,
+    "res_h": 1240,
+    "res_text": "1616x1240",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-U3-20S4C-C; 灰点/FLIR:BFS-U3-20S4M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-20S4C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 175.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-20S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-20S4M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 175.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-20S4M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX425",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 9.0,
+    "res_w": 1600,
+    "res_h": 1100,
+    "res_text": "1600x1100",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.76",
+    "camera_count": 2,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-U3-17S7C-C; 灰点/FLIR:BFS-U3-17S7M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-17S7C-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 196.0,
+        "color": "Color",
+        "mp": 1.76,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-17S7C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-U3-17S7M-C",
+        "series": "Blackfly S",
+        "interface": "USB3",
+        "fps": 196.0,
+        "color": "Mono",
+        "mp": 1.76,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-17S7M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX530",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5320,
+    "res_h": 4600,
+    "res_text": "5320x4600",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.47",
+    "camera_count": 2,
+    "brands": "灰点/FLIR",
+    "series": "Oryx",
+    "camera_models": "灰点/FLIR:ORX-10G-245S8C; 灰点/FLIR:ORX-10G-245S8M",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10G-245S8C",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 44.0,
+        "color": "Color",
+        "mp": 24.47,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10G-245S8C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "ORX-10G-245S8M",
+        "series": "Oryx",
+        "interface": "10 GigE",
+        "fps": 44.0,
+        "color": "Mono",
+        "mp": 24.47,
+        "url": "https://www.teledynevisionsolutions.com/products/oryx-10gige/?model=ORX-10G-245S8M&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX537",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 2,
+    "brands": "灰点/FLIR",
+    "series": "Forge",
+    "camera_models": "灰点/FLIR:FG-P5G-51S4C-C; 灰点/FLIR:FG-P5G-51S4M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-P5G-51S4C-C",
+        "series": "Forge",
+        "interface": "5 GigE",
+        "fps": 122.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-5gige/?model=FG-P5G-51S4C-C&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-P5G-51S4M-C",
+        "series": "Forge",
+        "interface": "5 GigE",
+        "fps": 122.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-5gige/?model=FG-P5G-51S4M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253MZR",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Polarized",
+    "mp_variants": "12.29",
+    "camera_count": 1,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-123S6P-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-123S6P-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 10.0,
+        "color": "Polarized",
+        "mp": 12.29,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-123S6P-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX990",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 5.0,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "1.31",
+    "camera_count": 1,
+    "brands": "灰点/FLIR",
+    "series": "Forge",
+    "camera_models": "灰点/FLIR:FG-PGE-13S3S-U-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "FG-PGE-13S3S-U-C",
+        "series": "Forge",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.teledynevisionsolutions.com/products/forge-1gige-swir/?model=FG-PGE-13S3S-U-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "Python 1300 P1",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "1.31",
+    "camera_count": 1,
+    "brands": "灰点/FLIR",
+    "series": "Blackfly S",
+    "camera_models": "灰点/FLIR:BFS-PGE-14Y3M-C",
+    "sources": "teledynevisionsolutions.com/modelselector+product",
+    "cameras": [
+      {
+        "brand": "灰点/FLIR",
+        "model": "BFS-PGE-14Y3M-C",
+        "series": "Blackfly S",
+        "interface": "1 GigE",
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-14Y3M-C&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  }
+]

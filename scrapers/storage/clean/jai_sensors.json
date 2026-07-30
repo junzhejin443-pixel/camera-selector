@@ -1,0 +1,2143 @@
+[
+  {
+    "sensor": "Lince5M",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": null,
+    "pixel_um": 5.0,
+    "res_w": 2560,
+    "res_h": 2048,
+    "res_text": "2560x2048",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 16,
+    "brands": "JAI",
+    "series": "GO; SP",
+    "camera_models": "JAI:GO-5000M-PGE; JAI:GO-5000M-PGE-1; JAI:GO-5000M-PGE-UV-1; JAI:GO-5000M-PMCL; JAI:GO-5000M-PMCL-1; JAI:GO-5000M-PMCL-UV-1; JAI:GO-5000M-USB; JAI:GO-5000M-USB-UV; JAI:SP-5000C-CXP2; JAI:SP-5000C-CXP4; JAI:SP-5000C-PMCL; JAI:SP-5000C-USB; JAI:SP-5000M-CXP2; JAI:SP-5000M-CXP4; JAI:SP-5000M-PMCL; JAI:SP-5000M-USB",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GO-5000M-PGE",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/go-5000m-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5000M-PGE-1",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/go-5000m-pge-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5000M-PGE-UV-1",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/go-5000m-pge-uv-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5000M-PMCL",
+        "series": "GO",
+        "interface": "CL",
+        "fps": 107.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/go-5000m-pmcl/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5000M-PMCL-1",
+        "series": "GO",
+        "interface": "CL",
+        "fps": 107.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/go-5000m-pmcl-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5000M-PMCL-UV-1",
+        "series": "GO",
+        "interface": "CL",
+        "fps": 107.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/go-5000m-pmcl-uv-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5000M-USB",
+        "series": "GO",
+        "interface": "USB3",
+        "fps": 62.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/go-5000m-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5000M-USB-UV",
+        "series": "GO",
+        "interface": "USB3",
+        "fps": 62.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/go-5000m-usb-uv/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-5000C-CXP2",
+        "series": "SP",
+        "interface": "CXP2",
+        "fps": 211.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/sp-5000c-cxp2/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-5000C-CXP4",
+        "series": "SP",
+        "interface": "CXP4",
+        "fps": 253.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/sp-5000c-cxp4/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-5000C-PMCL",
+        "series": "SP",
+        "interface": "CL",
+        "fps": 137.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/sp-5000c-pmcl/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-5000C-USB",
+        "series": "SP",
+        "interface": "USB3",
+        "fps": 62.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/sp-5000c-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-5000M-CXP2",
+        "series": "SP",
+        "interface": "CXP2",
+        "fps": 211.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/sp-5000m-cxp2/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-5000M-CXP4",
+        "series": "SP",
+        "interface": "CXP4",
+        "fps": 253.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/sp-5000m-cxp4/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-5000M-PMCL",
+        "series": "SP",
+        "interface": "CL",
+        "fps": 137.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/sp-5000m-pmcl/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-5000M-USB",
+        "series": "SP",
+        "interface": "USB3",
+        "fps": 62.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/sp-5000m-usb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0; 5.1",
+    "camera_count": 12,
+    "brands": "JAI",
+    "series": "GO; GOX",
+    "camera_models": "JAI:GO-5101C-PGE; JAI:GO-5101C-PGE-1; JAI:GO-5101C-PMCL; JAI:GO-5101C-PMCL-1; JAI:GO-5101M-PGE; JAI:GO-5101M-PGE-1; JAI:GO-5101M-PMCL; JAI:GO-5101M-PMCL-1; JAI:GOX-5103C-PGE; JAI:GOX-5103C-USB; JAI:GOX-5103M-PGE; JAI:GOX-5103M-USB",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GO-5101C-PGE",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5101c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5101C-PGE-1",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5101c-pge-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5101C-PMCL",
+        "series": "GO",
+        "interface": "CL",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5101c-pmcl/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5101C-PMCL-1",
+        "series": "GO",
+        "interface": "CL",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5101c-pmcl-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5101M-PGE",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5101m-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5101M-PGE-1",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5101m-pge-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5101M-PMCL",
+        "series": "GO",
+        "interface": "CL",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5101m-pmcl/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5101M-PMCL-1",
+        "series": "GO",
+        "interface": "CL",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5101m-pmcl-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-5103C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/gox-5103c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-5103C-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/gox-5103c-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-5103M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/gox-5103m-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-5103M-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/gox-5103m-usb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 5.86,
+    "res_w": 1936,
+    "res_h": 1216,
+    "res_text": "1936x1216",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.4",
+    "camera_count": 10,
+    "brands": "JAI",
+    "series": "GO",
+    "camera_models": "JAI:GO-2400C-PGE; JAI:GO-2400C-PGE-1; JAI:GO-2400C-PMCL; JAI:GO-2400C-PMCL-1; JAI:GO-2400C-USB; JAI:GO-2400M-PGE; JAI:GO-2400M-PGE-1; JAI:GO-2400M-PMCL; JAI:GO-2400M-PMCL-1; JAI:GO-2400M-USB",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GO-2400C-PGE",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "Color",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2400c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-2400C-PGE-1",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "Color",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2400c-pge-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-2400C-PMCL",
+        "series": "GO",
+        "interface": "CL",
+        "fps": 165.0,
+        "color": "Color",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2400c-pmcl/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-2400C-PMCL-1",
+        "series": "GO",
+        "interface": "CL",
+        "fps": 165.0,
+        "color": "Color",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2400c-pmcl-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-2400C-USB",
+        "series": "GO",
+        "interface": "USB3",
+        "fps": 159.0,
+        "color": "Color",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2400c-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-2400M-PGE",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "Mono",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2400m-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-2400M-PGE-1",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "Mono",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2400m-pge-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-2400M-PMCL",
+        "series": "GO",
+        "interface": "CL",
+        "fps": 165.0,
+        "color": "Mono",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2400m-pmcl/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-2400M-PMCL-1",
+        "series": "GO",
+        "interface": "CL",
+        "fps": 165.0,
+        "color": "Mono",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2400m-pmcl-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-2400M-USB",
+        "series": "GO",
+        "interface": "USB3",
+        "fps": 159.0,
+        "color": "Mono",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2400m-usb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2064,
+    "res_h": 1544,
+    "res_text": "2064x1544",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.2",
+    "camera_count": 9,
+    "brands": "JAI",
+    "series": "AP; GOX",
+    "camera_models": "JAI:AP-3200T-PGE; JAI:AP-3200T-PMCL; JAI:AP-3200T-USB; JAI:AP-3200T-USB-LS; JAI:AP-3200T-USB-LSX; JAI:GOX-3201C-PGE; JAI:GOX-3201C-USB; JAI:GOX-3201M-PGE; JAI:GOX-3201M-USB",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "AP-3200T-PGE",
+        "series": "AP",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/ap-3200t-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "AP-3200T-PMCL",
+        "series": "AP",
+        "interface": "CL",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/ap-3200t-pmcl/"
+      },
+      {
+        "brand": "JAI",
+        "model": "AP-3200T-USB",
+        "series": "AP",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/ap-3200t-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "AP-3200T-USB-LS",
+        "series": "AP",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/ap-3200t-usb-ls/"
+      },
+      {
+        "brand": "JAI",
+        "model": "AP-3200T-USB-LSX",
+        "series": "AP",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/ap-3200t-usb-lsx/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-3201C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/gox-3201c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-3201C-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/gox-3201c-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-3201M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/gox-3201m-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-3201M-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/gox-3201m-usb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0; 5.1",
+    "camera_count": 8,
+    "brands": "JAI",
+    "series": "GO; GOX",
+    "camera_models": "JAI:GO-5100C-PGE; JAI:GO-5100C-PGE-1; JAI:GO-5100C-USB; JAI:GO-5100M-PGE; JAI:GO-5100M-PGE-1; JAI:GO-5100M-USB; JAI:GOX-5102C-USB; JAI:GOX-5102M-USB",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GO-5100C-PGE",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5100c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5100C-PGE-1",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5100c-pge-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5100C-USB",
+        "series": "GO",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5100c-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5100M-PGE",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5100m-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5100M-PGE-1",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5100m-pge-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5100M-USB",
+        "series": "GO",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5100m-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-5102C-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/gox-5102c-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-5102M-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.jai.com/products/gox-5102m-usb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 1456,
+    "res_h": 1088,
+    "res_text": "1456x1088",
+    "shutter_variants": "",
+    "color_variants": "Color",
+    "mp_variants": "1.6",
+    "camera_count": 8,
+    "brands": "JAI",
+    "series": "AP; FS; FSFE",
+    "camera_models": "JAI:AP-1600T-PGE; JAI:AP-1600T-PMCL; JAI:AP-1600T-USB; JAI:AP-1600T-USB-LSX; JAI:FS-1600D-10GE; JAI:FS-1600T-10GE-NNM; JAI:FSFE-1600D-10GE; JAI:FSFE-1600T-10GE",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "AP-1600T-PGE",
+        "series": "AP",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.jai.com/products/ap-1600t-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "AP-1600T-PMCL",
+        "series": "AP",
+        "interface": "CL",
+        "fps": 126.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.jai.com/products/ap-1600t-pmcl/"
+      },
+      {
+        "brand": "JAI",
+        "model": "AP-1600T-USB",
+        "series": "AP",
+        "interface": "USB3",
+        "fps": 79.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.jai.com/products/ap-1600t-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "AP-1600T-USB-LSX",
+        "series": "AP",
+        "interface": "USB3",
+        "fps": 79.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.jai.com/products/ap-1600t-usb-lsx/"
+      },
+      {
+        "brand": "JAI",
+        "model": "FS-1600D-10GE",
+        "series": "FS",
+        "interface": "10GigE",
+        "fps": 226.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.jai.com/products/fs-1600d-10ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "FS-1600T-10GE-NNM",
+        "series": "FS",
+        "interface": "10GigE",
+        "fps": 213.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.jai.com/products/fs-1600t-10ge-nnm/"
+      },
+      {
+        "brand": "JAI",
+        "model": "FSFE-1600D-10GE",
+        "series": "FSFE",
+        "interface": "10GigE",
+        "fps": 226.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.jai.com/products/fsfe-1600d-10ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "FSFE-1600T-10GE",
+        "series": "FSFE",
+        "interface": "10GigE",
+        "fps": 213.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.jai.com/products/fsfe-1600t-10ge/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.3; 12.4",
+    "camera_count": 8,
+    "brands": "JAI",
+    "series": "GOX; SP",
+    "camera_models": "JAI:GOX-12401C-PGE; JAI:GOX-12401C-USB; JAI:GOX-12401M-PGE; JAI:GOX-12401M-USB; JAI:SP-12401C-PGE; JAI:SP-12401C-USB; JAI:SP-12401M-PGE; JAI:SP-12401M-USB",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GOX-12401C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.jai.com/products/gox-12401c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-12401C-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.jai.com/products/gox-12401c-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-12401M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.jai.com/products/gox-12401m-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-12401M-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.jai.com/products/gox-12401m-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-12401C-PGE",
+        "series": "SP",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.jai.com/products/sp-12401c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-12401C-USB",
+        "series": "SP",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.jai.com/products/sp-12401c-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-12401M-PGE",
+        "series": "SP",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.jai.com/products/sp-12401m-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-12401M-USB",
+        "series": "SP",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.jai.com/products/sp-12401m-usb/"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS 45000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.2,
+    "res_w": 8192,
+    "res_h": 5460,
+    "res_text": "8192x5460",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "45.0",
+    "camera_count": 8,
+    "brands": "JAI",
+    "series": "SP",
+    "camera_models": "JAI:SP-45000C-CXP4; JAI:SP-45000C-CXP4A; JAI:SP-45000M-CXP4; JAI:SP-45000M-CXP4A; JAI:SP-45001C-CXP2A; JAI:SP-45001C-CXP4; JAI:SP-45001M-CXP2A; JAI:SP-45001M-CXP4",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "SP-45000C-CXP4",
+        "series": "SP",
+        "interface": "CXP4",
+        "fps": 51.0,
+        "color": "Color",
+        "mp": 45.0,
+        "url": "https://www.jai.com/products/sp-45000c-cxp4/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-45000C-CXP4A",
+        "series": "SP",
+        "interface": "CXP4",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 45.0,
+        "url": "https://www.jai.com/products/sp-45000c-cxp4a/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-45000M-CXP4",
+        "series": "SP",
+        "interface": "CXP4",
+        "fps": 51.0,
+        "color": "Mono",
+        "mp": 45.0,
+        "url": "https://www.jai.com/products/sp-45000m-cxp4/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-45000M-CXP4A",
+        "series": "SP",
+        "interface": "CXP4",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 45.0,
+        "url": "https://www.jai.com/products/sp-45000m-cxp4a/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-45001C-CXP2A",
+        "series": "SP",
+        "interface": "CXP2",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 45.0,
+        "url": "https://www.jai.com/products/sp-45001c-cxp2a/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-45001C-CXP4",
+        "series": "SP",
+        "interface": "CXP4",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 45.0,
+        "url": "https://www.jai.com/products/sp-45001c-cxp4/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-45001M-CXP2A",
+        "series": "SP",
+        "interface": "CXP2",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 45.0,
+        "url": "https://www.jai.com/products/sp-45001m-cxp2a/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-45001M-CXP4",
+        "series": "SP",
+        "interface": "CXP4",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 45.0,
+        "url": "https://www.jai.com/products/sp-45001m-cxp4/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2064,
+    "res_h": 1544,
+    "res_text": "2064x1544",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.2",
+    "camera_count": 7,
+    "brands": "JAI",
+    "series": "AP; FS; FSFE; GOX",
+    "camera_models": "JAI:AP-3200T-10GE; JAI:FS-3200D-10GE; JAI:FS-3200T-10GE-NNC; JAI:FSFE-3200D-10GE; JAI:FSFE-3200T-10GE; JAI:GOX-3200C-USB; JAI:GOX-3200M-USB",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "AP-3200T-10GE",
+        "series": "AP",
+        "interface": "10GigE",
+        "fps": 106.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/ap-3200t-10ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "FS-3200D-10GE",
+        "series": "FS",
+        "interface": "10GigE",
+        "fps": 123.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/fs-3200d-10ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "FS-3200T-10GE-NNC",
+        "series": "FS",
+        "interface": "10GigE",
+        "fps": 107.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/fs-3200t-10ge-nnc/"
+      },
+      {
+        "brand": "JAI",
+        "model": "FSFE-3200D-10GE",
+        "series": "FSFE",
+        "interface": "10GigE",
+        "fps": 123.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/fsfe-3200d-10ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "FSFE-3200T-10GE",
+        "series": "FSFE",
+        "interface": "10GigE",
+        "fps": 107.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/fsfe-3200t-10ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-3200C-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 119.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/gox-3200c-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-3200M-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 119.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.jai.com/products/gox-3200m-usb/"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV20000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": null,
+    "pixel_um": 6.4,
+    "res_w": 5120,
+    "res_h": 3840,
+    "res_text": "5120x3840",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.0",
+    "camera_count": 6,
+    "brands": "JAI",
+    "series": "SP",
+    "camera_models": "JAI:SP-20000C-CXP2; JAI:SP-20000C-PMCL; JAI:SP-20000C-USB; JAI:SP-20000M-CXP2; JAI:SP-20000M-PMCL; JAI:SP-20000M-USB",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "SP-20000C-CXP2",
+        "series": "SP",
+        "interface": "CXP2",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.jai.com/products/sp-20000c-cxp2/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-20000C-PMCL",
+        "series": "SP",
+        "interface": "CL",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.jai.com/products/sp-20000c-pmcl/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-20000C-USB",
+        "series": "SP",
+        "interface": "USB3",
+        "fps": 16.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.jai.com/products/sp-20000c-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-20000M-CXP2",
+        "series": "SP",
+        "interface": "CXP2",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.jai.com/products/sp-20000m-cxp2/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-20000M-PMCL",
+        "series": "SP",
+        "interface": "CL",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.jai.com/products/sp-20000m-pmcl/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-20000M-USB",
+        "series": "SP",
+        "interface": "USB3",
+        "fps": 16.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.jai.com/products/sp-20000m-usb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 4608,
+    "res_text": "5328x4608",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.5",
+    "camera_count": 6,
+    "brands": "JAI",
+    "series": "GOX",
+    "camera_models": "JAI:GOX-24505C-5GE; JAI:GOX-24505C-CXP; JAI:GOX-24505C-PGE; JAI:GOX-24505M-5GE; JAI:GOX-24505M-CXP; JAI:GOX-24505M-PGE",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GOX-24505C-5GE",
+        "series": "GOX",
+        "interface": "5GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.jai.com/products/gox-24505c-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-24505C-CXP",
+        "series": "GOX",
+        "interface": "CXP1",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.jai.com/products/gox-24505c-cxp/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-24505C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.jai.com/products/gox-24505c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-24505M-5GE",
+        "series": "GOX",
+        "interface": "5GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.jai.com/products/gox-24505m-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-24505M-CXP",
+        "series": "GOX",
+        "interface": "CXP1",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.jai.com/products/gox-24505m-cxp/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-24505M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.jai.com/products/gox-24505m-pge/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX541",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 4512,
+    "res_h": 4512,
+    "res_text": "4512x4512",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.3",
+    "camera_count": 6,
+    "brands": "JAI",
+    "series": "GOX",
+    "camera_models": "JAI:GOX-20405C-5GE; JAI:GOX-20405C-CXP; JAI:GOX-20405C-PGE; JAI:GOX-20405M-5GE; JAI:GOX-20405M-CXP; JAI:GOX-20405M-PGE",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GOX-20405C-5GE",
+        "series": "GOX",
+        "interface": "5GigE",
+        "fps": 27.0,
+        "color": "Color",
+        "mp": 20.3,
+        "url": "https://www.jai.com/products/gox-20405c-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-20405C-CXP",
+        "series": "GOX",
+        "interface": "CXP1",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 20.3,
+        "url": "https://www.jai.com/products/gox-20405c-cxp/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-20405C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": "Color",
+        "mp": 20.3,
+        "url": "https://www.jai.com/products/gox-20405c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-20405M-5GE",
+        "series": "GOX",
+        "interface": "5GigE",
+        "fps": 27.0,
+        "color": "Mono",
+        "mp": 20.3,
+        "url": "https://www.jai.com/products/gox-20405m-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-20405M-CXP",
+        "series": "GOX",
+        "interface": "CXP1",
+        "fps": 29.0,
+        "color": "Mono",
+        "mp": 20.3,
+        "url": "https://www.jai.com/products/gox-20405m-cxp/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-20405M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": "Mono",
+        "mp": 20.3,
+        "url": "https://www.jai.com/products/gox-20405m-pge/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX542",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 3040,
+    "res_text": "5328x3040",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.2",
+    "camera_count": 6,
+    "brands": "JAI",
+    "series": "GOX",
+    "camera_models": "JAI:GOX-16205C-5GE; JAI:GOX-16205C-CXP; JAI:GOX-16205C-PGE; JAI:GOX-16205M-5GE; JAI:GOX-16205M-CXP; JAI:GOX-16205M-PGE",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GOX-16205C-5GE",
+        "series": "GOX",
+        "interface": "5GigE",
+        "fps": 33.0,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://www.jai.com/products/gox-16205c-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-16205C-CXP",
+        "series": "GOX",
+        "interface": "CXP1",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://www.jai.com/products/gox-16205c-cxp/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-16205C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://www.jai.com/products/gox-16205c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-16205M-5GE",
+        "series": "GOX",
+        "interface": "5GigE",
+        "fps": 33.0,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://www.jai.com/products/gox-16205m-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-16205M-CXP",
+        "series": "GOX",
+        "interface": "CXP1",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://www.jai.com/products/gox-16205m-cxp/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-16205M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://www.jai.com/products/gox-16205m-pge/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX545",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 4128,
+    "res_h": 3008,
+    "res_text": "4128x3008",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.4",
+    "camera_count": 6,
+    "brands": "JAI",
+    "series": "GOX",
+    "camera_models": "JAI:GOX-12405C-5GE; JAI:GOX-12405C-CXP; JAI:GOX-12405C-PGE; JAI:GOX-12405M-5GE; JAI:GOX-12405M-CXP; JAI:GOX-12405M-PGE",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GOX-12405C-5GE",
+        "series": "GOX",
+        "interface": "5GigE",
+        "fps": 43.0,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.jai.com/products/gox-12405c-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-12405C-CXP",
+        "series": "GOX",
+        "interface": "CXP1",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.jai.com/products/gox-12405c-cxp/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-12405C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.jai.com/products/gox-12405c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-12405M-5GE",
+        "series": "GOX",
+        "interface": "5GigE",
+        "fps": 43.0,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.jai.com/products/gox-12405m-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-12405M-CXP",
+        "series": "GOX",
+        "interface": "CXP1",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.jai.com/products/gox-12405m-cxp/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-12405M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.jai.com/products/gox-12405m-pge/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX546",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 2856,
+    "res_h": 2848,
+    "res_text": "2856x2848",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.1",
+    "camera_count": 6,
+    "brands": "JAI",
+    "series": "GOX",
+    "camera_models": "JAI:GOX-8105C-5GE; JAI:GOX-8105C-CXP; JAI:GOX-8105C-PGE; JAI:GOX-8105M-5GE; JAI:GOX-8105M-CXP; JAI:GOX-8105M-PGE",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GOX-8105C-5GE",
+        "series": "GOX",
+        "interface": "5GigE",
+        "fps": 66.0,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.jai.com/products/gox-8105c-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-8105C-CXP",
+        "series": "GOX",
+        "interface": "CXP1",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.jai.com/products/gox-8105c-cxp/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-8105C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.jai.com/products/gox-8105c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-8105M-5GE",
+        "series": "GOX",
+        "interface": "5GigE",
+        "fps": 66.0,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.jai.com/products/gox-8105m-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-8105M-CXP",
+        "series": "GOX",
+        "interface": "CXP1",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.jai.com/products/gox-8105m-cxp/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-8105M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.jai.com/products/gox-8105m-pge/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX547",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 2472,
+    "res_h": 2064,
+    "res_text": "2472x2064",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.1",
+    "camera_count": 6,
+    "brands": "JAI",
+    "series": "GOX",
+    "camera_models": "JAI:GOX-5105C-5GE; JAI:GOX-5105C-CXP; JAI:GOX-5105C-PGE; JAI:GOX-5105M-5GE; JAI:GOX-5105M-CXP; JAI:GOX-5105M-PGE",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GOX-5105C-5GE",
+        "series": "GOX",
+        "interface": "5GigE",
+        "fps": 103.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/gox-5105c-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-5105C-CXP",
+        "series": "GOX",
+        "interface": "CXP1",
+        "fps": 112.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/gox-5105c-cxp/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-5105C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/gox-5105c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-5105M-5GE",
+        "series": "GOX",
+        "interface": "5GigE",
+        "fps": 103.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/gox-5105m-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-5105M-CXP",
+        "series": "GOX",
+        "interface": "CXP1",
+        "fps": 112.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/gox-5105m-cxp/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-5105M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/gox-5105m-pge/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 5.86,
+    "res_w": 1936,
+    "res_h": 1216,
+    "res_text": "1936x1216",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.4",
+    "camera_count": 4,
+    "brands": "JAI",
+    "series": "GO",
+    "camera_models": "JAI:GO-2401C-PGE; JAI:GO-2401C-PGE-1; JAI:GO-2401M-PGE; JAI:GO-2401M-PGE-1",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GO-2401C-PGE",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2401c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-2401C-PGE-1",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2401c-pge-1/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-2401M-PGE",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2401m-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-2401M-PGE-1",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.4,
+        "url": "https://www.jai.com/products/go-2401m-pge-1/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.9",
+    "camera_count": 4,
+    "brands": "JAI",
+    "series": "GOX",
+    "camera_models": "JAI:GOX-8901C-PGE; JAI:GOX-8901C-USB; JAI:GOX-8901M-PGE; JAI:GOX-8901M-USB",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GOX-8901C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.jai.com/products/gox-8901c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-8901C-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.jai.com/products/gox-8901c-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-8901M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.jai.com/products/gox-8901m-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-8901M-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.jai.com/products/gox-8901m-usb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX392",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 4,
+    "brands": "JAI",
+    "series": "GOX",
+    "camera_models": "JAI:GOX-2402C-PGE; JAI:GOX-2402C-USB; JAI:GOX-2402M-PGE; JAI:GOX-2402M-USB",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GOX-2402C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.jai.com/products/gox-2402c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-2402C-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 162.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.jai.com/products/gox-2402c-usb/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-2402M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.jai.com/products/gox-2402m-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-2402M-USB",
+        "series": "GOX",
+        "interface": "USB3",
+        "fps": 162.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.jai.com/products/gox-2402m-usb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX548",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "",
+    "color_variants": "Color",
+    "mp_variants": "5.1",
+    "camera_count": 3,
+    "brands": "JAI",
+    "series": "AP",
+    "camera_models": "JAI:AP-5100T-5GE; JAI:AP-5100T-CXPA; JAI:AP-5100T-MCL",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "AP-5100T-5GE",
+        "series": "AP",
+        "interface": "5GigE",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/ap-5100t-5ge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "AP-5100T-CXPA",
+        "series": "AP",
+        "interface": "CXP1",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/ap-5100t-cxpa/"
+      },
+      {
+        "brand": "JAI",
+        "model": "AP-5100T-MCL",
+        "series": "AP",
+        "interface": "CL",
+        "fps": 51.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/ap-5100t-mcl/"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV12000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": null,
+    "pixel_um": 5.5,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "JAI",
+    "series": "SP",
+    "camera_models": "JAI:SP-12000C-CXP4; JAI:SP-12000M-CXP4",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "SP-12000C-CXP4",
+        "series": "SP",
+        "interface": "CXP4",
+        "fps": 189.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.jai.com/products/sp-12000c-cxp4/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-12000M-CXP4",
+        "series": "SP",
+        "interface": "CXP4",
+        "fps": 189.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.jai.com/products/sp-12000m-cxp4/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "26.2",
+    "camera_count": 2,
+    "brands": "JAI",
+    "series": "SP",
+    "camera_models": "JAI:SP-25000C-CXP4A; JAI:SP-25000M-CXP4A",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "SP-25000C-CXP4A",
+        "series": "SP",
+        "interface": "CXP4",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 26.2,
+        "url": "https://www.jai.com/products/sp-25000c-cxp4a/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-25000M-CXP4A",
+        "series": "SP",
+        "interface": "CXP4",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 26.2,
+        "url": "https://www.jai.com/products/sp-25000m-cxp4a/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.4,
+    "res_w": 3088,
+    "res_h": 2064,
+    "res_text": "3088x2064",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.3",
+    "camera_count": 2,
+    "brands": "JAI",
+    "series": "GOX",
+    "camera_models": "JAI:GOX-6409C-PGE; JAI:GOX-6409M-PGE",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GOX-6409C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": "https://www.jai.com/products/gox-6409c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-6409M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": "https://www.jai.com/products/gox-6409m-pge/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.0",
+    "camera_count": 2,
+    "brands": "JAI",
+    "series": "GOX",
+    "camera_models": "JAI:GOX-20409C-PGE; JAI:GOX-20409M-PGE",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GOX-20409C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.jai.com/products/gox-20409c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-20409M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.jai.com/products/gox-20409m-pge/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 1.85,
+    "res_w": 4016,
+    "res_h": 3036,
+    "res_text": "4016x3036",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.2",
+    "camera_count": 2,
+    "brands": "JAI",
+    "series": "GOX",
+    "camera_models": "JAI:GOX-12409C-PGE; JAI:GOX-12409M-PGE",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GOX-12409C-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.2,
+        "url": "https://www.jai.com/products/gox-12409c-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GOX-12409M-PGE",
+        "series": "GOX",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.2,
+        "url": "https://www.jai.com/products/gox-12409m-pge/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250MZR",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "5.1",
+    "camera_count": 2,
+    "brands": "JAI",
+    "series": "GO",
+    "camera_models": "JAI:GO-5100MP-PGE; JAI:GO-5100MP-USB",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GO-5100MP-PGE",
+        "series": "GO",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5100mp-pge/"
+      },
+      {
+        "brand": "JAI",
+        "model": "GO-5100MP-USB",
+        "series": "GO",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.jai.com/products/go-5100mp-usb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 4112,
+    "res_h": 3008,
+    "res_text": "4112x3008",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.4",
+    "camera_count": 2,
+    "brands": "JAI",
+    "series": "SP",
+    "camera_models": "JAI:SP-12400C-PMCL; JAI:SP-12400M-PMCL",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "SP-12400C-PMCL",
+        "series": "SP",
+        "interface": "CL",
+        "fps": 64.0,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.jai.com/products/sp-12400c-pmcl/"
+      },
+      {
+        "brand": "JAI",
+        "model": "SP-12400M-PMCL",
+        "series": "SP",
+        "interface": "CL",
+        "fps": 64.0,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.jai.com/products/sp-12400m-pmcl/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX487-AAMJ",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 2856,
+    "res_h": 2848,
+    "res_text": "2856x2848",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "8.1",
+    "camera_count": 1,
+    "brands": "JAI",
+    "series": "GO",
+    "camera_models": "JAI:GO-8105M-5GE-UV",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "GO-8105M-5GE-UV",
+        "series": "GO",
+        "interface": "5GigE",
+        "fps": 66.0,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.jai.com/products/go-8105m-5ge-uv/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX990",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 5.0,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "1.3",
+    "camera_count": 1,
+    "brands": "JAI",
+    "series": "WAA",
+    "camera_models": "JAI:WAA-1300-GE-TEC",
+    "sources": "jai.com/handlers/csg.json",
+    "cameras": [
+      {
+        "brand": "JAI",
+        "model": "WAA-1300-GE-TEC",
+        "series": "WAA",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "SWIR",
+        "mp": 1.3,
+        "url": "https://www.jai.com/products/waa-1300-ge-tec/"
+      }
+    ]
+  }
+]

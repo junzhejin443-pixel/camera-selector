@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-07-27",
+  "total_models": 10662,
+  "area_files": 60,
+  "linescan_files": 24,
+  "unique_brand_keys": 65,
+  "class_counts": {
+    "area_mv": 8764,
+    "linescan": 719,
+    "microscopy": 715,
+    "highspeed": 294,
+    "scientific": 170
+  },
+  "class_zh": {
+    "area_mv": "面阵工业相机",
+    "linescan": "线阵/TDI相机",
+    "microscopy": "显微/制冷相机",
+    "highspeed": "高速相机",
+    "scientific": "科学相机"
+  }
+}

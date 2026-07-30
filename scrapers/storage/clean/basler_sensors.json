@@ -1,0 +1,5991 @@
+[
+  {
+    "sensor": "MT9P031",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3.7\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "2.0; 5.0",
+    "camera_count": 26,
+    "brands": "Basler",
+    "series": "ace; dart",
+    "camera_models": "Basler:acA1920-25gc; Basler:acA1920-25gc (CS-Mount); Basler:acA1920-25gm; Basler:acA1920-25uc; Basler:acA1920-25um; Basler:acA2500-14gc; Basler:acA2500-14gc (CS-Mount); Basler:acA2500-14gm; Basler:acA2500-14gm (CS-Mount); Basler:acA2500-14uc; Basler:acA2500-14uc (CS-Mount); Basler:acA2500-14um; Basler:acA2500-14um (CS-Mount); Basler:daA1920-15um (No-Mount); Basler:daA1920-30uc (CS-Mount); Basler:daA1920-30uc (No-Mount); Basler:daA1920-30uc (S-Mount); Basler:daA1920-30um (CS-Mount); Basler:daA1920-30um (No-Mount); Basler:daA1920-30um (S-Mount); Basler:daA2500-14uc (CS-Mount); Basler:daA2500-14uc (No-Mount); Basler:daA2500-14uc (S-Mount); Basler:daA2500-14um (CS-Mount); Basler:daA2500-14um (No-Mount); Basler:daA2500-14um (S-Mount)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA1920-25gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 25.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-25gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-25gc (CS-Mount)",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 25.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-25gc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-25gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 25.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-25gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-25uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 26.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-25uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-25um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 26.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-25um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2500-14gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2500-14gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2500-14gc (CS-Mount)",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2500-14gc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2500-14gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2500-14gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2500-14gm (CS-Mount)",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2500-14gm-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2500-14uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2500-14uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2500-14uc (CS-Mount)",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2500-14uc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2500-14um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2500-14um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2500-14um (CS-Mount)",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2500-14um-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-15um (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-15um-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-30uc (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-30uc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-30uc (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-30uc-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-30uc (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-30uc-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-30um (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-30um-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-30um (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-30um-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-30um (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-30um-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2500-14uc (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2500-14uc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2500-14uc (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2500-14uc-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2500-14uc (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2500-14uc-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2500-14um (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2500-14um-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2500-14um (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2500-14um-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2500-14um (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2500-14um-s-mount/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX392",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "2.3",
+    "camera_count": 22,
+    "brands": "Basler",
+    "series": "ace 2; dart",
+    "camera_models": "Basler:a2A1920-160ucBAS; Basler:a2A1920-160ucPRO; Basler:a2A1920-160umBAS; Basler:a2A1920-160umPRO; Basler:a2A1920-165g5cBAS; Basler:a2A1920-165g5mBAS; Basler:a2A1920-168mgc; Basler:a2A1920-168mgm; Basler:a2A1920-51gcBAS; Basler:a2A1920-51gcIP67; Basler:a2A1920-51gcPRO; Basler:a2A1920-51gmBAS; Basler:a2A1920-51gmIP67; Basler:a2A1920-51gmPRO; Basler:daA1920-160uc (CS-Mount); Basler:daA1920-160uc (No-Mount); Basler:daA1920-160uc (S-Mount); Basler:daA1920-160um (CS-Mount); Basler:daA1920-160um (No-Mount); Basler:daA1920-160um (S-Mount); Basler:dmA1920-51gc (Color); Basler:dmA1920-51gm (Mono)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A1920-160ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 160.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-160ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-160ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 160.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-160ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-160umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 160.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-160umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-160umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 160.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-160umpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-165g5cBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 168.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-165g5cbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-165g5mBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 168.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-165g5mbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-168mgc",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 168.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-168mgc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-168mgm",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 168.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-168mgm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-51gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 51.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-51gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-51gcIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 51.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-51gcip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-51gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 51.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-51gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-51gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 51.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-51gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-51gmIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 51.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-51gmip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1920-51gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 51.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1920-51gmpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-160uc (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 160.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-160uc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-160uc (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 160.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-160uc-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-160uc (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 160.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-160uc-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-160um (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 160.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-160um-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-160um (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 160.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-160um-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1920-160um (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 160.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/daa1920-160um-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA1920-51gc (Color)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 51.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/dma1920-51gc-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA1920-51gm (Mono)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 51.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/dma1920-51gm-mono/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX545",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "12.3",
+    "camera_count": 18,
+    "brands": "Basler",
+    "series": "ace 2; dart",
+    "camera_models": "Basler:a2A4096-30ucBAS; Basler:a2A4096-30ucPRO; Basler:a2A4096-30umBAS; Basler:a2A4096-30umPRO; Basler:a2A4096-38mgc; Basler:a2A4096-38mgm; Basler:a2A4096-44g5cBAS; Basler:a2A4096-44g5mBAS; Basler:a2A4096-67cc; Basler:a2A4096-67cm; Basler:a2A4096-9gcBAS; Basler:a2A4096-9gcIP67; Basler:a2A4096-9gcPRO; Basler:a2A4096-9gmBAS; Basler:a2A4096-9gmIP67; Basler:a2A4096-9gmPRO; Basler:dmA4096-9gc (Color); Basler:dmA4096-9gm (Mono)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A4096-30ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-30ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-30ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-30ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-30umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-30umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-30umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-30umpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-38mgc",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-38mgc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-38mgm",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 38.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-38mgm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-44g5cBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 44.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-44g5cbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-44g5mBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 44.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-44g5mbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-67cc",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 67.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-67cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-67cm",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 67.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-67cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-9gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-9gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-9gcIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-9gcip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-9gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-9gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-9gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-9gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-9gmIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-9gmip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4096-9gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a4096-9gmpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA4096-9gc (Color)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/dma4096-9gc-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA4096-9gm (Mono)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/dma4096-9gm-mono/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX546",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "8.1",
+    "camera_count": 18,
+    "brands": "Basler",
+    "series": "ace 2; dart",
+    "camera_models": "Basler:a2A2840-14gcBAS; Basler:a2A2840-14gcIP67; Basler:a2A2840-14gcPRO; Basler:a2A2840-14gmBAS; Basler:a2A2840-14gmIP67; Basler:a2A2840-14gmPRO; Basler:a2A2840-48ucBAS; Basler:a2A2840-48ucPRO; Basler:a2A2840-48umBAS; Basler:a2A2840-48umPRO; Basler:a2A2840-57mgc; Basler:a2A2840-57mgm; Basler:a2A2840-67g5cBAS; Basler:a2A2840-67g5mBAS; Basler:a2A2840-86cc; Basler:a2A2840-86cm; Basler:dmA2840-14gc (Color); Basler:dmA2840-14gm (Mono)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A2840-14gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-14gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-14gcIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-14gcip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-14gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-14gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-14gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-14gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-14gmIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-14gmip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-14gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-14gmpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-48ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 48.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-48ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-48ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 48.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-48ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-48umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 48.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-48umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-48umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 48.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-48umpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-57mgc",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-57mgc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-57mgm",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 57.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-57mgm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-67g5cBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 67.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-67g5cbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-67g5mBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 67.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-67g5mbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-86cc",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 86.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-86cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-86cm",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 86.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-86cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA2840-14gc (Color)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/dma2840-14gc-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA2840-14gm (Mono)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/dma2840-14gm-mono/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX547",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "5.0",
+    "camera_count": 18,
+    "brands": "Basler",
+    "series": "ace 2; dart",
+    "camera_models": "Basler:a2A2448-105g5cBAS; Basler:a2A2448-105g5mBAS; Basler:a2A2448-120cc; Basler:a2A2448-120cm; Basler:a2A2448-23gcBAS; Basler:a2A2448-23gcIP67; Basler:a2A2448-23gcPRO; Basler:a2A2448-23gmBAS; Basler:a2A2448-23gmIP67; Basler:a2A2448-23gmPRO; Basler:a2A2448-75ucBAS; Basler:a2A2448-75ucPRO; Basler:a2A2448-75umBAS; Basler:a2A2448-75umPRO; Basler:a2A2448-90mgc; Basler:a2A2448-90mgm; Basler:dmA2448-23gc (Color); Basler:dmA2448-23gm (Mono)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A2448-105g5cBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 106.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-105g5cbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-105g5mBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 106.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-105g5mbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-120cc",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 122.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-120cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-120cm",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 122.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-120cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-23gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-23gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-23gcIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-23gcip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-23gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-23gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-23gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-23gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-23gmIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-23gmip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-23gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-23gmpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-75ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-75ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-75ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-75ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-75umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-75umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-75umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-75umpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-90mgc",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-90mgc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-90mgm",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 90.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-90mgm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA2448-23gc (Color)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/dma2448-23gc-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA2448-23gm (Mono)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/dma2448-23gm-mono/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "24.4",
+    "camera_count": 16,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A5328-15ucBAS; Basler:a2A5328-15ucPRO; Basler:a2A5328-15umBAS; Basler:a2A5328-15umPRO; Basler:a2A5328-19mgc; Basler:a2A5328-19mgm; Basler:a2A5328-22g5cBAS; Basler:a2A5328-22g5mBAS; Basler:a2A5328-35cc; Basler:a2A5328-35cm; Basler:a2A5328-4gcBAS; Basler:a2A5328-4gcIP67; Basler:a2A5328-4gcPRO; Basler:a2A5328-4gmBAS; Basler:a2A5328-4gmIP67; Basler:a2A5328-4gmPRO",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A5328-15ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-15ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-15ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-15ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-15umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-15umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-15umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-15umpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-19mgc",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-19mgc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-19mgm",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 19.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-19mgm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-22g5cBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 22.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-22g5cbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-22g5mBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 22.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-22g5mbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-35cc",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 35.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-35cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-35cm",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 35.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-35cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-4gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-4gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-4gcIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-4gcip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-4gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-4gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-4gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-4gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-4gmIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-4gmip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5328-4gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a5328-4gmpro/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX541",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "20.2",
+    "camera_count": 16,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A4504-18ucBAS; Basler:a2A4504-18ucPRO; Basler:a2A4504-18umBAS; Basler:a2A4504-18umPRO; Basler:a2A4504-23mgc; Basler:a2A4504-23mgm; Basler:a2A4504-27g5cBAS; Basler:a2A4504-27g5mBAS; Basler:a2A4504-42cc; Basler:a2A4504-42cm; Basler:a2A4504-5gcBAS; Basler:a2A4504-5gcIP67; Basler:a2A4504-5gcPRO; Basler:a2A4504-5gmBAS; Basler:a2A4504-5gmIP67; Basler:a2A4504-5gmPRO",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A4504-18ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-18ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-18ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-18ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-18umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-18umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-18umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-18umpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-23mgc",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-23mgc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-23mgm",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 23.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-23mgm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-27g5cBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 27.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-27g5cbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-27g5mBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 27.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-27g5mbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-42cc",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 42.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-42cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-42cm",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 42.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-42cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-5gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-5gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-5gcIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-5gcip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-5gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-5gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-5gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-5gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-5gmIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-5gmip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4504-5gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": null,
+        "mp": 20.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a4504-5gmpro/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX542",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "16.1",
+    "camera_count": 16,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A5320-23ucBAS; Basler:a2A5320-23ucPRO; Basler:a2A5320-23umBAS; Basler:a2A5320-23umPRO; Basler:a2A5320-29mgc; Basler:a2A5320-29mgm; Basler:a2A5320-34g5cBAS; Basler:a2A5320-34g5mBAS; Basler:a2A5320-52cc; Basler:a2A5320-52cm; Basler:a2A5320-7gcBAS; Basler:a2A5320-7gcIP67; Basler:a2A5320-7gcPRO; Basler:a2A5320-7gmBAS; Basler:a2A5320-7gmIP67; Basler:a2A5320-7gmPRO",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A5320-23ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-23ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-23ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-23ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-23umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-23umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-23umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-23umpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-29mgc",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-29mgc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-29mgm",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 29.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-29mgm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-34g5cBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 34.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-34g5cbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-34g5mBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 34.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-34g5mbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-52cc",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 52.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-52cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-52cm",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 52.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-52cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-7gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-7gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-7gcIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-7gcip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-7gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-7gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-7gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-7gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-7gmIP67",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-7gmip67/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5320-7gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a5320-7gmpro/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX334",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "8.3",
+    "camera_count": 14,
+    "brands": "Basler",
+    "series": "ace 2; dart",
+    "camera_models": "Basler:a2A3840-13gcBAS; Basler:a2A3840-13gcPRO; Basler:a2A3840-13gmBAS; Basler:a2A3840-13gmPRO; Basler:a2A3840-45ucBAS; Basler:a2A3840-45ucPRO; Basler:a2A3840-45umBAS; Basler:a2A3840-45umPRO; Basler:daA3840-45uc (CS-Mount); Basler:daA3840-45uc (No-Mount); Basler:daA3840-45uc (S-Mount); Basler:daA3840-45um (CS-Mount); Basler:daA3840-45um (No-Mount); Basler:daA3840-45um (S-Mount)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A3840-13gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a3840-13gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3840-13gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a3840-13gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3840-13gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a3840-13gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3840-13gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a3840-13gmpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3840-45ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a3840-45ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3840-45ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a3840-45ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3840-45umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a3840-45umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3840-45umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a3840-45umpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA3840-45uc (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/daa3840-45uc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA3840-45uc (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/daa3840-45uc-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA3840-45uc (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/daa3840-45uc-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA3840-45um (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/daa3840-45um-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA3840-45um (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/daa3840-45um-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA3840-45um (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": null,
+        "mp": 8.3,
+        "url": "https://www.baslerweb.com/en/shop/daa3840-45um-s-mount/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX676",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.6",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "12.5",
+    "camera_count": 14,
+    "brands": "Basler",
+    "series": "ace 2; dart",
+    "camera_models": "Basler:a2A3536-31ucBAS; Basler:a2A3536-31ucPRO; Basler:a2A3536-31umBAS; Basler:a2A3536-31umPRO; Basler:a2A3536-37mgc; Basler:a2A3536-37mgm; Basler:a2A3536-42g5cBAS; Basler:a2A3536-42g5mBAS; Basler:a2A3536-9gcBAS; Basler:a2A3536-9gcPRO; Basler:a2A3536-9gmBAS; Basler:a2A3536-9gmPRO; Basler:dmA3536-9gc (Color); Basler:dmA3536-9gm (Mono)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A3536-31ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/a2a3536-31ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3536-31ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/a2a3536-31ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3536-31umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/a2a3536-31umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3536-31umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/a2a3536-31umpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3536-37mgc",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 37.0,
+        "color": "Color",
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/a2a3536-37mgc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3536-37mgm",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 37.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/a2a3536-37mgm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3536-42g5cBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 42.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/a2a3536-42g5cbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3536-42g5mBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 42.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/a2a3536-42g5mbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3536-9gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/a2a3536-9gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3536-9gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/a2a3536-9gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3536-9gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/a2a3536-9gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A3536-9gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/a2a3536-9gmpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA3536-9gc (Color)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/dma3536-9gc-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA3536-9gm (Mono)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": null,
+        "mp": 12.5,
+        "url": "https://www.baslerweb.com/en/shop/dma3536-9gm-mono/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX900",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3.1''",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "3.2",
+    "camera_count": 14,
+    "brands": "Basler",
+    "series": "ace 2; dart",
+    "camera_models": "Basler:a2A2048-114g5cBAS; Basler:a2A2048-114g5mBAS; Basler:a2A2048-114mgc; Basler:a2A2048-114mgm; Basler:a2A2048-114ucBAS; Basler:a2A2048-114ucPRO; Basler:a2A2048-114umBAS; Basler:a2A2048-114umPRO; Basler:a2A2048-37gcBAS; Basler:a2A2048-37gcPRO; Basler:a2A2048-37gmBAS; Basler:a2A2048-37gmPRO; Basler:dmA2048-37gc (Color); Basler:dmA2048-37gm (Mono)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A2048-114g5cBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 114.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-114g5cbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-114g5mBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 114.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-114g5mbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-114mgc",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 114.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-114mgc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-114mgm",
+        "series": "ace 2",
+        "interface": "GMSL2",
+        "fps": 114.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-114mgm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-114ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 114.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-114ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-114ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 114.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-114ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-114umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 114.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-114umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-114umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 114.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-114umpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-37gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 37.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-37gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-37gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 37.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-37gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-37gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 37.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-37gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-37gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 37.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-37gmpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA2048-37gc (Color)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 37.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/dma2048-37gc-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA2048-37gm (Mono)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 37.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/dma2048-37gm-mono/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "1.6",
+    "camera_count": 12,
+    "brands": "Basler",
+    "series": "ace; dart",
+    "camera_models": "Basler:acA1440-220uc; Basler:acA1440-220um; Basler:acA1440-73gc; Basler:acA1440-73gm; Basler:daA1440-220uc (CS-Mount); Basler:daA1440-220uc (No-Mount); Basler:daA1440-220uc (S-Mount); Basler:daA1440-220um (CS-Mount); Basler:daA1440-220um (No-Mount); Basler:daA1440-220um (S-Mount); Basler:dmA1440-73gc (Color); Basler:dmA1440-73gm (Mono)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA1440-220uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 227.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.baslerweb.com/en/shop/aca1440-220uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1440-220um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 227.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.baslerweb.com/en/shop/aca1440-220um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1440-73gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.baslerweb.com/en/shop/aca1440-73gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1440-73gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.baslerweb.com/en/shop/aca1440-73gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1440-220uc (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 227.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.baslerweb.com/en/shop/daa1440-220uc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1440-220uc (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 227.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.baslerweb.com/en/shop/daa1440-220uc-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1440-220uc (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 227.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.baslerweb.com/en/shop/daa1440-220uc-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1440-220um (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 227.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.baslerweb.com/en/shop/daa1440-220um-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1440-220um (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 227.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.baslerweb.com/en/shop/daa1440-220um-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1440-220um (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 227.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.baslerweb.com/en/shop/daa1440-220um-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA1440-73gc (Color)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.baslerweb.com/en/shop/dma1440-73gc-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA1440-73gm (Mono)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": null,
+        "mp": 1.6,
+        "url": "https://www.baslerweb.com/en/shop/dma1440-73gm-mono/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX287",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "0.3",
+    "camera_count": 12,
+    "brands": "Basler",
+    "series": "ace; dart",
+    "camera_models": "Basler:acA720-290gc; Basler:acA720-290gm; Basler:acA720-520uc; Basler:acA720-520um; Basler:daA720-520uc (CS-Mount); Basler:daA720-520uc (No-Mount); Basler:daA720-520uc (S-Mount); Basler:daA720-520um (CS-Mount); Basler:daA720-520um (No-Mount); Basler:daA720-520um (S-Mount); Basler:dmA720-290gc (Color); Basler:dmA720-290gm (Mono)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA720-290gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 291.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/aca720-290gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA720-290gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 291.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/aca720-290gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA720-520uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 525.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/aca720-520uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA720-520um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 525.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/aca720-520um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA720-520uc (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 523.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/daa720-520uc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA720-520uc (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 523.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/daa720-520uc-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA720-520uc (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 523.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/daa720-520uc-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA720-520um (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 523.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/daa720-520um-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA720-520um (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 523.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/daa720-520um-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA720-520um (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 523.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/daa720-520um-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA720-290gc (Color)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 290.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/dma720-290gc-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "dmA720-290gm (Mono)",
+        "series": "dart",
+        "interface": "GigE",
+        "fps": 290.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/dma720-290gm-mono/"
+      }
+    ]
+  },
+  {
+    "sensor": "OG05C",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "5.0",
+    "camera_count": 10,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A2464-115g5cBAS; Basler:a2A2464-115g5mBAS; Basler:a2A2464-23gcBAS; Basler:a2A2464-23gcPRO; Basler:a2A2464-23gmBAS; Basler:a2A2464-23gmPRO; Basler:a2A2464-77ucBAS; Basler:a2A2464-77ucPRO; Basler:a2A2464-77umBAS; Basler:a2A2464-77umPRO",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A2464-115g5cBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 115.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2464-115g5cbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2464-115g5mBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 115.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2464-115g5mbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2464-23gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2464-23gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2464-23gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2464-23gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2464-23gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2464-23gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2464-23gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2464-23gmpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2464-77ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2464-77ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2464-77ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2464-77ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2464-77umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2464-77umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2464-77umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2464-77umpro/"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C570",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "2.0",
+    "camera_count": 9,
+    "brands": "Basler",
+    "series": "ace; dart",
+    "camera_models": "Basler:acA1600-60gc; Basler:acA1600-60gc (CS-Mount); Basler:acA1600-60gm; Basler:daA1600-60uc (CS-Mount); Basler:daA1600-60uc (No-Mount); Basler:daA1600-60uc (S-Mount); Basler:daA1600-60um (CS-Mount); Basler:daA1600-60um (No-Mount); Basler:daA1600-60um (S-Mount)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA1600-60gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/aca1600-60gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1600-60gc (CS-Mount)",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/aca1600-60gc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1600-60gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/aca1600-60gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1600-60uc (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1600-60uc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1600-60uc (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1600-60uc-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1600-60uc (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1600-60uc-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1600-60um (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1600-60um-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1600-60um (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1600-60um-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1600-60um (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": null,
+        "mp": 2.0,
+        "url": "https://www.baslerweb.com/en/shop/daa1600-60um-s-mount/"
+      }
+    ]
+  },
+  {
+    "sensor": "E2525A",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "25.0",
+    "camera_count": 8,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A5060-15ucBAS; Basler:a2A5060-15umBAS; Basler:a2A5060-21g5cBAS; Basler:a2A5060-21g5mBAS; Basler:a2A5060-35cc; Basler:a2A5060-35cm; Basler:a2A5060-4gcBAS; Basler:a2A5060-4gmBAS",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A5060-15ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": null,
+        "mp": 25.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a5060-15ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5060-15umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": null,
+        "mp": 25.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a5060-15umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5060-21g5cBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 21.0,
+        "color": null,
+        "mp": 25.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a5060-21g5cbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5060-21g5mBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 21.0,
+        "color": null,
+        "mp": 25.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a5060-21g5mbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5060-35cc",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 35.0,
+        "color": null,
+        "mp": 25.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a5060-35cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5060-35cm",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 35.0,
+        "color": null,
+        "mp": 25.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a5060-35cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5060-4gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": null,
+        "mp": 25.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a5060-4gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A5060-4gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": null,
+        "mp": 25.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a5060-4gmbas/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1/2\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "5.6",
+    "camera_count": 8,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A2600-20gcBAS; Basler:a2A2600-20gcPRO; Basler:a2A2600-20gmBAS; Basler:a2A2600-20gmPRO; Basler:a2A2600-64ucBAS; Basler:a2A2600-64ucPRO; Basler:a2A2600-64umBAS; Basler:a2A2600-64umPRO",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A2600-20gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": null,
+        "mp": 5.6,
+        "url": "https://www.baslerweb.com/en/shop/a2a2600-20gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2600-20gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": null,
+        "mp": 5.6,
+        "url": "https://www.baslerweb.com/en/shop/a2a2600-20gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2600-20gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": null,
+        "mp": 5.6,
+        "url": "https://www.baslerweb.com/en/shop/a2a2600-20gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2600-20gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": null,
+        "mp": 5.6,
+        "url": "https://www.baslerweb.com/en/shop/a2a2600-20gmpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2600-64ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 64.0,
+        "color": null,
+        "mp": 5.6,
+        "url": "https://www.baslerweb.com/en/shop/a2a2600-64ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2600-64ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 64.0,
+        "color": null,
+        "mp": 5.6,
+        "url": "https://www.baslerweb.com/en/shop/a2a2600-64ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2600-64umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 64.0,
+        "color": null,
+        "mp": 5.6,
+        "url": "https://www.baslerweb.com/en/shop/a2a2600-64umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2600-64umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 64.0,
+        "color": null,
+        "mp": 5.6,
+        "url": "https://www.baslerweb.com/en/shop/a2a2600-64umpro/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2509",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "9.1",
+    "camera_count": 8,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A4200-12gcBAS; Basler:a2A4200-12gcPRO; Basler:a2A4200-12gmBAS; Basler:a2A4200-12gmPRO; Basler:a2A4200-40ucBAS; Basler:a2A4200-40ucPRO; Basler:a2A4200-40umBAS; Basler:a2A4200-40umPRO",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A4200-12gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": null,
+        "mp": 9.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a4200-12gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4200-12gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": null,
+        "mp": 9.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a4200-12gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4200-12gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": null,
+        "mp": 9.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a4200-12gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4200-12gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": null,
+        "mp": 9.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a4200-12gmpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4200-40ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": null,
+        "mp": 9.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a4200-40ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4200-40ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": null,
+        "mp": 9.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a4200-40ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4200-40umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": null,
+        "mp": 9.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a4200-40umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4200-40umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": null,
+        "mp": 9.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a4200-40umpro/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2518",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "18.4",
+    "camera_count": 8,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A4508-20ucBAS; Basler:a2A4508-20ucPRO; Basler:a2A4508-20umBAS; Basler:a2A4508-20umPRO; Basler:a2A4508-6gcBAS; Basler:a2A4508-6gcPRO; Basler:a2A4508-6gmBAS; Basler:a2A4508-6gmPRO",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A4508-20ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 20.0,
+        "color": null,
+        "mp": 18.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a4508-20ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4508-20ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 20.0,
+        "color": null,
+        "mp": 18.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a4508-20ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4508-20umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 20.0,
+        "color": null,
+        "mp": 18.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a4508-20umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4508-20umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 20.0,
+        "color": null,
+        "mp": 18.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a4508-20umpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4508-6gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": null,
+        "mp": 18.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a4508-6gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4508-6gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": null,
+        "mp": 18.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a4508-6gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4508-6gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": null,
+        "mp": 18.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a4508-6gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A4508-6gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": null,
+        "mp": 18.4,
+        "url": "https://www.baslerweb.com/en/shop/a2a4508-6gmpro/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX334ROI",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "5.0",
+    "camera_count": 8,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A2590-22gcBAS; Basler:a2A2590-22gcPRO; Basler:a2A2590-22gmBAS; Basler:a2A2590-22gmPRO; Basler:a2A2590-60ucBAS; Basler:a2A2590-60ucPRO; Basler:a2A2590-60umBAS; Basler:a2A2590-60umPRO",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A2590-22gcBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2590-22gcbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2590-22gcPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2590-22gcpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2590-22gmBAS",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2590-22gmbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2590-22gmPRO",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2590-22gmpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2590-60ucBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2590-60ucbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2590-60ucPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2590-60ucpro/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2590-60umBAS",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2590-60umbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2590-60umPRO",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2590-60umpro/"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV2000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "2.2",
+    "camera_count": 7,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA2000-165uc; Basler:acA2000-165um; Basler:acA2000-340kc; Basler:acA2000-340km; Basler:acA2000-50gc; Basler:acA2000-50gc (CS-Mount); Basler:acA2000-50gm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA2000-165uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 165.0,
+        "color": null,
+        "mp": 2.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2000-165uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2000-165um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 165.0,
+        "color": null,
+        "mp": 2.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2000-165um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2000-340kc",
+        "series": "ace",
+        "interface": "CL",
+        "fps": 340.0,
+        "color": null,
+        "mp": 2.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2000-340kc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2000-340km",
+        "series": "ace",
+        "interface": "CL",
+        "fps": 340.0,
+        "color": null,
+        "mp": 2.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2000-340km/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2000-50gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": null,
+        "mp": 2.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2000-50gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2000-50gc (CS-Mount)",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": null,
+        "mp": 2.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2000-50gc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2000-50gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": null,
+        "mp": 2.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2000-50gm/"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0134",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "1.2",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "dart",
+    "camera_models": "Basler:daA1280-54uc (CS-Mount); Basler:daA1280-54uc (No-Mount); Basler:daA1280-54uc (S-Mount); Basler:daA1280-54um (CS-Mount); Basler:daA1280-54um (No-Mount); Basler:daA1280-54um (S-Mount)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "daA1280-54uc (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 54.0,
+        "color": null,
+        "mp": 1.2,
+        "url": "https://www.baslerweb.com/en/shop/daa1280-54uc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1280-54uc (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 54.0,
+        "color": null,
+        "mp": 1.2,
+        "url": "https://www.baslerweb.com/en/shop/daa1280-54uc-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1280-54uc (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 54.0,
+        "color": null,
+        "mp": 1.2,
+        "url": "https://www.baslerweb.com/en/shop/daa1280-54uc-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1280-54um (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 54.0,
+        "color": null,
+        "mp": 1.2,
+        "url": "https://www.baslerweb.com/en/shop/daa1280-54um-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1280-54um (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 54.0,
+        "color": null,
+        "mp": 1.2,
+        "url": "https://www.baslerweb.com/en/shop/daa1280-54um-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA1280-54um (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 54.0,
+        "color": null,
+        "mp": 1.2,
+        "url": "https://www.baslerweb.com/en/shop/daa1280-54um-s-mount/"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "4.0",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA2040-180kc; Basler:acA2040-180km; Basler:acA2040-25gc; Basler:acA2040-25gm; Basler:acA2040-90uc; Basler:acA2040-90um",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA2040-180kc",
+        "series": "ace",
+        "interface": "CL",
+        "fps": 180.0,
+        "color": null,
+        "mp": 4.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-180kc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2040-180km",
+        "series": "ace",
+        "interface": "CL",
+        "fps": 180.0,
+        "color": null,
+        "mp": 4.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-180km/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2040-25gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 25.0,
+        "color": null,
+        "mp": 4.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-25gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2040-25gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 25.0,
+        "color": null,
+        "mp": 4.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-25gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2040-90uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": null,
+        "mp": 4.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-90uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2040-90um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": null,
+        "mp": 4.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-90um/"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C560",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "1.3",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA1280-60gc; Basler:acA1280-60gm; Basler:acA1300-60gc; Basler:acA1300-60gc (CS-Mount); Basler:acA1300-60gm; Basler:acA1300-60gm (CS-Mount)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA1280-60gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1280-60gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1280-60gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1280-60gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1300-60gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1300-60gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1300-60gc (CS-Mount)",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1300-60gc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1300-60gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1300-60gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1300-60gm (CS-Mount)",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1300-60gm-cs-mount/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace; unknown",
+    "camera_models": "Basler:MED ace 2.3 MP 164 color; Basler:MED ace 2.3 MP 164 mono; Basler:acA1920-155uc; Basler:acA1920-155um; Basler:acA1920-50gc; Basler:acA1920-50gm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "MED ace 2.3 MP 164 color",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 164.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-2-3-mp-164-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "MED ace 2.3 MP 164 mono",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 164.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-2-3-mp-164-mono/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-155uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 164.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-155uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-155um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 164.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-155um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-50gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-50gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-50gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-50gm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.3",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace; unknown",
+    "camera_models": "Basler:MED ace 6.4 MP 59 color; Basler:MED ace 6.4 MP 59 mono; Basler:acA3088-16gc; Basler:acA3088-16gm; Basler:acA3088-57uc; Basler:acA3088-57um",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "MED ace 6.4 MP 59 color",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-6-4-mp-59-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "MED ace 6.4 MP 59 mono",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-6-4-mp-59-mono/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA3088-16gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 16.0,
+        "color": null,
+        "mp": 6.3,
+        "url": "https://www.baslerweb.com/en/shop/aca3088-16gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA3088-16gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 16.0,
+        "color": null,
+        "mp": 6.3,
+        "url": "https://www.baslerweb.com/en/shop/aca3088-16gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA3088-57uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": null,
+        "mp": 6.3,
+        "url": "https://www.baslerweb.com/en/shop/aca3088-57uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA3088-57um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": null,
+        "mp": 6.3,
+        "url": "https://www.baslerweb.com/en/shop/aca3088-57um/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.0",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace; unknown",
+    "camera_models": "Basler:MED ace 20.0 MP 17 color; Basler:MED ace 20.0 MP 17 mono; Basler:acA5472-17uc; Basler:acA5472-17um; Basler:acA5472-5gc; Basler:acA5472-5gm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "MED ace 20.0 MP 17 color",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 17.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-20-0-mp-17-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "MED ace 20.0 MP 17 mono",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 17.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-20-0-mp-17-mono/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA5472-17uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 17.0,
+        "color": null,
+        "mp": 20.0,
+        "url": "https://www.baslerweb.com/en/shop/aca5472-17uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA5472-17um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 17.0,
+        "color": null,
+        "mp": 20.0,
+        "url": "https://www.baslerweb.com/en/shop/aca5472-17um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA5472-5gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": null,
+        "mp": 20.0,
+        "url": "https://www.baslerweb.com/en/shop/aca5472-5gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA5472-5gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": null,
+        "mp": 20.0,
+        "url": "https://www.baslerweb.com/en/shop/aca5472-5gm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace; unknown",
+    "camera_models": "Basler:MED ace 2.3 MP 41 color; Basler:MED ace 2.3 MP 41 mono; Basler:acA1920-40gc; Basler:acA1920-40gm; Basler:acA1920-40uc; Basler:acA1920-40um",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "MED ace 2.3 MP 41 color",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-2-3-mp-41-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "MED ace 2.3 MP 41 mono",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-2-3-mp-41-mono/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-40gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 42.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-40gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-40gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 42.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-40gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-40uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 41.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-40uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-40um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 41.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-40um/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace; ace 2; unknown",
+    "camera_models": "Basler:MED ace 5.1 MP 75 color; Basler:MED ace 5.1 MP 75 mono; Basler:a2A2440-98g5cBAS; Basler:a2A2440-98g5mBAS; Basler:acA2440-75uc; Basler:acA2440-75um",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "MED ace 5.1 MP 75 color",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-5-1-mp-75-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "MED ace 5.1 MP 75 mono",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-5-1-mp-75-mono/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2440-98g5cBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 98.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2440-98g5cbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2440-98g5mBAS",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 98.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2440-98g5mbas/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2440-75uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2440-75uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2440-75um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2440-75um/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0; 12.4",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace; boost; unknown",
+    "camera_models": "Basler:MED ace 12.3 MP 30 color; Basler:MED ace 12.3 MP 30 mono; Basler:acA4112-30uc; Basler:acA4112-30um; Basler:boA4112-68cc; Basler:boA4112-68cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "MED ace 12.3 MP 30 color",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-12-3-mp-30-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "MED ace 12.3 MP 30 mono",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-12-3-mp-30-mono/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4112-30uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": null,
+        "mp": 12.0,
+        "url": "https://www.baslerweb.com/en/shop/aca4112-30uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4112-30um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": null,
+        "mp": 12.0,
+        "url": "https://www.baslerweb.com/en/shop/aca4112-30um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA4112-68cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 68.0,
+        "color": null,
+        "mp": 12.4,
+        "url": "https://www.baslerweb.com/en/shop/boa4112-68cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA4112-68cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 68.0,
+        "color": null,
+        "mp": 12.4,
+        "url": "https://www.baslerweb.com/en/shop/boa4112-68cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX255",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "9.0",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace; boost; unknown",
+    "camera_models": "Basler:MED ace 8.9 MP 42 color; Basler:MED ace 8.9 MP 42 mono; Basler:acA4096-40uc; Basler:acA4096-40um; Basler:boA4096-93cc; Basler:boA4096-93cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "MED ace 8.9 MP 42 color",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 42.0,
+        "color": "Color",
+        "mp": 9.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-8-9-mp-42-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "MED ace 8.9 MP 42 mono",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 42.0,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-8-9-mp-42-mono/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4096-40uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 42.0,
+        "color": null,
+        "mp": 9.0,
+        "url": "https://www.baslerweb.com/en/shop/aca4096-40uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4096-40um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 42.0,
+        "color": null,
+        "mp": 9.0,
+        "url": "https://www.baslerweb.com/en/shop/aca4096-40um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA4096-93cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 93.0,
+        "color": null,
+        "mp": 9.0,
+        "url": "https://www.baslerweb.com/en/shop/boa4096-93cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA4096-93cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 93.0,
+        "color": null,
+        "mp": 9.0,
+        "url": "https://www.baslerweb.com/en/shop/boa4096-93cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace; unknown",
+    "camera_models": "Basler:MED ace 5.1 MP 35 color; Basler:MED ace 5.1 MP 35 mono; Basler:acA2440-20gc; Basler:acA2440-20gm; Basler:acA2440-35uc; Basler:acA2440-35um",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "MED ace 5.1 MP 35 color",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-5-1-mp-35-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "MED ace 5.1 MP 35 mono",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-5-1-mp-35-mono/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2440-20gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2440-20gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2440-20gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2440-20gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2440-35uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2440-35uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2440-35um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2440-35um/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "9.0",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace; unknown",
+    "camera_models": "Basler:MED ace 8.9 MP 32 color; Basler:MED ace 8.9 MP 32 mono; Basler:acA4096-11gc; Basler:acA4096-11gm; Basler:acA4096-30uc; Basler:acA4096-30um",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "MED ace 8.9 MP 32 color",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 9.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-8-9-mp-32-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "MED ace 8.9 MP 32 mono",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-8-9-mp-32-mono/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4096-11gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": null,
+        "mp": 9.0,
+        "url": "https://www.baslerweb.com/en/shop/aca4096-11gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4096-11gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": null,
+        "mp": 9.0,
+        "url": "https://www.baslerweb.com/en/shop/aca4096-11gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4096-30uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": null,
+        "mp": 9.0,
+        "url": "https://www.baslerweb.com/en/shop/aca4096-30uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4096-30um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": null,
+        "mp": 9.0,
+        "url": "https://www.baslerweb.com/en/shop/aca4096-30um/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.3",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace; unknown",
+    "camera_models": "Basler:MED ace 12.3 MP 23 color; Basler:MED ace 12.3 MP 23 mono; Basler:acA4112-20uc; Basler:acA4112-20um; Basler:acA4112-8gc; Basler:acA4112-8gm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "MED ace 12.3 MP 23 color",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-12-3-mp-23-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "MED ace 12.3 MP 23 mono",
+        "series": "unknown",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-12-3-mp-23-mono/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4112-20uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/aca4112-20uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4112-20um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/aca4112-20um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4112-8gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 8.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/aca4112-8gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4112-8gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 8.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://www.baslerweb.com/en/shop/aca4112-8gm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX548",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "5.0",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "dart",
+    "camera_models": "Basler:daA2448-70uc (CS-Mount); Basler:daA2448-70uc (No-Mount); Basler:daA2448-70uc (S-Mount); Basler:daA2448-70um (CS-Mount); Basler:daA2448-70um (No-Mount); Basler:daA2448-70um (S-Mount)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "daA2448-70uc (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2448-70uc-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2448-70uc (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2448-70uc-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2448-70uc (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2448-70uc-s-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2448-70um (CS-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2448-70um-cs-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2448-70um (No-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2448-70um-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2448-70um (S-Mount)",
+        "series": "dart",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2448-70um-s-mount/"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON 5000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 6,
+    "brands": "Basler",
+    "series": "ace; unknown",
+    "camera_models": "Basler:MED ace 5.3 MP 20 color; Basler:MED ace 5.3 MP 20 mono; Basler:acA2500-20gc; Basler:acA2500-20gm; Basler:acA2500-60uc; Basler:acA2500-60um",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "MED ace 5.3 MP 20 color",
+        "series": "unknown",
+        "interface": "GigE",
+        "fps": 21.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-5-3-mp-20-color/"
+      },
+      {
+        "brand": "Basler",
+        "model": "MED ace 5.3 MP 20 mono",
+        "series": "unknown",
+        "interface": "GigE",
+        "fps": 21.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/med-ace-5-3-mp-20-mono/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2500-20gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 21.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2500-20gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2500-20gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 21.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2500-20gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2500-60uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2500-60uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2500-60um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2500-60um/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2.3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "65.0",
+    "camera_count": 4,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA9344-30cc; Basler:boA9344-30cm; Basler:boA9344-70cc; Basler:boA9344-70cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA9344-30cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 30.0,
+        "color": null,
+        "mp": 65.0,
+        "url": "https://www.baslerweb.com/en/shop/boa9344-30cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA9344-30cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 30.0,
+        "color": null,
+        "mp": 65.0,
+        "url": "https://www.baslerweb.com/en/shop/boa9344-30cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA9344-70cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 70.0,
+        "color": null,
+        "mp": 65.0,
+        "url": "https://www.baslerweb.com/en/shop/boa9344-70cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA9344-70cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 70.0,
+        "color": null,
+        "mp": 65.0,
+        "url": "https://www.baslerweb.com/en/shop/boa9344-70cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "12.2",
+    "camera_count": 4,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA4024-29uc; Basler:acA4024-29um; Basler:acA4024-8gc; Basler:acA4024-8gm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA4024-29uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": null,
+        "mp": 12.2,
+        "url": "https://www.baslerweb.com/en/shop/aca4024-29uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4024-29um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": null,
+        "mp": 12.2,
+        "url": "https://www.baslerweb.com/en/shop/aca4024-29um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4024-8gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 8.0,
+        "color": null,
+        "mp": 12.2,
+        "url": "https://www.baslerweb.com/en/shop/aca4024-8gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA4024-8gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 8.0,
+        "color": null,
+        "mp": 12.2,
+        "url": "https://www.baslerweb.com/en/shop/aca4024-8gm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "3.2",
+    "camera_count": 4,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA2040-35gc; Basler:acA2040-35gm; Basler:acA2040-55uc; Basler:acA2040-55um",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA2040-35gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-35gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2040-35gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-35gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2040-55uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-55uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2040-55um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-55um/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX537",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "5.0",
+    "camera_count": 4,
+    "brands": "Basler",
+    "series": "ace 2; boost",
+    "camera_models": "Basler:a2A2448-210cc; Basler:a2A2448-210cm; Basler:boA2448-250cc; Basler:boA2448-250cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A2448-210cc",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 212.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-210cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2448-210cm",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 212.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/a2a2448-210cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA2448-250cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 250.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/boa2448-250cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA2448-250cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 250.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/boa2448-250cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9J003",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "10.0",
+    "camera_count": 4,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA3800-10gc; Basler:acA3800-10gm; Basler:acA3800-14uc; Basler:acA3800-14um",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA3800-10gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": null,
+        "mp": 10.0,
+        "url": "https://www.baslerweb.com/en/shop/aca3800-10gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA3800-10gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": null,
+        "mp": 10.0,
+        "url": "https://www.baslerweb.com/en/shop/aca3800-10gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA3800-14uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": null,
+        "mp": 10.0,
+        "url": "https://www.baslerweb.com/en/shop/aca3800-14uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA3800-14um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": null,
+        "mp": 10.0,
+        "url": "https://www.baslerweb.com/en/shop/aca3800-14um/"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON 1300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "1.3",
+    "camera_count": 4,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA1300-200uc; Basler:acA1300-200um; Basler:acA1300-75gc; Basler:acA1300-75gm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA1300-200uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 203.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1300-200uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1300-200um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 203.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1300-200um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1300-75gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 88.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1300-75gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1300-75gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 88.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1300-75gm/"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON 2000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "2.3",
+    "camera_count": 4,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA1920-150uc; Basler:acA1920-150um; Basler:acA1920-48gc; Basler:acA1920-48gm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA1920-150uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 150.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-150uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-150um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 150.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-150um/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-48gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-48gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1920-48gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1920-48gm/"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON 300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/4\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "0.3",
+    "camera_count": 4,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA640-300gc; Basler:acA640-300gm; Basler:acA640-750uc; Basler:acA640-750um",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA640-300gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 376.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/aca640-300gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA640-300gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 376.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/aca640-300gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA640-750uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 751.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/aca640-750uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA640-750um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 751.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/aca640-750um/"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON 500",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3.6\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "0.48",
+    "camera_count": 4,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA800-200gc; Basler:acA800-200gm; Basler:acA800-510uc; Basler:acA800-510um",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA800-200gc",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 240.0,
+        "color": null,
+        "mp": 0.48,
+        "url": "https://www.baslerweb.com/en/shop/aca800-200gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA800-200gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 240.0,
+        "color": null,
+        "mp": 0.48,
+        "url": "https://www.baslerweb.com/en/shop/aca800-200gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA800-510uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 511.0,
+        "color": null,
+        "mp": 0.48,
+        "url": "https://www.baslerweb.com/en/shop/aca800-510uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA800-510um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 511.0,
+        "color": null,
+        "mp": 0.48,
+        "url": "https://www.baslerweb.com/en/shop/aca800-510um/"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0521",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "5.0",
+    "camera_count": 3,
+    "brands": "Basler",
+    "series": "dart",
+    "camera_models": "Basler:daA2500-60mci (No-Mount); Basler:daA2500-60mci (No-Mount) - Tray (40pcs); Basler:daA2500-60mci (S-Mount) - Tray (40pcs)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "daA2500-60mci (No-Mount)",
+        "series": "dart",
+        "interface": "BCON_MIPI",
+        "fps": 60.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2500-60mci-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2500-60mci (No-Mount) - Tray (40pcs)",
+        "series": "dart",
+        "interface": "BCON_MIPI",
+        "fps": 60.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2500-60mci-no-mount-tray-40pcs/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA2500-60mci (S-Mount) - Tray (40pcs)",
+        "series": "dart",
+        "interface": "BCON_MIPI",
+        "fps": 60.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.baslerweb.com/en/shop/daa2500-60mci-s-mount-tray-40pcs/"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0821",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "8.0",
+    "camera_count": 3,
+    "brands": "Basler",
+    "series": "dart",
+    "camera_models": "Basler:daA3840-30mc (No-Mount); Basler:daA3840-30mc (No-Mount) - Tray (40pcs); Basler:daA3840-30mc (S-Mount) - Tray (40pcs)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "daA3840-30mc (No-Mount)",
+        "series": "dart",
+        "interface": "BCON_MIPI",
+        "fps": 30.0,
+        "color": null,
+        "mp": 8.0,
+        "url": "https://www.baslerweb.com/en/shop/daa3840-30mc-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA3840-30mc (No-Mount) - Tray (40pcs)",
+        "series": "dart",
+        "interface": "BCON_MIPI",
+        "fps": 30.0,
+        "color": null,
+        "mp": 8.0,
+        "url": "https://www.baslerweb.com/en/shop/daa3840-30mc-no-mount-tray-40pcs/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA3840-30mc (S-Mount) - Tray (40pcs)",
+        "series": "dart",
+        "interface": "BCON_MIPI",
+        "fps": 30.0,
+        "color": null,
+        "mp": 8.0,
+        "url": "https://www.baslerweb.com/en/shop/daa3840-30mc-s-mount-tray-40pcs/"
+      }
+    ]
+  },
+  {
+    "sensor": "AR1335",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "13.0",
+    "camera_count": 3,
+    "brands": "Basler",
+    "series": "dart",
+    "camera_models": "Basler:daA4200-30mci (No-Mount); Basler:daA4200-30mci (No-Mount) - Tray (40pcs); Basler:daA4200-30mci (S-Mount) - Tray (40pcs)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "daA4200-30mci (No-Mount)",
+        "series": "dart",
+        "interface": "BCON_MIPI",
+        "fps": 30.0,
+        "color": null,
+        "mp": 13.0,
+        "url": "https://www.baslerweb.com/en/shop/daa4200-30mci-no-mount/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA4200-30mci (No-Mount) - Tray (40pcs)",
+        "series": "dart",
+        "interface": "BCON_MIPI",
+        "fps": 30.0,
+        "color": null,
+        "mp": 13.0,
+        "url": "https://www.baslerweb.com/en/shop/daa4200-30mci-no-mount-tray-40pcs/"
+      },
+      {
+        "brand": "Basler",
+        "model": "daA4200-30mci (S-Mount) - Tray (40pcs)",
+        "series": "dart",
+        "interface": "BCON_MIPI",
+        "fps": 30.0,
+        "color": null,
+        "mp": 13.0,
+        "url": "https://www.baslerweb.com/en/shop/daa4200-30mci-s-mount-tray-40pcs/"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000 NIR-enhanced",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "4.0",
+    "camera_count": 3,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA2040-180kmNIR; Basler:acA2040-25gmNIR; Basler:acA2040-90umNIR",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA2040-180kmNIR",
+        "series": "ace",
+        "interface": "CL",
+        "fps": 180.0,
+        "color": null,
+        "mp": 4.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-180kmnir/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2040-25gmNIR",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 25.0,
+        "color": null,
+        "mp": 4.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-25gmnir/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2040-90umNIR",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": null,
+        "mp": 4.0,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-90umnir/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX487",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "8.1",
+    "camera_count": 3,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A2840-14gmUV; Basler:a2A2840-48umUV; Basler:a2A2840-67g5mUV",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A2840-14gmUV",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-14gmuv/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-48umUV",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 48.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-48umuv/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2840-67g5mUV",
+        "series": "ace 2",
+        "interface": "5GigE",
+        "fps": 67.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2840-67g5muv/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX992",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1,4''",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "5.2",
+    "camera_count": 3,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A2560-131cmSWIR; Basler:a2A2560-20gmSWIR; Basler:a2A2560-70umSWIR",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A2560-131cmSWIR",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 131.0,
+        "color": null,
+        "mp": 5.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2560-131cmswir/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2560-20gmSWIR",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": null,
+        "mp": 5.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2560-20gmswir/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2560-70umSWIR",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 70.0,
+        "color": null,
+        "mp": 5.2,
+        "url": "https://www.baslerweb.com/en/shop/a2a2560-70umswir/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX993",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "3.1",
+    "camera_count": 3,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A2048-110umSWIR; Basler:a2A2048-173cmSWIR; Basler:a2A2048-35gmSWIR",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A2048-110umSWIR",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 110.0,
+        "color": null,
+        "mp": 3.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-110umswir/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-173cmSWIR",
+        "series": "ace 2",
+        "interface": "CXP",
+        "fps": 173.0,
+        "color": null,
+        "mp": 3.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-173cmswir/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A2048-35gmSWIR",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 35.0,
+        "color": null,
+        "mp": 3.1,
+        "url": "https://www.baslerweb.com/en/shop/a2a2048-35gmswir/"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV12000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1.75\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "12.6",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "unknown",
+    "camera_models": "Basler:beA4000-62kc; Basler:beA4000-62km",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "beA4000-62kc",
+        "series": "unknown",
+        "interface": "CL",
+        "fps": 62.0,
+        "color": null,
+        "mp": 12.6,
+        "url": "https://www.baslerweb.com/en/shop/bea4000-62kc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "beA4000-62km",
+        "series": "unknown",
+        "interface": "CL",
+        "fps": 62.0,
+        "color": null,
+        "mp": 12.6,
+        "url": "https://www.baslerweb.com/en/shop/bea4000-62km/"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C661",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "1.3",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA1300-60gmNIR; Basler:acA1300-60gmNIR (CS-Mount)",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA1300-60gmNIR",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1300-60gmnir/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA1300-60gmNIR (CS-Mount)",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/aca1300-60gmnir-cs-mount/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "26.2",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA5120-150cc; Basler:boA5120-150cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA5120-150cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 150.0,
+        "color": null,
+        "mp": 26.2,
+        "url": "https://www.baslerweb.com/en/shop/boa5120-150cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA5120-150cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 150.0,
+        "color": null,
+        "mp": 26.2,
+        "url": "https://www.baslerweb.com/en/shop/boa5120-150cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4521",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "APS-C",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "21.0",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA5120-230cc; Basler:boA5120-230cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA5120-230cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 230.0,
+        "color": null,
+        "mp": 21.0,
+        "url": "https://www.baslerweb.com/en/shop/boa5120-230cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA5120-230cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 230.0,
+        "color": null,
+        "mp": 21.0,
+        "url": "https://www.baslerweb.com/en/shop/boa5120-230cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "3.2",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA2040-120uc; Basler:acA2040-120um",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA2040-120uc",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-120uc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "acA2040-120um",
+        "series": "ace",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://www.baslerweb.com/en/shop/aca2040-120um/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX421",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "3.0",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA1936-400cc; Basler:boA1936-400cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA1936-400cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 400.0,
+        "color": null,
+        "mp": 3.0,
+        "url": "https://www.baslerweb.com/en/shop/boa1936-400cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA1936-400cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 400.0,
+        "color": null,
+        "mp": 3.0,
+        "url": "https://www.baslerweb.com/en/shop/boa1936-400cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX530",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "24.4",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA5328-100cc; Basler:boA5328-100cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA5328-100cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 100.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/boa5328-100cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA5328-100cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 100.0,
+        "color": null,
+        "mp": 24.4,
+        "url": "https://www.baslerweb.com/en/shop/boa5328-100cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX531",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "20.0",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA4504-100cc; Basler:boA4504-100cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA4504-100cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 100.0,
+        "color": null,
+        "mp": 20.0,
+        "url": "https://www.baslerweb.com/en/shop/boa4504-100cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA4504-100cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 100.0,
+        "color": null,
+        "mp": 20.0,
+        "url": "https://www.baslerweb.com/en/shop/boa4504-100cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX532",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "16.1",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA5320-150cc; Basler:boA5320-150cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA5320-150cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 150.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/boa5320-150cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA5320-150cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 150.0,
+        "color": null,
+        "mp": 16.1,
+        "url": "https://www.baslerweb.com/en/shop/boa5320-150cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX535",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA4096-180cc; Basler:boA4096-180cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA4096-180cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 180.0,
+        "color": null,
+        "mp": 12.0,
+        "url": "https://www.baslerweb.com/en/shop/boa4096-180cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA4096-180cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 180.0,
+        "color": null,
+        "mp": 12.0,
+        "url": "https://www.baslerweb.com/en/shop/boa4096-180cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX536",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "8.0",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA2832-190cc; Basler:boA2832-190cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA2832-190cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 190.0,
+        "color": null,
+        "mp": 8.0,
+        "url": "https://www.baslerweb.com/en/shop/boa2832-190cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA2832-190cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 190.0,
+        "color": null,
+        "mp": 8.0,
+        "url": "https://www.baslerweb.com/en/shop/boa2832-190cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX990",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "1.3",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A1280-125umSWIR; Basler:a2A1280-80gmSWIR",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A1280-125umSWIR",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 125.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1280-125umswir/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A1280-80gmSWIR",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 80.0,
+        "color": null,
+        "mp": 1.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a1280-80gmswir/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX991",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/4\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "0.3",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "ace 2",
+    "camera_models": "Basler:a2A640-240gmSWIR; Basler:a2A640-240umSWIR",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "a2A640-240gmSWIR",
+        "series": "ace 2",
+        "interface": "GigE",
+        "fps": 240.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a640-240gmswir/"
+      },
+      {
+        "brand": "Basler",
+        "model": "a2A640-240umSWIR",
+        "series": "ace 2",
+        "interface": "USB3",
+        "fps": 240.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/a2a640-240umswir/"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS 20000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1.3\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "20.0",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA4500-45cc; Basler:boA4500-45cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA4500-45cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 45.0,
+        "color": null,
+        "mp": 20.0,
+        "url": "https://www.baslerweb.com/en/shop/boa4500-45cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA4500-45cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 45.0,
+        "color": null,
+        "mp": 20.0,
+        "url": "https://www.baslerweb.com/en/shop/boa4500-45cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS 32000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "APS-C",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "32.4",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA6500-36cc; Basler:boA6500-36cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA6500-36cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 35.0,
+        "color": null,
+        "mp": 32.4,
+        "url": "https://www.baslerweb.com/en/shop/boa6500-36cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA6500-36cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 35.0,
+        "color": null,
+        "mp": 32.4,
+        "url": "https://www.baslerweb.com/en/shop/boa6500-36cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS 45000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "35 mm",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "44.7",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA8100-16cc; Basler:boA8100-16cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA8100-16cc",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 19.0,
+        "color": null,
+        "mp": 44.7,
+        "url": "https://www.baslerweb.com/en/shop/boa8100-16cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "boA8100-16cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 19.0,
+        "color": null,
+        "mp": 44.7,
+        "url": "https://www.baslerweb.com/en/shop/boa8100-16cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "E2525A-HS",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "25.0",
+    "camera_count": 1,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA5056-95cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA5056-95cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 95.0,
+        "color": null,
+        "mp": 25.0,
+        "url": "https://www.baslerweb.com/en/shop/boa5056-95cm/"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX618 Replacement",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/4\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "0.3",
+    "camera_count": 1,
+    "brands": "Basler",
+    "series": "ace",
+    "camera_models": "Basler:acA640-121gm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "acA640-121gm",
+        "series": "ace",
+        "interface": "GigE",
+        "fps": 134.0,
+        "color": null,
+        "mp": 0.3,
+        "url": "https://www.baslerweb.com/en/shop/aca640-121gm/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX661",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "3.6\"",
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "127.0",
+    "camera_count": 1,
+    "brands": "Basler",
+    "series": "boost",
+    "camera_models": "Basler:boA13440-17cm",
+    "sources": "baslerweb.com/api/magento/products",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "boA13440-17cm",
+        "series": "boost",
+        "interface": "CXP",
+        "fps": 17.0,
+        "color": null,
+        "mp": 127.0,
+        "url": "https://www.baslerweb.com/en/shop/boa13440-17cm/"
+      }
+    ]
+  }
+]

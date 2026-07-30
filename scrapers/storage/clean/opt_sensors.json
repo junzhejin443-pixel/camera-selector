@@ -1,0 +1,101 @@
+[
+  {
+    "sensor": "InGaAs",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1/4",
+    "pixel_um": null,
+    "res_w": 640,
+    "res_h": 512,
+    "res_text": "640x512",
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "0.33; 1.31; 3.15; 5.24",
+    "camera_count": 8,
+    "brands": "OPT",
+    "series": "CM1",
+    "camera_models": "OPT:OPT-CM1-S003-GG1-01; OPT:OPT-CM1-S003T-GG1-01; OPT:OPT-CM1-S013-GG1-01; OPT:OPT-CM1-S013T-GG1-01; OPT:OPT-CM1-S030-GG1-01; OPT:OPT-CM1-S030T-GG1-01; OPT:OPT-CM1-S050-GG1-01; OPT:OPT-CM1-S050T-GG1-01",
+    "sources": "optmv.com camera list API",
+    "cameras": [
+      {
+        "brand": "OPT",
+        "model": "OPT-CM1-S003-GG1-01",
+        "series": "CM1",
+        "interface": "GigE",
+        "fps": 246.0,
+        "color": "SWIR",
+        "mp": 0.33,
+        "url": "https://www.optmv.com/content/details88_379554.html"
+      },
+      {
+        "brand": "OPT",
+        "model": "OPT-CM1-S003T-GG1-01",
+        "series": "CM1",
+        "interface": "GigE",
+        "fps": 246.0,
+        "color": "SWIR",
+        "mp": 0.33,
+        "url": "https://www.optmv.com/content/details88_379685.html"
+      },
+      {
+        "brand": "OPT",
+        "model": "OPT-CM1-S013-GG1-01",
+        "series": "CM1",
+        "interface": "GigE",
+        "fps": 89.8,
+        "color": "SWIR",
+        "mp": 1.31,
+        "url": "https://www.optmv.com/content/details88_379557.html"
+      },
+      {
+        "brand": "OPT",
+        "model": "OPT-CM1-S013T-GG1-01",
+        "series": "CM1",
+        "interface": "GigE",
+        "fps": 89.8,
+        "color": "SWIR",
+        "mp": 1.31,
+        "url": "https://www.optmv.com/content/details88_379691.html"
+      },
+      {
+        "brand": "OPT",
+        "model": "OPT-CM1-S030-GG1-01",
+        "series": "CM1",
+        "interface": "GigE",
+        "fps": 37.0,
+        "color": "SWIR",
+        "mp": 3.15,
+        "url": "https://www.optmv.com/content/details88_379581.html"
+      },
+      {
+        "brand": "OPT",
+        "model": "OPT-CM1-S030T-GG1-01",
+        "series": "CM1",
+        "interface": "GigE",
+        "fps": 37.0,
+        "color": "SWIR",
+        "mp": 3.15,
+        "url": "https://www.optmv.com/content/details88_379703.html"
+      },
+      {
+        "brand": "OPT",
+        "model": "OPT-CM1-S050-GG1-01",
+        "series": "CM1",
+        "interface": "GigE",
+        "fps": 22.4,
+        "color": "SWIR",
+        "mp": 5.24,
+        "url": "https://www.optmv.com/content/details88_379680.html"
+      },
+      {
+        "brand": "OPT",
+        "model": "OPT-CM1-S050T-GG1-01",
+        "series": "CM1",
+        "interface": "GigE",
+        "fps": 22.4,
+        "color": "SWIR",
+        "mp": 5.24,
+        "url": "https://www.optmv.com/content/details88_379705.html"
+      }
+    ]
+  }
+]

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>品牌特色芯片 · 工业相机选型器</title>
+  <link rel="stylesheet" href="css/app.css" />
+  <link rel="stylesheet" href="css/compare.css" />
+  <style>
+    body { --primary: #2563eb; }
+    .bs-layout { display: flex; height: calc(100vh - 56px); overflow: hidden; }
+    .bs-brand-list {
+      width: 220px;
+      min-width: 220px;
+      border-right: 1px solid var(--border);
+      overflow-y: auto;
+      padding: 12px;
+      background: var(--surface);
+    }
+    .bs-brand-list h3 { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin: 0 0 10px; }
+    .bs-brand-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background .1s;
+    }
+    .bs-brand-item:hover { background: var(--hover); }
+    .bs-brand-item.active { background: var(--primary); color: #fff; }
+    .bs-brand-item .bname { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .bs-brand-item .bcnt { font-size: 12px; opacity: .7; flex-shrink: 0; margin-left: 6px; }
+    .bs-main { flex: 1; overflow-y: auto; padding: 20px 24px; }
+    .bs-main h2 { margin: 0 0 6px; font-size: 18px; }
+    .bs-sub { color: var(--muted); font-size: 13px; margin-bottom: 20px; }
+    .bs-toolbar { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; align-items: center; }
+    .bs-toolbar select { padding: 5px 8px; border: 1px solid var(--border); border-radius: 4px; font-size: 13px; }
+    .bs-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .bs-table th { text-align: left; padding: 8px 10px; background: var(--surface); border-bottom: 2px solid var(--border); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; position: sticky; top: 0; }
+    .bs-table td { padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    .bs-table tr:hover td { background: var(--hover); }
+    .bs-table .chip-cell { font-family: monospace; font-weight: 600; color: var(--primary); }
+    .bs-table .vendor-cell { color: var(--muted); font-size: 12px; }
+    .bs-table .rarity { text-align: center; }
+    .bs-table .rarity-bar { display: inline-block; height: 6px; border-radius: 3px; background: var(--primary); vertical-align: middle; }
+    .bs-table .count-cell { text-align: center; color: var(--muted); }
+    .bs-table .vendor-total { font-size: 12px; color: var(--muted); }
+    .bs-placeholder { color: var(--muted); text-align: center; padding: 60px 0; font-size: 15px; }
+    .bs-badge { display: inline-block; padding: 1px 6px; border-radius: 10px; font-size: 11px; background: var(--surface); color: var(--muted); vertical-align: middle; margin-left: 4px; }
+    .bs-badge.rare { background: #dbeafe; color: #1d4ed8; }
+    .bs-badge.common { background: #f3f4f6; color: #6b7280; }
+    .bs-res-bar { display: inline-block; height: 4px; border-radius: 2px; background: #93c5fd; vertical-align: middle; margin-left: 6px; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>工业相机选型器 <span>品牌特色芯片</span></h1>
+      <nav class="top-nav">
+        <a href="index.html">选型浏览</a>
+        <a href="brand_sensors.html" class="active">品牌特色</a>
+        <a href="compare.html">机型对比</a>
+      </nav>
+      <div class="spacer"></div>
+    </header>
+
+    <div class="bs-layout">
+      <!-- 左侧：品牌列表 -->
+      <aside class="bs-brand-list">
+        <h3>品牌 (机型数)</h3>
+        <div id="brand-list"></div>
+      </aside>
+
+      <!-- 右侧：芯片列表 -->
+      <main class="bs-main">
+        <div id="bs-placeholder" class="bs-placeholder">
+          点击左侧品牌，查看其特色芯片
+        </div>
+        <div id="bs-content" hidden>
+          <h2 id="bs-brand-name"></h2>
+          <p class="bs-sub" id="bs-sub"></p>
+          <div class="bs-toolbar">
+            <label>接口
+              <select id="f-iface">
+                <option value="">全部接口</option>
+              </select>
+            </label>
+          </div>
+          <table class="bs-table">
+            <thead>
+              <tr>
+                <th>芯片型号</th>
+                <th>芯片厂商</th>
+                <th class="rarity">稀有度</th>
+                <th class="count-cell">品牌内<br>机型数</th>
+                <th>代表型号</th>
+              </tr>
+            </thead>
+            <tbody id="bs-tbody"></tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="js/shared.js"></script>
+  <script src="js/brand_sensors.js"></script>
+</body>
+</html>

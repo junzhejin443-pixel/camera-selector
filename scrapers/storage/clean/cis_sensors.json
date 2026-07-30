@@ -1,0 +1,1576 @@
+[
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01; 5.07",
+    "camera_count": 6,
+    "brands": "CIS",
+    "series": "VCC-5CL; VCC-5CXP",
+    "camera_models": "CIS:VCC-5CL4M; CIS:VCC-5CL4MHS; CIS:VCC-5CL4R; CIS:VCC-5CL4RHS; CIS:VCC-5CXP4M; CIS:VCC-5CXP4R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-5CL4M",
+        "series": "VCC-5CL",
+        "interface": "CL",
+        "fps": 114.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cl4m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5CL4MHS",
+        "series": "VCC-5CL",
+        "interface": "CL",
+        "fps": 163.4,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cl4mhs"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5CL4R",
+        "series": "VCC-5CL",
+        "interface": "CL",
+        "fps": 114.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cl4r"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5CL4RHS",
+        "series": "VCC-5CL",
+        "interface": "CL",
+        "fps": 163.4,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cl4rhs"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5CXP4M",
+        "series": "VCC-5CXP",
+        "interface": "CXP6",
+        "fps": 108.8,
+        "color": "Mono",
+        "mp": 5.07,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cxp4m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5CXP4R",
+        "series": "VCC-5CXP",
+        "interface": "CXP6",
+        "fps": 108.8,
+        "color": "Color",
+        "mp": 5.07,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cxp4r"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON25K",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "APS-H",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "26.21",
+    "camera_count": 5,
+    "brands": "CIS",
+    "series": "VCC-25CL; VCC-25CXP",
+    "camera_models": "CIS:VCC-25CL1M; CIS:VCC-25CL1R; CIS:VCC-25CXP1M; CIS:VCC-25CXP1MBN; CIS:VCC-25CXP1R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-25CL1M",
+        "series": "VCC-25CL",
+        "interface": "CL",
+        "fps": 5.39,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-25cl1m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-25CL1R",
+        "series": "VCC-25CL",
+        "interface": "CL",
+        "fps": 21.54,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-25cl1r"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-25CXP1M",
+        "series": "VCC-25CXP",
+        "interface": "CXP6",
+        "fps": 81.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-25cxp1m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-25CXP1MBN",
+        "series": "VCC-25CXP",
+        "interface": "CXP6",
+        "fps": 81.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-25cxp1mbn"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-25CXP1R",
+        "series": "VCC-25CXP",
+        "interface": "CXP6",
+        "fps": 81.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-25cxp1r"
+      }
+    ]
+  },
+  {
+    "sensor": "AR2020",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/1.8型",
+    "pixel_um": 1.4,
+    "res_w": 5120,
+    "res_h": 3840,
+    "res_text": "5120x3840",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "19.66",
+    "camera_count": 4,
+    "brands": "CIS",
+    "series": "VCC-20U",
+    "camera_models": "CIS:VCC-20U051M; CIS:VCC-20U051R; CIS:VCC-20U101M; CIS:VCC-20U101R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-20U051M",
+        "series": "VCC-20U",
+        "interface": "USB10",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 19.66,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-20u101m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-20U051R",
+        "series": "VCC-20U",
+        "interface": "USB10",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 19.66,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-20u101r"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-20U101M",
+        "series": "VCC-20U",
+        "interface": "USB10",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 19.66,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-20u101m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-20U101R",
+        "series": "VCC-20U",
+        "interface": "USB10",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 19.66,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-20u101r"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "26.21",
+    "camera_count": 4,
+    "brands": "CIS",
+    "series": "VCC-25CXP",
+    "camera_models": "CIS:VCC-25CXPHSM; CIS:VCC-25CXPHSM-F; CIS:VCC-25CXPHSR; CIS:VCC-25CXPHSR-F",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-25CXPHSM",
+        "series": "VCC-25CXP",
+        "interface": "CXP12",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-25cxphsm-f-vcc-25cxphsm"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-25CXPHSM-F",
+        "series": "VCC-25CXP",
+        "interface": "CXP12",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-25cxphsm-f-vcc-25cxphsm"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-25CXPHSR",
+        "series": "VCC-25CXP",
+        "interface": "CXP12",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-25cxphsr-f-vcc-25cxphsr"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-25CXPHSR-F",
+        "series": "VCC-25CXP",
+        "interface": "CXP12",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-25cxphsr-f-vcc-25cxphsr"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3405",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2/3",
+    "pixel_um": 3.4,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 4,
+    "brands": "CIS",
+    "series": "VCC-5CXP; VCC-5U",
+    "camera_models": "CIS:VCC-5CXPHSM; CIS:VCC-5CXPHSR; CIS:VCC-5U101M; CIS:VCC-5U101R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-5CXPHSM",
+        "series": "VCC-5CXP",
+        "interface": "CXP",
+        "fps": 218.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cxphsm"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5CXPHSR",
+        "series": "VCC-5CXP",
+        "interface": "CXP",
+        "fps": 218.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cxphsr"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5U101M",
+        "series": "VCC-5U",
+        "interface": "USB10",
+        "fps": 187.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5u101m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5U101R",
+        "series": "VCC-5U",
+        "interface": "USB10",
+        "fps": 187.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5u101r"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.29",
+    "camera_count": 4,
+    "brands": "CIS",
+    "series": "VCC-12CL; VCC-12CXP",
+    "camera_models": "CIS:VCC-12CL4M; CIS:VCC-12CL4R; CIS:VCC-12CXP4M; CIS:VCC-12CXP4R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-12CL4M",
+        "series": "VCC-12CL",
+        "interface": "CL",
+        "fps": 62.984,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-12cl4m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-12CL4R",
+        "series": "VCC-12CL",
+        "interface": "CL",
+        "fps": 62.984,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-12cl4r"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-12CXP4M",
+        "series": "VCC-12CXP",
+        "interface": "CXP6",
+        "fps": 64.7,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-12cxp4m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-12CXP4R",
+        "series": "VCC-12CXP",
+        "interface": "CXP",
+        "fps": 64.7,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-12cxp4r"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 3.45,
+    "res_w": 2064,
+    "res_h": 1544,
+    "res_text": "2064x1544",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.19",
+    "camera_count": 4,
+    "brands": "CIS",
+    "series": "VCC-3CL; VCC-HD3; VCC-HD5",
+    "camera_models": "CIS:VCC-3CL5M; CIS:VCC-3CL5R; CIS:VCC-HD3N; CIS:VCC-HD5",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-3CL5M",
+        "series": "VCC-3CL",
+        "interface": "CL",
+        "fps": 55.69,
+        "color": "Mono",
+        "mp": 3.19,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-3cl5m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-3CL5R",
+        "series": "VCC-3CL",
+        "interface": "CL",
+        "fps": 55.69,
+        "color": "Color",
+        "mp": 3.19,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-3cl5r"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-HD3N",
+        "series": "VCC-HD3",
+        "interface": "SDI",
+        "fps": 1920.0,
+        "color": "Color",
+        "mp": 3.19,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-hd3n"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-HD5",
+        "series": "VCC-HD5",
+        "interface": "SDI",
+        "fps": 1920.0,
+        "color": "Color",
+        "mp": 3.19,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-hd5"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9",
+    "pixel_um": 3.45,
+    "res_w": 1456,
+    "res_h": 1088,
+    "res_text": "1456x1088",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.58",
+    "camera_count": 4,
+    "brands": "CIS",
+    "series": "VCC-SXCL; VCC-SXCXP",
+    "camera_models": "CIS:VCC-SXCL5M; CIS:VCC-SXCL5R; CIS:VCC-SXCXP5M; CIS:VCC-SXCXP5R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-SXCL5M",
+        "series": "VCC-SXCL",
+        "interface": "CL",
+        "fps": 74.25,
+        "color": "Mono",
+        "mp": 1.58,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-sxcl5m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-SXCL5R",
+        "series": "VCC-SXCL",
+        "interface": "CL",
+        "fps": 74.25,
+        "color": "Color",
+        "mp": 1.58,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-sxcl5r"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-SXCXP5M",
+        "series": "VCC-SXCXP",
+        "interface": "CXP6",
+        "fps": 172.0,
+        "color": "Mono",
+        "mp": 1.58,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-sxcxp5m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-SXCXP5R",
+        "series": "VCC-SXCXP",
+        "interface": "CXP6",
+        "fps": 172.0,
+        "color": "Color",
+        "mp": 1.58,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-sxcxp5r"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX287",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9",
+    "pixel_um": 6.9,
+    "res_w": 748,
+    "res_h": 544,
+    "res_text": "748x544",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.4; 0.41",
+    "camera_count": 4,
+    "brands": "CIS",
+    "series": "VCC-VCL; VCC-VCXP",
+    "camera_models": "CIS:VCC-VCL5M; CIS:VCC-VCL5R; CIS:VCC-VCXP5M; CIS:VCC-VCXP5R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-VCL5M",
+        "series": "VCC-VCL",
+        "interface": "CL",
+        "fps": 74.25,
+        "color": "Mono",
+        "mp": 0.41,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-vcl5m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-VCL5R",
+        "series": "VCC-VCL",
+        "interface": "CL",
+        "fps": 74.25,
+        "color": "Color",
+        "mp": 0.41,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-vcl5r"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-VCXP5M",
+        "series": "VCC-VCXP",
+        "interface": "CXP3",
+        "fps": 523.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-vcxp5m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-VCXP5R",
+        "series": "VCC-VCXP",
+        "interface": "CXP3",
+        "fps": 523.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-vcxp5r"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX661",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "3.6\"",
+    "pixel_um": 3.45,
+    "res_w": 13408,
+    "res_h": 9528,
+    "res_text": "13408x9528",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "127.75",
+    "camera_count": 4,
+    "brands": "CIS",
+    "series": "VCC-127CXP",
+    "camera_models": "CIS:VCC-127CXP6M; CIS:VCC-127CXP6MHS; CIS:VCC-127CXP6R; CIS:VCC-127CXP6RHS",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-127CXP6M",
+        "series": "VCC-127CXP",
+        "interface": "CXP12",
+        "fps": 4.6,
+        "color": "Mono",
+        "mp": 127.75,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-127cxp6m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-127CXP6MHS",
+        "series": "VCC-127CXP",
+        "interface": "CXP6",
+        "fps": 17.5,
+        "color": "Mono",
+        "mp": 127.75,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-127cxp6mhs"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-127CXP6R",
+        "series": "VCC-127CXP",
+        "interface": "CXP12",
+        "fps": 4.6,
+        "color": "Color",
+        "mp": 127.75,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-127cxp6r"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-127CXP6RHS",
+        "series": "VCC-127CXP",
+        "interface": "CXP6",
+        "fps": 17.5,
+        "color": "Color",
+        "mp": 127.75,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-127cxp6rhs"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON1300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2",
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.31",
+    "camera_count": 4,
+    "brands": "CIS",
+    "series": "VCC-SXCL; VCC-SXCXP",
+    "camera_models": "CIS:VCC-SXCL3M; CIS:VCC-SXCL3R; CIS:VCC-SXCXP3M; CIS:VCC-SXCXP3R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-SXCL3M",
+        "series": "VCC-SXCL",
+        "interface": "CL",
+        "fps": 151.7,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-sxcl3m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-SXCL3R",
+        "series": "VCC-SXCL",
+        "interface": "CL",
+        "fps": 151.7,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-sxcl3r"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-SXCXP3M",
+        "series": "VCC-SXCXP",
+        "interface": "CXP3",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-sxcxp3m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-SXCXP3R",
+        "series": "VCC-SXCXP",
+        "interface": "CXP3",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-sxcxp3r"
+      }
+    ]
+  },
+  {
+    "sensor": "Python5000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1\"",
+    "pixel_um": 4.8,
+    "res_w": 2592,
+    "res_h": 2048,
+    "res_text": "2592x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono; NIR",
+    "mp_variants": "5.31",
+    "camera_count": 4,
+    "brands": "CIS",
+    "series": "VCC-5CXP",
+    "camera_models": "CIS:VCC-5CXP3M; CIS:VCC-5CXP3NIR; CIS:VCC-5CXP3R; CIS:VCC-5CXP3RNON",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-5CXP3M",
+        "series": "VCC-5CXP",
+        "interface": "CXP6",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 5.31,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cxp3m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5CXP3NIR",
+        "series": "VCC-5CXP",
+        "interface": "CXP6",
+        "fps": 14.0,
+        "color": "NIR",
+        "mp": 5.31,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cxp3nir"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5CXP3R",
+        "series": "VCC-5CXP",
+        "interface": "CXP6",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 5.31,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cxp3r"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5CXP3RNON",
+        "series": "VCC-5CXP",
+        "interface": "CXP6",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 5.31,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cxp3rnon"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS45000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "35mm Full",
+    "pixel_um": 3.2,
+    "res_w": 7680,
+    "res_h": 4320,
+    "res_text": "7680x4320",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "33.18",
+    "camera_count": 3,
+    "brands": "CIS",
+    "series": "VCC-8K1",
+    "camera_models": "CIS:VCC-8K1; CIS:VCC-8K1-EF; CIS:VCC-8K1-PL",
+    "sources": "ciscorp.co.jp/detail; ciscorp.co.jp/list",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-8K1",
+        "series": "VCC-8K1",
+        "interface": "SDI",
+        "fps": 7680.0,
+        "color": "Color",
+        "mp": 33.18,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-8k1"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-8K1-EF",
+        "series": "VCC-8K1",
+        "interface": "SDI",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 33.18,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-8k1"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-8K1-PL",
+        "series": "VCC-8K1",
+        "interface": "SDI",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 33.18,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-8k1"
+      }
+    ]
+  },
+  {
+    "sensor": "120MXS",
+    "chip_vendor_guess": "Canon",
+    "optical_format": "APS-H",
+    "pixel_um": 2.2,
+    "res_w": 13264,
+    "res_h": 9180,
+    "res_text": "13264x9180",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "121.76",
+    "camera_count": 2,
+    "brands": "CIS",
+    "series": "VCC-120CXP",
+    "camera_models": "CIS:VCC-120CXP1M; CIS:VCC-120CXP1R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-120CXP1M",
+        "series": "VCC-120CXP",
+        "interface": "CXP6",
+        "fps": 9.39,
+        "color": "Mono",
+        "mp": 121.76,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-120cxp1m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-120CXP1R",
+        "series": "VCC-120CXP",
+        "interface": "CXP6",
+        "fps": 9.39,
+        "color": "Color",
+        "mp": 121.76,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-120cxp1r"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3412",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1型",
+    "pixel_um": 3.4,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.58",
+    "camera_count": 2,
+    "brands": "CIS",
+    "series": "VCC-12CXP",
+    "camera_models": "CIS:VCC-12CXPHSM; CIS:VCC-12CXPHSR",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-12CXPHSM",
+        "series": "VCC-12CXP",
+        "interface": "CXP",
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-12cxphsm"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-12CXPHSR",
+        "series": "VCC-12CXP",
+        "interface": "CXP",
+        "fps": 92.0,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-12cxphsr"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4521",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "APS-H",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 4096,
+    "res_text": "5120x4096",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.97",
+    "camera_count": 2,
+    "brands": "CIS",
+    "series": "VCC-21CoF",
+    "camera_models": "CIS:VCC-21CoF2M; CIS:VCC-21CoF2R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-21CoF2M",
+        "series": "VCC-21CoF",
+        "interface": "CXP-over-Fiber",
+        "fps": 526.0,
+        "color": "Mono",
+        "mp": 20.97,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-21cof2m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-21CoF2R",
+        "series": "VCC-21CoF",
+        "interface": "CXP-over-Fiber",
+        "fps": 526.0,
+        "color": "Color",
+        "mp": 20.97,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-21cof2r"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.07",
+    "camera_count": 2,
+    "brands": "CIS",
+    "series": "VCC-5CL",
+    "camera_models": "CIS:VCC-5CL5M; CIS:VCC-5CL5R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-5CL5M",
+        "series": "VCC-5CL",
+        "interface": "CL",
+        "fps": 35.85,
+        "color": "Mono",
+        "mp": 5.07,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cl5m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5CL5R",
+        "series": "VCC-5CL",
+        "interface": "CL",
+        "fps": 35.84,
+        "color": "Color",
+        "mp": 5.07,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cl5r"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX422",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7",
+    "pixel_um": 4.5,
+    "res_w": 1632,
+    "res_h": 1248,
+    "res_text": "1632x1248",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.04",
+    "camera_count": 2,
+    "brands": "CIS",
+    "series": "VCC-2CXP",
+    "camera_models": "CIS:VCC-2CXP6M; CIS:VCC-2CXP6R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-2CXP6M",
+        "series": "VCC-2CXP",
+        "interface": "CXP6",
+        "fps": 3.0,
+        "color": "Mono",
+        "mp": 2.04,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-2cxp6m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-2CXP6R",
+        "series": "VCC-2CXP",
+        "interface": "CXP6",
+        "fps": 3.0,
+        "color": "Color",
+        "mp": 2.04,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-2cxp6r"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX531",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4512,
+    "res_h": 4512,
+    "res_text": "4512x4512",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.36",
+    "camera_count": 2,
+    "brands": "CIS",
+    "series": "VCC-20CXP",
+    "camera_models": "CIS:VCC-20CXP6M; CIS:VCC-20CXP6R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-20CXP6M",
+        "series": "VCC-20CXP",
+        "interface": "CXP12",
+        "fps": 79.6,
+        "color": "Mono",
+        "mp": 20.36,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-20cxp6m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-20CXP6R",
+        "series": "VCC-20CXP",
+        "interface": "CXP12",
+        "fps": 79.6,
+        "color": "Color",
+        "mp": 20.36,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-20cxp6r"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX547",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 2.74,
+    "res_w": 2472,
+    "res_h": 2064,
+    "res_text": "2472x2064",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.1",
+    "camera_count": 2,
+    "brands": "CIS",
+    "series": "VCC-5CXP",
+    "camera_models": "CIS:VCC-5CXP7M; CIS:VCC-5CXP7R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-5CXP7M",
+        "series": "VCC-5CXP",
+        "interface": "CXP6",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cxp7m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5CXP7R",
+        "series": "VCC-5CXP",
+        "interface": "CXP6",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cxp7r"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX778",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.8",
+    "pixel_um": 1.45,
+    "res_w": 3840,
+    "res_h": 2160,
+    "res_text": "3840x2160",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "8.29",
+    "camera_count": 2,
+    "brands": "CIS",
+    "series": "VCC-8U",
+    "camera_models": "CIS:VCC-8U051C; CIS:VCC-8U101C",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-8U051C",
+        "series": "VCC-8U",
+        "interface": "USB10",
+        "fps": 27.0,
+        "color": "Color",
+        "mp": 8.29,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-8u101c"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-8U101C",
+        "series": "VCC-8U",
+        "interface": "USB10",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 8.29,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-8u101c"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX900",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3.1",
+    "pixel_um": 2.25,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.15",
+    "camera_count": 2,
+    "brands": "CIS",
+    "series": "VCC-3U",
+    "camera_models": "CIS:VCC-3U051M; CIS:VCC-3U051R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-3U051M",
+        "series": "VCC-3U",
+        "interface": "USB5",
+        "fps": 125.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-3u051m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-3U051R",
+        "series": "VCC-3U",
+        "interface": "USB5",
+        "fps": 125.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-3u051r"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX992",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.4",
+    "pixel_um": 3.45,
+    "res_w": 2592,
+    "res_h": 2056,
+    "res_text": "2592x2056",
+    "shutter_variants": "Global",
+    "color_variants": "SWIR",
+    "mp_variants": "5.33",
+    "camera_count": 2,
+    "brands": "CIS",
+    "series": "VCC-5CXP; VCC-5U",
+    "camera_models": "CIS:VCC-5CXP1SW; CIS:VCC-5U101SW",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-5CXP1SW",
+        "series": "VCC-5CXP",
+        "interface": "CXP",
+        "fps": 131.0,
+        "color": "SWIR",
+        "mp": 5.33,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5cxp1sw"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-5U101SW",
+        "series": "VCC-5U",
+        "interface": "USB10",
+        "fps": 131.0,
+        "color": "SWIR",
+        "mp": 5.33,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5u101sw"
+      }
+    ]
+  },
+  {
+    "sensor": "LI8030SAM",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "TBD",
+    "pixel_um": 1.5,
+    "res_w": 24592,
+    "res_h": 16704,
+    "res_text": "24592x16704",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "410.78",
+    "camera_count": 2,
+    "brands": "CIS",
+    "series": "VCC-400CXP",
+    "camera_models": "CIS:VCC-400CXP1M; CIS:VCC-400CXP1R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-400CXP1M",
+        "series": "VCC-400CXP",
+        "interface": "CXP",
+        "fps": 8.0,
+        "color": "Mono",
+        "mp": 410.78,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-400cxp1m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-400CXP1R",
+        "series": "VCC-400CXP",
+        "interface": "CXP",
+        "fps": 8.0,
+        "color": "Color",
+        "mp": 410.78,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-400cxp1r"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/4",
+    "pixel_um": 4.8,
+    "res_w": 640,
+    "res_h": 480,
+    "res_text": "640x480",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.31",
+    "camera_count": 2,
+    "brands": "CIS",
+    "series": "VCC-VCL",
+    "camera_models": "CIS:VCC-VCL3M; CIS:VCC-VCL3R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-VCL3M",
+        "series": "VCC-VCL",
+        "interface": "CL",
+        "fps": 537.6,
+        "color": "Mono",
+        "mp": 0.31,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-vcl3m"
+      },
+      {
+        "brand": "CIS",
+        "model": "VCC-VCL3R",
+        "series": "VCC-VCL",
+        "interface": "CL",
+        "fps": 537.6,
+        "color": "Color",
+        "mp": 0.31,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-vcl3r"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4510",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "4/3",
+    "pixel_um": 4.5,
+    "res_w": 4608,
+    "res_h": 2176,
+    "res_text": "4608x2176",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "10.03",
+    "camera_count": 1,
+    "brands": "CIS",
+    "series": "VCC-10CoF",
+    "camera_models": "CIS:VCC-10CoF2M",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-10CoF2M",
+        "series": "VCC-10CoF",
+        "interface": "CXP-over-Fiber",
+        "fps": 1098.0,
+        "color": "Mono",
+        "mp": 10.03,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-10cof2m"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX305",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.0\"",
+    "pixel_um": 3.45,
+    "res_w": 3840,
+    "res_h": 2160,
+    "res_text": "3840x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "8.29",
+    "camera_count": 1,
+    "brands": "CIS",
+    "series": "VCC-4K2",
+    "camera_models": "CIS:VCC-4K2",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-4K2",
+        "series": "VCC-4K2",
+        "interface": null,
+        "fps": 3840.0,
+        "color": "Color",
+        "mp": 8.29,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-4k2"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX327",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.8",
+    "pixel_um": 2.9,
+    "res_w": 1945,
+    "res_h": 1097,
+    "res_text": "1945x1097",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "2.13",
+    "camera_count": 1,
+    "brands": "CIS",
+    "series": "VCC-HD4",
+    "camera_models": "CIS:VCC-HD4",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-HD4",
+        "series": "VCC-HD4",
+        "interface": "SDI",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.13,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-hd4"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 4608,
+    "res_text": "5328x4608",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "24.55",
+    "camera_count": 1,
+    "brands": "CIS",
+    "series": "VCC-24CXP",
+    "camera_models": "CIS:VCC-24CXP7M",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-24CXP7M",
+        "series": "VCC-24CXP",
+        "interface": "CXP6",
+        "fps": 11.1,
+        "color": "Mono",
+        "mp": 24.55,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-24cxp7m"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX568",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 2.74,
+    "res_w": 2472,
+    "res_h": 2064,
+    "res_text": "2472x2064",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "5.1",
+    "camera_count": 1,
+    "brands": "CIS",
+    "series": "VCC-5A1M",
+    "camera_models": "CIS:VCC-5A1M",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-5A1M",
+        "series": "VCC-5A1M",
+        "interface": "MIPI",
+        "fps": 96.2,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-5a1m"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX678AAQR1",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 2.0,
+    "res_w": 3840,
+    "res_h": 2160,
+    "res_text": "3840x2160",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "8.29",
+    "camera_count": 1,
+    "brands": "CIS",
+    "series": "VCC-4K5",
+    "camera_models": "CIS:VCC-4K5",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-4K5",
+        "series": "VCC-4K5",
+        "interface": "SDI",
+        "fps": 4.0,
+        "color": "Color",
+        "mp": 8.29,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-4k5"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX990",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2",
+    "pixel_um": 5.0,
+    "res_w": 1296,
+    "res_h": 1032,
+    "res_text": "1296x1032",
+    "shutter_variants": "Global",
+    "color_variants": "SWIR",
+    "mp_variants": "1.34",
+    "camera_count": 1,
+    "brands": "CIS",
+    "series": "VCC-SXCXP",
+    "camera_models": "CIS:VCC-SXCXP1SW",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-SXCXP1SW",
+        "series": "VCC-SXCXP",
+        "interface": "CXP",
+        "fps": 134.73,
+        "color": "SWIR",
+        "mp": 1.34,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-sxcxp1sw"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX993",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 3.45,
+    "res_w": 2080,
+    "res_h": 1544,
+    "res_text": "2080x1544",
+    "shutter_variants": "Global",
+    "color_variants": "SWIR",
+    "mp_variants": "3.21",
+    "camera_count": 1,
+    "brands": "CIS",
+    "series": "VCC-3CXP",
+    "camera_models": "CIS:VCC-3CXP1SW",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-3CXP1SW",
+        "series": "VCC-3CXP",
+        "interface": "CXP",
+        "fps": 173.0,
+        "color": "SWIR",
+        "mp": 3.21,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-3cxp1sw"
+      }
+    ]
+  },
+  {
+    "sensor": "LI8020SA",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "APS-H",
+    "pixel_um": 1.5,
+    "res_w": 19568,
+    "res_h": 12588,
+    "res_text": "19568x12588",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "246.32",
+    "camera_count": 1,
+    "brands": "CIS",
+    "series": "VCC-250CXP",
+    "camera_models": "CIS:VCC-250CXP1R",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-250CXP1R",
+        "series": "VCC-250CXP",
+        "interface": "CXP6",
+        "fps": 5.0,
+        "color": "Color",
+        "mp": 246.32,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-250cxp1r"
+      }
+    ]
+  },
+  {
+    "sensor": "LI8020SAM",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "APS-H",
+    "pixel_um": 1.5,
+    "res_w": 19568,
+    "res_h": 12588,
+    "res_text": "19568x12588",
+    "shutter_variants": "Rolling",
+    "color_variants": "Mono",
+    "mp_variants": "246.32",
+    "camera_count": 1,
+    "brands": "CIS",
+    "series": "VCC-250CXP",
+    "camera_models": "CIS:VCC-250CXP1M",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-250CXP1M",
+        "series": "VCC-250CXP",
+        "interface": "CXP6",
+        "fps": 5.0,
+        "color": "Mono",
+        "mp": 246.32,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-250cxp1m"
+      }
+    ]
+  },
+  {
+    "sensor": "Python2000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "2/3",
+    "pixel_um": 4.8,
+    "res_w": 1984,
+    "res_h": 1264,
+    "res_text": "1984x1264",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "2.51",
+    "camera_count": 1,
+    "brands": "CIS",
+    "series": "VCC-2CXP",
+    "camera_models": "CIS:VCC-2CXP2M",
+    "sources": "ciscorp.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "CIS",
+        "model": "VCC-2CXP2M",
+        "series": "VCC-2CXP",
+        "interface": "CXP3",
+        "fps": 41.7,
+        "color": "Mono",
+        "mp": 2.51,
+        "url": "https://www.ciscorp.co.jp/en/product/camera/vcc-2cxp2m"
+      }
+    ]
+  }
+]

@@ -1,0 +1,874 @@
+[
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0; 5.1",
+    "camera_count": 4,
+    "brands": "Lumenera",
+    "series": "LT-Board; LT-USB3",
+    "camera_models": "Lumenera:LT-C2420; Lumenera:LT-C2420B; Lumenera:LT-M2420; Lumenera:LT-M2420B",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C2420",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C2420&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-C2420B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-C2420B&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M2420",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M2420&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M2420B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-M2420B&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.1",
+    "camera_count": 4,
+    "brands": "Lumenera",
+    "series": "LT-Board; LT-USB3",
+    "camera_models": "Lumenera:LT-C2020; Lumenera:LT-C2020B; Lumenera:LT-M2020; Lumenera:LT-M2020B",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C2020",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C2020&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-C2020B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-C2020B&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M2020",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M2020&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M2020B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-M2020B&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.9",
+    "camera_count": 4,
+    "brands": "Lumenera",
+    "series": "LT-Board; LT-USB3",
+    "camera_models": "Lumenera:LT-C4030; Lumenera:LT-C4030B; Lumenera:LT-M4030; Lumenera:LT-M4030B",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C4030",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C4030&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-C4030B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-C4030B&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M4030",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M4030&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M4030B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-M4030B&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.3",
+    "camera_count": 4,
+    "brands": "Lumenera",
+    "series": "LT-Board; LT-USB3",
+    "camera_models": "Lumenera:LT-C4020; Lumenera:LT-C4020B; Lumenera:LT-M4020; Lumenera:LT-M4020B",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C4020",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C4020&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-C4020B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-C4020B&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M4020",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M4020&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M4020B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-M4020B&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX334",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.0,
+    "res_w": 3840,
+    "res_h": 2160,
+    "res_text": "3840x2160",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.2",
+    "camera_count": 4,
+    "brands": "Lumenera",
+    "series": "LT-Board; LT-USB3",
+    "camera_models": "Lumenera:LT-C3840; Lumenera:LT-C3840B; Lumenera:LT-M3840; Lumenera:LT-M3840B",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C3840",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 44.0,
+        "color": "Color",
+        "mp": 8.2,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C3840&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-C3840B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 44.0,
+        "color": "Color",
+        "mp": 8.2,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-C3840B&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M3840",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 44.0,
+        "color": "Mono",
+        "mp": 8.2,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M3840&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M3840B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 44.0,
+        "color": "Mono",
+        "mp": 8.2,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-M3840B&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX392",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 4,
+    "brands": "Lumenera",
+    "series": "LT-Board; LT-USB3",
+    "camera_models": "Lumenera:LT-C1950; Lumenera:LT-C1950B; Lumenera:LT-M1950; Lumenera:LT-M1950B",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C1950",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 162.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C1950&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-C1950B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 162.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-C1950B&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M1950",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 162.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M1950&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M1950B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 162.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-M1950B&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX428",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 4.5,
+    "res_w": 3208,
+    "res_h": 2200,
+    "res_text": "3208x2200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "7.1",
+    "camera_count": 4,
+    "brands": "Lumenera",
+    "series": "LT-Board; LT-USB3",
+    "camera_models": "Lumenera:LT-C3200; Lumenera:LT-C3200B; Lumenera:LT-M3200; Lumenera:LT-M3200B",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C3200",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 7.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C3200&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-C3200B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 7.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-C3200B&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M3200",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 7.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M3200&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M3200B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 7.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-M3200B&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX430",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 4.5,
+    "res_w": 1624,
+    "res_h": 1240,
+    "res_text": "1624x1240",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 4,
+    "brands": "Lumenera",
+    "series": "LT-Board; LT-USB3",
+    "camera_models": "Lumenera:LT-C1630; Lumenera:LT-C1630B; Lumenera:LT-M1630; Lumenera:LT-M1630B",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C1630",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 86.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C1630&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-C1630B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 86.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-C1630B&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M1630",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 86.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M1630&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M1630B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 86.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-M1630B&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX432",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 9.0,
+    "res_w": 1608,
+    "res_h": 1104,
+    "res_text": "1608x1104",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.7",
+    "camera_count": 4,
+    "brands": "Lumenera",
+    "series": "LT-Board; LT-USB3",
+    "camera_models": "Lumenera:LT-C1610; Lumenera:LT-C1610B; Lumenera:LT-M1610; Lumenera:LT-M1610B",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C1610",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 96.0,
+        "color": "Color",
+        "mp": 1.7,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C1610&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-C1610B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 96.0,
+        "color": "Color",
+        "mp": 1.7,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-C1610B&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M1610",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 96.0,
+        "color": "Mono",
+        "mp": 1.7,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M1610&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M1610B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 96.0,
+        "color": "Mono",
+        "mp": 1.7,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-M1610B&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "19.9",
+    "camera_count": 2,
+    "brands": "Lumenera",
+    "series": "LT-USB3",
+    "camera_models": "Lumenera:LT-C5500; Lumenera:LT-M5500",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C5500",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 19.6,
+        "color": "Color",
+        "mp": 19.9,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C5500&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M5500",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 19.6,
+        "color": "Mono",
+        "mp": 19.9,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M5500&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.1",
+    "camera_count": 2,
+    "brands": "Lumenera",
+    "series": "LT-USB3",
+    "camera_models": "Lumenera:LT-C2450; Lumenera:LT-M2450",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C2450",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 93.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C2450&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M2450",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 93.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M2450&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.1",
+    "camera_count": 2,
+    "brands": "Lumenera",
+    "series": "LT-USB3",
+    "camera_models": "Lumenera:LT-C2050; Lumenera:LT-M2050",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C2050",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 151.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C2050&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M2050",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 151.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M2050&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX255",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.9",
+    "camera_count": 2,
+    "brands": "Lumenera",
+    "series": "LT-USB3",
+    "camera_models": "Lumenera:LT-C4060; Lumenera:LT-M4060",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C4060",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 56.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C4060&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M4060",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 56.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M4060&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX327",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.9,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "2.1",
+    "camera_count": 2,
+    "brands": "Lumenera",
+    "series": "LT-Board; LT-USB3",
+    "camera_models": "Lumenera:LT-C1900; Lumenera:LT-C1900B",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C1900",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C1900&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-C1900B",
+        "series": "LT-Board",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-board-level/?model=LT-C1900B&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX342",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 6464,
+    "res_h": 4852,
+    "res_text": "6464x4852",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "31.4",
+    "camera_count": 2,
+    "brands": "Lumenera",
+    "series": "LT-USB3",
+    "camera_models": "Lumenera:LT-C6480; Lumenera:LT-M6480",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C6480",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 17.0,
+        "color": "Color",
+        "mp": 31.4,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C6480&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M6480",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 17.0,
+        "color": "Mono",
+        "mp": 31.4,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M6480&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX367",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 5472,
+    "res_h": 3672,
+    "res_text": "5472x3672",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "19.6",
+    "camera_count": 2,
+    "brands": "Lumenera",
+    "series": "LT-USB3",
+    "camera_models": "Lumenera:LT-C4430; Lumenera:LT-M4430",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C4430",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 28.0,
+        "color": "Color",
+        "mp": 19.6,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C4430&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M4430",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 28.0,
+        "color": "Mono",
+        "mp": 19.6,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M4430&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX387",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 5472,
+    "res_h": 3084,
+    "res_text": "5472x3084",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.8",
+    "camera_count": 2,
+    "brands": "Lumenera",
+    "series": "LT-USB3",
+    "camera_models": "Lumenera:LT-C5470; Lumenera:LT-M5470",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-C5470",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 16.8,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-C5470&vertical=machine%20vision&segment=iis"
+      },
+      {
+        "brand": "Lumenera",
+        "model": "LT-M5470",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 16.8,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M5470&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "12.3",
+    "camera_count": 1,
+    "brands": "Lumenera",
+    "series": "LT-USB3",
+    "camera_models": "Lumenera:LT-M4040",
+    "sources": "teledynevisionsolutions.com LT series tables",
+    "cameras": [
+      {
+        "brand": "Lumenera",
+        "model": "LT-M4040",
+        "series": "LT-USB3",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.teledynevisionsolutions.com/products/lt-series-usb3/?model=LT-M4040&vertical=machine%20vision&segment=iis"
+      }
+    ]
+  }
+]

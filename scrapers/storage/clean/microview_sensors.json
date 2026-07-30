@@ -1,0 +1,2170 @@
+[
+  {
+    "sensor": "PYTHON1300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 11,
+    "brands": "微视",
+    "series": "RS; SW",
+    "camera_models": "微视:RS-A1302-GM80; 微视:RS-A1307-CC210; 微视:RS-A1307-CM210; 微视:RS-A1320-UC210; 微视:RS-A1320-UM210; 微视:SW-1302-UM170; 微视:SW-A1302-GC90; 微视:SW-A1302-UC210; 微视:SW-A1302-UM210; 微视:SW-A1308-GC60; 微视:SW-A1308-GM60",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "RS-A1302-GM80",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 80.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1307-CC210",
+        "series": "RS",
+        "interface": "CL",
+        "fps": 210.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1307-CM210",
+        "series": "RS",
+        "interface": "CL",
+        "fps": 210.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1320-UC210",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 210.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1320-UM210",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 210.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "SW-1302-UM170",
+        "series": "SW",
+        "interface": "USB3",
+        "fps": 170.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "SW-A1302-GC90",
+        "series": "SW",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "SW-A1302-UC210",
+        "series": "SW",
+        "interface": "USB3",
+        "fps": 205.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "SW-A1302-UM210",
+        "series": "SW",
+        "interface": "USB3",
+        "fps": 205.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "SW-A1308-GC60",
+        "series": "SW",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "SW-A1308-GM60",
+        "series": "SW",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C570",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8",
+    "pixel_um": 4.5,
+    "res_w": 1600,
+    "res_h": 1200,
+    "res_text": "1600x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 8,
+    "brands": "微视",
+    "series": "MV; RS",
+    "camera_models": "微视:MVC2300F; 微视:MVC2300MF; 微视:RS-A2300-GC50; 微视:RS-A2300-GC60; 微视:RS-A2300-GM50; 微视:RS-A2300-GM60; 微视:RS-A2300-UC; 微视:RS-A2300-UM",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "MVC2300F",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "MVC2300MF",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A2300-GC50",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A2300-GC60",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A2300-GM50",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A2300-GM60",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A2300-UC",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A2300-UM",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C560",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8",
+    "pixel_um": 5.3,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 6,
+    "brands": "微视",
+    "series": "MV; RS",
+    "camera_models": "微视:MVC1300F; 微视:MVC1300MF; 微视:RS-A1300-GC60; 微视:RS-A1300-GM60; 微视:RS-A1300-UC; 微视:RS-A1300-UM",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "MVC1300F",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "MVC1300MF",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1300-GC60",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1300-GM60",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1300-UC",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1300-UM",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "LUX19HS",
+    "chip_vendor_guess": "Luxima/Alexima",
+    "optical_format": "4/3\"",
+    "pixel_um": 10.0,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 6,
+    "brands": "微视",
+    "series": "HK",
+    "camera_models": "微视:HK-A2001-CHC1000S; 微视:HK-A2001-CHC2500M; 微视:HK-A2001-CHC2500Q; 微视:HK-A2001-CHM1000S; 微视:HK-A2001-CHM2500M; 微视:HK-A2001-CHM2500Q",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "HK-A2001-CHC1000S",
+        "series": "HK",
+        "interface": "10GigE",
+        "fps": 1000.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "HK-A2001-CHC2500M",
+        "series": "HK",
+        "interface": "USB2",
+        "fps": 2500.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "HK-A2001-CHC2500Q",
+        "series": "HK",
+        "interface": "10GigE",
+        "fps": 2500.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "HK-A2001-CHM1000S",
+        "series": "HK",
+        "interface": "10GigE",
+        "fps": 1000.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "HK-A2001-CHM2500M",
+        "series": "HK",
+        "interface": "USB2",
+        "fps": 2500.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "HK-A2001-CHM2500Q",
+        "series": "HK",
+        "interface": "10GigE",
+        "fps": 2500.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9J003",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.3",
+    "pixel_um": 1.67,
+    "res_w": 3840,
+    "res_h": 2748,
+    "res_text": "3840x2748",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "10.0",
+    "camera_count": 6,
+    "brands": "微视",
+    "series": "MV; RS",
+    "camera_models": "微视:MVC10KF-M00; 微视:MVC10KMF-M00; 微视:RS-A10K-GC7; 微视:RS-A10K-GM7; 微视:RS-A10k-UC; 微视:RS-A10k-UM",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "MVC10KF-M00",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 4.0,
+        "color": "Color",
+        "mp": 10.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "MVC10KMF-M00",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 4.0,
+        "color": "Mono",
+        "mp": 10.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A10K-GC7",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 7.5,
+        "color": "Color",
+        "mp": 10.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A10K-GM7",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 7.5,
+        "color": "Mono",
+        "mp": 10.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A10k-UC",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 7.0,
+        "color": "Color",
+        "mp": 10.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A10k-UM",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 7.0,
+        "color": "Mono",
+        "mp": 10.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9P031",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5",
+    "pixel_um": 2.2,
+    "res_w": 2588,
+    "res_h": 1940,
+    "res_text": "2588x1940",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 6,
+    "brands": "微视",
+    "series": "MV; RS",
+    "camera_models": "微视:MVC5001F-M00; 微视:MVC5001MF-M00; 微视:RS-A5001-GC14; 微视:RS-A5001-GM14; 微视:RS-A5001-UC; 微视:RS-A5001-UM",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "MVC5001F-M00",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 7.5,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "MVC5001MF-M00",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 7.5,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A5001-GC14",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A5001-GM14",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A5001-UC",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A5001-UM",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9V024",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": 6.0,
+    "res_w": 752,
+    "res_h": 480,
+    "res_text": "752x480",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.4",
+    "camera_count": 6,
+    "brands": "微视",
+    "series": "MV; RS",
+    "camera_models": "微视:MVC360F; 微视:MVC360MF; 微视:RS-A361-GC100; 微视:RS-A361-GC60; 微视:RS-A361-GM100; 微视:RS-A361-GM60",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "MVC360F",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "MVC360MF",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A361-GC100",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 100.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A361-GC60",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A361-GM100",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 100.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A361-GM60",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "26.21",
+    "camera_count": 5,
+    "brands": "微视",
+    "series": "CDM",
+    "camera_models": "微视:CDM-A25010-PGC4; 微视:CDM-A25010-PGM4; 微视:CDM-A25010-UC14; 微视:CDM-A25010-UM14; 微视:CDM-A25011-CM30",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDM-A25010-PGC4",
+        "series": "CDM",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3615&project_id=1836"
+      },
+      {
+        "brand": "微视",
+        "model": "CDM-A25010-PGM4",
+        "series": "CDM",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3615&project_id=1836"
+      },
+      {
+        "brand": "微视",
+        "model": "CDM-A25010-UC14",
+        "series": "CDM",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3619&project_id=1836"
+      },
+      {
+        "brand": "微视",
+        "model": "CDM-A25010-UM14",
+        "series": "CDM",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3619&project_id=1836"
+      },
+      {
+        "brand": "微视",
+        "model": "CDM-A25011-CM30",
+        "series": "CDM",
+        "interface": "CL",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3620&project_id=1836"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0; 5.01",
+    "camera_count": 5,
+    "brands": "微视",
+    "series": "CDB; CDF; SW",
+    "camera_models": "微视:CDB-A5010-PGC20; 微视:CDB-A5010-PGM20; 微视:CDF-A5005-UC35; 微视:CDF-A5005-UM35; 微视:SW-A5010-GM23",
+    "sources": "microview.com.cn; offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDB-A5010-PGC20",
+        "series": "CDB",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3632&project_id=1846"
+      },
+      {
+        "brand": "微视",
+        "model": "CDB-A5010-PGM20",
+        "series": "CDB",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3632&project_id=1846"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A5005-UC35",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3608&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A5005-UM35",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3608&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "SW-A5010-GM23",
+        "series": "SW",
+        "interface": "GigE",
+        "fps": 23.5,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "AM41",
+    "chip_vendor_guess": "Alexima",
+    "optical_format": "4/3\"",
+    "pixel_um": 7.0,
+    "res_w": 2336,
+    "res_h": 1728,
+    "res_text": "2336x1728",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "4.0",
+    "camera_count": 4,
+    "brands": "微视",
+    "series": "HK",
+    "camera_models": "微视:HK-A4000-CC200; 微视:HK-A4000-CM200; 微视:HK-A4000-TC500; 微视:HK-A4000-TM500",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "HK-A4000-CC200",
+        "series": "HK",
+        "interface": "CL",
+        "fps": 200.0,
+        "color": "Color",
+        "mp": 4.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "HK-A4000-CM200",
+        "series": "HK",
+        "interface": "CL",
+        "fps": 200.0,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "HK-A4000-TC500",
+        "series": "HK",
+        "interface": "10GigE",
+        "fps": 502.0,
+        "color": "Color",
+        "mp": 4.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "HK-A4000-TM500",
+        "series": "HK",
+        "interface": "10GigE",
+        "fps": 502.0,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "4.0; 4.19",
+    "camera_count": 4,
+    "brands": "微视",
+    "series": "CDM; RS",
+    "camera_models": "微视:CDM-A4000-UC90; 微视:CDM-A4000-UM90; 微视:RS-A4006-CC144; 微视:RS-A4006-CM144",
+    "sources": "microview.com.cn; offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDM-A4000-UC90",
+        "series": "CDM",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 4.19,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3618&project_id=1836"
+      },
+      {
+        "brand": "微视",
+        "model": "CDM-A4000-UM90",
+        "series": "CDM",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 4.19,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3618&project_id=1836"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A4006-CC144",
+        "series": "RS",
+        "interface": "CL",
+        "fps": 144.0,
+        "color": "Color",
+        "mp": 4.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A4006-CM144",
+        "series": "RS",
+        "interface": "CL",
+        "fps": 144.0,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C660",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8",
+    "pixel_um": 5.3,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono; NIR",
+    "mp_variants": "1.3",
+    "camera_count": 4,
+    "brands": "微视",
+    "series": "MV; RS",
+    "camera_models": "微视:MVC1500F; 微视:MVC1500MF; 微视:MVC1500NIR; 微视:RS-A1500-GM60 NIR",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "MVC1500F",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "MVC1500MF",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "MVC1500NIR",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "NIR",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1500-GM60 NIR",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "NIR",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX430",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 4.5,
+    "res_w": 1624,
+    "res_h": 1240,
+    "res_text": "1624x1240",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.01",
+    "camera_count": 4,
+    "brands": "微视",
+    "series": "CDM",
+    "camera_models": "微视:CDM-A2004-PGC56; 微视:CDM-A2004-PGM56; 微视:CDM-A2004-UC89; 微视:CDM-A2004-UM89",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDM-A2004-PGC56",
+        "series": "CDM",
+        "interface": "GigE",
+        "fps": 56.0,
+        "color": "Color",
+        "mp": 2.01,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3614&project_id=1836"
+      },
+      {
+        "brand": "微视",
+        "model": "CDM-A2004-PGM56",
+        "series": "CDM",
+        "interface": "GigE",
+        "fps": 56.0,
+        "color": "Mono",
+        "mp": 2.01,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3614&project_id=1836"
+      },
+      {
+        "brand": "微视",
+        "model": "CDM-A2004-UC89",
+        "series": "CDM",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Color",
+        "mp": 2.01,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3617&project_id=1836"
+      },
+      {
+        "brand": "微视",
+        "model": "CDM-A2004-UM89",
+        "series": "CDM",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Mono",
+        "mp": 2.01,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3617&project_id=1836"
+      }
+    ]
+  },
+  {
+    "sensor": "Lince5M",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1\"",
+    "pixel_um": 5.0,
+    "res_w": 2560,
+    "res_h": 2048,
+    "res_text": "2560x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 4,
+    "brands": "微视",
+    "series": "RS",
+    "camera_models": "微视:RS-A5241-CC107; 微视:RS-A5241-CC155; 微视:RS-A5241-CM107; 微视:RS-A5241-CM155",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "RS-A5241-CC107",
+        "series": "RS",
+        "interface": "CL",
+        "fps": 107.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A5241-CC155",
+        "series": "RS",
+        "interface": "CL",
+        "fps": 155.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A5241-CM107",
+        "series": "RS",
+        "interface": "CL",
+        "fps": 107.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A5241-CM155",
+        "series": "RS",
+        "interface": "CL",
+        "fps": 155.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9M001",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/1.8",
+    "pixel_um": 5.2,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 4,
+    "brands": "微视",
+    "series": "MV; RS",
+    "camera_models": "微视:MVC1000MF; 微视:RS-A1000-GM30; 微视:RS-A1500-UC60; 微视:RS-A1500-UM60",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "MVC1000MF",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1000-GM30",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1500-UC60",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1500-UM60",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C661",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8",
+    "pixel_um": 5.3,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 3,
+    "brands": "微视",
+    "series": "MV; RS",
+    "camera_models": "微视:MVC1400F; 微视:MVC1400MF; 微视:RS-A1400-GM60",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "MVC1400F",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "MVC1400MF",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1400-GM60",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 3,
+    "brands": "微视",
+    "series": "CDF",
+    "camera_models": "微视:CDF-A2002-PGC38; 微视:CDF-A2002-PGM38; 微视:CDF-A2400-UM38",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDF-A2002-PGC38",
+        "series": "CDF",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3591&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A2002-PGM38",
+        "series": "CDF",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3591&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A2400-UM38",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3606&project_id=1835"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9F002",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.3",
+    "pixel_um": 1.4,
+    "res_w": 4608,
+    "res_h": 3288,
+    "res_text": "4608x3288",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "14.0",
+    "camera_count": 3,
+    "brands": "微视",
+    "series": "MV; RS",
+    "camera_models": "微视:MVC14KF-M00; 微视:RS-A14K-GC8; 微视:RS-A14k-UC",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "MVC14KF-M00",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 2.0,
+        "color": "Color",
+        "mp": 14.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A14K-GC8",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 8.2,
+        "color": "Color",
+        "mp": 14.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A14k-UC",
+        "series": "RS",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 14.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "EV2S12M",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1\"",
+    "pixel_um": 2.8,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "RS",
+    "camera_models": "微视:RS-A12500-GC7; 微视:RS-A12500-GM7",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "RS-A12500-GC7",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 8.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A12500-GM7",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 8.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "EV2S16M",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1\"",
+    "pixel_um": 2.8,
+    "res_w": 4128,
+    "res_h": 4128,
+    "res_text": "4128x4128",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.0",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "RS",
+    "camera_models": "微视:RS-A16800-GC5; 微视:RS-A16800-GM5",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "RS-A16800-GC5",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": "Color",
+        "mp": 16.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A16800-GM5",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": "Mono",
+        "mp": 16.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "EV2S8M9",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.8,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "RS",
+    "camera_models": "微视:RS-A8900-GC11; 微视:RS-A8900-GM11",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "RS-A8900-GC11",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 8.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A8900-GM11",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 8.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C560-ROI",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/3.5",
+    "pixel_um": 5.3,
+    "res_w": 752,
+    "res_h": 480,
+    "res_text": "752x480",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.4",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "RS",
+    "camera_models": "微视:RS-A363-GC150; 微视:RS-A363-GM150",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "RS-A363-GC150",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A363-GM150",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "CDF",
+    "camera_models": "微视:CDF-A5110-UC75; 微视:CDF-A5110-UM75",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDF-A5110-UC75",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3609&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A5110-UM75",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3609&project_id=1835"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.15",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "CDF",
+    "camera_models": "微视:CDF-A3000-UC120; 微视:CDF-A3000-UM120",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDF-A3000-UC120",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3607&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A3000-UM120",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3607&project_id=1835"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.29",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "CDF",
+    "camera_models": "微视:CDF-A12001-UC30; 微视:CDF-A12001-UM30",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDF-A12001-UC30",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3612&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A12001-UM30",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3612&project_id=1835"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX255",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.85",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "CDF",
+    "camera_models": "微视:CDF-A8002-UC40; 微视:CDF-A8002-UM40",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDF-A8002-UC40",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Color",
+        "mp": 8.85,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3611&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A8002-UM40",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3611&project_id=1835"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.15",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "CDF",
+    "camera_models": "微视:CDF-A3000-PGC36; 微视:CDF-A3000-PGM36",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDF-A3000-PGC36",
+        "series": "CDF",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3592&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A3000-PGM36",
+        "series": "CDF",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3592&project_id=1835"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.85",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "CDF",
+    "camera_models": "微视:CDF-A8001-UC32; 微视:CDF-A8001-UM32",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDF-A8001-UC32",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 8.85,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3610&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A8001-UM32",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3610&project_id=1835"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.56",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "CDF",
+    "camera_models": "微视:CDF-A1501-PGC77; 微视:CDF-A1501-PGM77",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDF-A1501-PGC77",
+        "series": "CDF",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3589&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A1501-PGM77",
+        "series": "CDF",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3589&project_id=1835"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.29",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "CDF",
+    "camera_models": "微视:CDF-A12003-UC23; 微视:CDF-A12003-UM23",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDF-A12003-UC23",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3613&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A12003-UM23",
+        "series": "CDF",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3613&project_id=1835"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX432",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 9.0,
+    "res_w": 1604,
+    "res_h": 1100,
+    "res_text": "1604x1100",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.76",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "CDF",
+    "camera_models": "微视:CDF-A1700-PGC66; 微视:CDF-A1700-PGM66",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDF-A1700-PGC66",
+        "series": "CDF",
+        "interface": "GigE",
+        "fps": 66.0,
+        "color": "Color",
+        "mp": 1.76,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3590&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A1700-PGM66",
+        "series": "CDF",
+        "interface": "GigE",
+        "fps": 66.0,
+        "color": "Mono",
+        "mp": 1.76,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3590&project_id=1835"
+      }
+    ]
+  },
+  {
+    "sensor": "LUPA1300-2",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1\"",
+    "pixel_um": 14.0,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "HK",
+    "camera_models": "微视:HK-A1281-CC500; 微视:HK-A1281-CM500",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "HK-A1281-CC500",
+        "series": "HK",
+        "interface": "CL",
+        "fps": 500.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "HK-A1281-CM500",
+        "series": "HK",
+        "interface": "CL",
+        "fps": 500.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9M031",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": 3.75,
+    "res_w": 1280,
+    "res_h": 960,
+    "res_text": "1280x960",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.2",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "MV",
+    "camera_models": "微视:MVC1200F; 微视:MVC1200MF",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "MVC1200F",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 1.2,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "MVC1200MF",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.2,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/4\"",
+    "pixel_um": 4.8,
+    "res_w": 672,
+    "res_h": 512,
+    "res_text": "672x512",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "0.3",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "RS; SW",
+    "camera_models": "微视:RS-A301-GM387; 微视:SW-A301-UM814",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "RS-A301-GM387",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 387.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "SW-A301-UM814",
+        "series": "SW",
+        "interface": "USB3",
+        "fps": 814.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON5000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1\"",
+    "pixel_um": 4.8,
+    "res_w": 2592,
+    "res_h": 2048,
+    "res_text": "2592x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "SW",
+    "camera_models": "微视:SW-A5011-UC30; 微视:SW-A5011-UM60",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "SW-A5011-UC30",
+        "series": "SW",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "SW-A5011-UM60",
+        "series": "SW",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "RJ5D",
+    "chip_vendor_guess": "Sharp",
+    "optical_format": "1\"",
+    "pixel_um": 3.1,
+    "res_w": 4088,
+    "res_h": 3072,
+    "res_text": "4088x3072",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "RS",
+    "camera_models": "微视:RS-A12K-GC8; 微视:RS-A12K-GM8",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "RS-A12K-GC8",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 8.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A12K-GM8",
+        "series": "RS",
+        "interface": "GigE",
+        "fps": 8.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "SC130GS",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1/2.7",
+    "pixel_um": 4.0,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "RS",
+    "camera_models": "微视:RS-A1303-CC218; 微视:RS-A1303-CM218",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "RS-A1303-CC218",
+        "series": "RS",
+        "interface": "CL",
+        "fps": 218.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "RS-A1303-CM218",
+        "series": "RS",
+        "interface": "CL",
+        "fps": 218.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "VITA-1300",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1/2\"",
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "SW",
+    "camera_models": "微视:SW-A1307-UC210; 微视:SW-A1307-UM210",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "SW-A1307-UC210",
+        "series": "SW",
+        "interface": "USB3",
+        "fps": 210.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      },
+      {
+        "brand": "微视",
+        "model": "SW-A1307-UM210",
+        "series": "SW",
+        "interface": "USB3",
+        "fps": 210.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS5000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.2,
+    "res_w": 2592,
+    "res_h": 2048,
+    "res_text": "2592x2048",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.31",
+    "camera_count": 2,
+    "brands": "微视",
+    "series": "CDF",
+    "camera_models": "微视:CDF-A5004-PGC21; 微视:CDF-A5004-PGM21",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDF-A5004-PGC21",
+        "series": "CDF",
+        "interface": "GigE",
+        "fps": 21.0,
+        "color": "Color",
+        "mp": 5.31,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3593&project_id=1835"
+      },
+      {
+        "brand": "微视",
+        "model": "CDF-A5004-PGM21",
+        "series": "CDF",
+        "interface": "GigE",
+        "fps": 21.0,
+        "color": "Mono",
+        "mp": 5.31,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3593&project_id=1835"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 3.2,
+    "res_w": 9344,
+    "res_h": 7000,
+    "res_text": "9344x7000",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "65.41",
+    "camera_count": 1,
+    "brands": "微视",
+    "series": "CDM",
+    "camera_models": "微视:CDM-A65000-GM1",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDM-A65000-GM1",
+        "series": "CDM",
+        "interface": "GigE",
+        "fps": 1.7,
+        "color": "Mono",
+        "mp": 65.41,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3616&project_id=1836"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 1.85,
+    "res_w": 4000,
+    "res_h": 3000,
+    "res_text": "4000x3000",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "12.0",
+    "camera_count": 1,
+    "brands": "微视",
+    "series": "CDB",
+    "camera_models": "微视:CDB-A12000-UM24",
+    "sources": "microview.com.cn",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "CDB-A12000-UM24",
+        "series": "CDB",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.microview.com.cn/index/Project/seriesdetails.html?id=3633&project_id=1846"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9T001",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": 3.2,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "3.0",
+    "camera_count": 1,
+    "brands": "微视",
+    "series": "MV",
+    "camera_models": "微视:MVC3000F-M00",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "微视",
+        "model": "MVC3000F-M00",
+        "series": "MV",
+        "interface": "USB2",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 3.0,
+        "url": "https://www.microview.com.cn/index/Project/selection.html?cid=2"
+      }
+    ]
+  }
+]

@@ -1,0 +1,579 @@
+[
+  {
+    "sensor": "ICX445",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3\"",
+    "pixel_um": 3.75,
+    "res_w": 1292,
+    "res_h": 964,
+    "res_text": "1292x964",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 4,
+    "brands": "SONY",
+    "series": "XCG; XCL",
+    "camera_models": "SONY:XCG-C130; SONY:XCG-C130C; SONY:XCL-C130; SONY:XCL-C130C",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCG-C130",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCG-C130C",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCL-C130",
+        "series": "XCL",
+        "interface": "CL",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.image-sensing-solutions.eu/digital_interface_camera_link.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCL-C130C",
+        "series": "XCL",
+        "interface": "CL",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.image-sensing-solutions.eu/digital_interface_camera_link.html"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX625",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2452,
+    "res_h": 2056,
+    "res_text": "2452x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 4,
+    "brands": "SONY",
+    "series": "XCG; XCL",
+    "camera_models": "SONY:XCG-5005CR; SONY:XCG-5005E; SONY:XCL-C500; SONY:XCL-C500C",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCG-5005CR",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCG-5005E",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCL-C500",
+        "series": "XCL",
+        "interface": "CL",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.image-sensing-solutions.eu/digital_interface_camera_link.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCL-C500C",
+        "series": "XCL",
+        "interface": "CL",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.image-sensing-solutions.eu/digital_interface_camera_link.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.5",
+    "camera_count": 4,
+    "brands": "SONY",
+    "series": "XCG-CG; XCU",
+    "camera_models": "SONY:XCG-CG160; SONY:XCG-CG160C; SONY:XCU-CG160; SONY:XCU-CG160C",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCG-CG160",
+        "series": "XCG-CG",
+        "interface": "GigE",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 1.5,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCG-CG160C",
+        "series": "XCG-CG",
+        "interface": "GigE",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 1.5,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCU-CG160",
+        "series": "XCU",
+        "interface": "USB3",
+        "fps": 100.0,
+        "color": "Mono",
+        "mp": 1.5,
+        "url": "https://www.image-sensing-solutions.eu/usb-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCU-CG160C",
+        "series": "XCU",
+        "interface": "USB3",
+        "fps": 100.0,
+        "color": "Color",
+        "mp": 1.5,
+        "url": "https://www.image-sensing-solutions.eu/usb-vision.html"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX424",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3\"",
+    "pixel_um": 7.4,
+    "res_w": 656,
+    "res_h": 494,
+    "res_text": "656x494",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.3",
+    "camera_count": 3,
+    "brands": "SONY",
+    "series": "XCG",
+    "camera_models": "SONY:XCG-C30; SONY:XCG-C30C; SONY:XCG-V60E",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCG-C30",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 130.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCG-C30C",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 130.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCG-V60E",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono; Polarization",
+    "mp_variants": "5.0",
+    "camera_count": 3,
+    "brands": "SONY",
+    "series": "XCG; XCG-CP",
+    "camera_models": "SONY:XCG-510; SONY:XCG-510C; SONY:XCG-CP510",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCG-510",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCG-510C",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCG-CP510",
+        "series": "XCG-CP",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX274",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 4.4,
+    "res_w": 1624,
+    "res_h": 1234,
+    "res_text": "1624x1234",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "SONY",
+    "series": "XCG",
+    "camera_models": "SONY:XCG-U100CR; SONY:XCG-U100E",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCG-U100CR",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 27.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCG-U100E",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX414",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 9.9,
+    "res_w": 656,
+    "res_h": 492,
+    "res_text": "656x492",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.3",
+    "camera_count": 2,
+    "brands": "SONY",
+    "series": "XCG",
+    "camera_models": "SONY:XCG-C32; SONY:XCG-C32C",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCG-C32",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 104.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCG-C32C",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 104.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX694",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 4.54,
+    "res_w": 2750,
+    "res_h": 2200,
+    "res_text": "2750x2200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.0",
+    "camera_count": 2,
+    "brands": "SONY",
+    "series": "XCL-S",
+    "camera_models": "SONY:XCL-S600; SONY:XCL-S600C",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCL-S600",
+        "series": "XCL-S",
+        "interface": "CL",
+        "fps": 27.0,
+        "color": "Mono",
+        "mp": 6.0,
+        "url": "https://www.image-sensing-solutions.eu/digital_interface_camera_link.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCL-S600C",
+        "series": "XCL-S",
+        "interface": "CL",
+        "fps": 27.0,
+        "color": "Color",
+        "mp": 6.0,
+        "url": "https://www.image-sensing-solutions.eu/digital_interface_camera_link.html"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX814",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.69,
+    "res_w": 3384,
+    "res_h": 2710,
+    "res_text": "3384x2710",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "9.0",
+    "camera_count": 2,
+    "brands": "SONY",
+    "series": "XCL-S",
+    "camera_models": "SONY:XCL-S900; SONY:XCL-S900C",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCL-S900",
+        "series": "XCL-S",
+        "interface": "CL",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://www.image-sensing-solutions.eu/digital_interface_camera_link.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCL-S900C",
+        "series": "XCL-S",
+        "interface": "CL",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 9.0,
+        "url": "https://www.image-sensing-solutions.eu/digital_interface_camera_link.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2",
+    "pixel_um": 5.86,
+    "res_w": 1936,
+    "res_h": 1216,
+    "res_text": "1936x1216",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "SONY",
+    "series": "XCG-CG",
+    "camera_models": "SONY:XCG-CG240; SONY:XCG-CG240C",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCG-CG240",
+        "series": "XCG-CG",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCG-CG240C",
+        "series": "XCG-CG",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "SONY",
+    "series": "XCL-SG",
+    "camera_models": "SONY:XCL-SG510; SONY:XCL-SG510C",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCL-SG510",
+        "series": "XCL-SG",
+        "interface": "CL",
+        "fps": 154.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.image-sensing-solutions.eu/digital_interface_camera_link.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCL-SG510C",
+        "series": "XCL-SG",
+        "interface": "CL",
+        "fps": 154.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.image-sensing-solutions.eu/digital_interface_camera_link.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "SONY",
+    "series": "XCL-SG",
+    "camera_models": "SONY:XCL-SG1240; SONY:XCL-SG1240C",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCL-SG1240",
+        "series": "XCL-SG",
+        "interface": "CL",
+        "fps": 20.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.image-sensing-solutions.eu/digital_interface_camera_link.html"
+      },
+      {
+        "brand": "SONY",
+        "model": "XCL-SG1240C",
+        "series": "XCL-SG",
+        "interface": "CL",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.image-sensing-solutions.eu/digital_interface_camera_link.html"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX285",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 6.45,
+    "res_w": 1388,
+    "res_h": 1038,
+    "res_text": "1388x1038",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "1.4",
+    "camera_count": 1,
+    "brands": "SONY",
+    "series": "XCG",
+    "camera_models": "SONY:XCG-SX99E",
+    "sources": "面阵对比分析表0531.xlsx / 品牌=SONY",
+    "cameras": [
+      {
+        "brand": "SONY",
+        "model": "XCG-SX99E",
+        "series": "XCG",
+        "interface": "GigE",
+        "fps": 27.0,
+        "color": "Mono",
+        "mp": 1.4,
+        "url": "https://www.image-sensing-solutions.eu/gige-vision.html"
+      }
+    ]
+  }
+]

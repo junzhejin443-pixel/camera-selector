@@ -1,0 +1,721 @@
+[
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3-inch",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Mono/Color",
+    "mp_variants": "5.0",
+    "camera_count": 4,
+    "brands": "ARTRAY",
+    "series": "IMX",
+    "camera_models": "ARTRAY:ARTCAM-264IMX-NIR-USB3-T2; ARTRAY:ARTCAM-264IMX-NIR-WOM; ARTRAY:ARTCAM-264IMX-USB3-T2; ARTRAY:ARTCAM-264IMX-WOM",
+    "sources": "artray.co.jp/en/products/imx-ubs3-t2.html; artray.co.jp/en/products/imx-wom.html; artray.co.jp/en/products/nir-cmos-t2.html; artray.co.jp/en/products/nir-wom.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-264IMX-NIR-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://artray.co.jp/en/products/nir-cmos-t2.html"
+      },
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-264IMX-NIR-WOM",
+        "series": "IMX",
+        "interface": "USB2",
+        "fps": 7.2,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://artray.co.jp/en/products/nir-wom.html"
+      },
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-264IMX-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Mono/Color",
+        "mp": 5.0,
+        "url": "https://artray.co.jp/en/products/imx-ubs3-t2.html"
+      },
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-264IMX-WOM",
+        "series": "IMX",
+        "interface": "USB2",
+        "fps": 7.2,
+        "color": "Mono/Color",
+        "mp": 5.0,
+        "url": "https://artray.co.jp/en/products/imx-wom.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8-inch",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Mono/Color",
+    "mp_variants": "3.0",
+    "camera_count": 4,
+    "brands": "ARTRAY",
+    "series": "IMX",
+    "camera_models": "ARTRAY:ARTCAM-265IMX-NIR-USB3-T2; ARTRAY:ARTCAM-265IMX-NIR-WOM; ARTRAY:ARTCAM-265IMX-USB3-T2; ARTRAY:ARTCAM-265IMX-WOM",
+    "sources": "artray.co.jp/en/products/imx-ubs3-t2.html; artray.co.jp/en/products/imx-wom.html; artray.co.jp/en/products/nir-cmos-t2.html; artray.co.jp/en/products/nir-wom.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-265IMX-NIR-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 55.6,
+        "color": null,
+        "mp": 3.0,
+        "url": "https://artray.co.jp/en/products/nir-cmos-t2.html"
+      },
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-265IMX-NIR-WOM",
+        "series": "IMX",
+        "interface": "USB2",
+        "fps": 12.0,
+        "color": null,
+        "mp": 3.0,
+        "url": "https://artray.co.jp/en/products/nir-wom.html"
+      },
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-265IMX-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 56.0,
+        "color": "Mono/Color",
+        "mp": 3.0,
+        "url": "https://artray.co.jp/en/products/imx-ubs3-t2.html"
+      },
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-265IMX-WOM",
+        "series": "IMX",
+        "interface": "USB2",
+        "fps": 12.0,
+        "color": "Mono/Color",
+        "mp": 3.0,
+        "url": "https://artray.co.jp/en/products/imx-wom.html"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0134",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3-inch",
+    "pixel_um": 3.75,
+    "res_w": 1280,
+    "res_h": 960,
+    "res_text": "1280x960",
+    "shutter_variants": "Global",
+    "color_variants": "Mono/Color",
+    "mp_variants": "1.2",
+    "camera_count": 2,
+    "brands": "ARTRAY",
+    "series": "ARTCAM-0134AR",
+    "camera_models": "ARTRAY:ARTCAM-0134AR-NIR-WOM; ARTRAY:ARTCAM-0134AR-WOM",
+    "sources": "artray.co.jp/en/products/0134ar-wom.html; artray.co.jp/en/products/nir-wom.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-0134AR-NIR-WOM",
+        "series": "ARTCAM-0134AR",
+        "interface": "USB2",
+        "fps": 25.3,
+        "color": null,
+        "mp": 1.2,
+        "url": "https://artray.co.jp/en/products/nir-wom.html"
+      },
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-0134AR-WOM",
+        "series": "ARTCAM-0134AR",
+        "interface": "USB2",
+        "fps": 27.0,
+        "color": "Mono/Color",
+        "mp": 1.2,
+        "url": "https://artray.co.jp/en/products/0134ar-wom.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2-inch",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Mono/Color",
+    "mp_variants": "2.3",
+    "camera_count": 2,
+    "brands": "ARTRAY",
+    "series": "IMX",
+    "camera_models": "ARTRAY:ARTCAM-174IMX-NIR-USB3-T2; ARTRAY:ARTCAM-174IMX-USB3-T2",
+    "sources": "artray.co.jp/en/products/imx-ubs3-t2.html; artray.co.jp/en/products/nir-cmos-t2.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-174IMX-NIR-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 86.0,
+        "color": null,
+        "mp": 2.3,
+        "url": "https://artray.co.jp/en/products/nir-cmos-t2.html"
+      },
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-174IMX-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 86.0,
+        "color": "Mono/Color",
+        "mp": 2.3,
+        "url": "https://artray.co.jp/en/products/imx-ubs3-t2.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7-inch",
+    "pixel_um": 1.85,
+    "res_w": 4072,
+    "res_h": 3046,
+    "res_text": "4072x3046",
+    "shutter_variants": "Rolling",
+    "color_variants": "Mono/Color",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "ARTRAY",
+    "series": "IMX",
+    "camera_models": "ARTRAY:ARTCAM-226IMX-NIR-USB3-T2; ARTRAY:ARTCAM-226IMX-USB3-T2",
+    "sources": "artray.co.jp/en/products/imx-ubs3-t2.html; artray.co.jp/en/products/nir-cmos-t2.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-226IMX-NIR-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 27.9,
+        "color": null,
+        "mp": 12.0,
+        "url": "https://artray.co.jp/en/products/nir-cmos-t2.html"
+      },
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-226IMX-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 27.9,
+        "color": "Mono/Color",
+        "mp": 12.0,
+        "url": "https://artray.co.jp/en/products/imx-ubs3-t2.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3-inch",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Mono/Color",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "ARTRAY",
+    "series": "IMX",
+    "camera_models": "ARTRAY:ARTCAM-250IMX-NIR-USB3-T2; ARTRAY:ARTCAM-250IMX-USB3-T2",
+    "sources": "artray.co.jp/en/products/imx-ubs3-t2.html; artray.co.jp/en/products/nir-cmos-t2.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-250IMX-NIR-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://artray.co.jp/en/products/nir-cmos-t2.html"
+      },
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-250IMX-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Mono/Color",
+        "mp": 5.0,
+        "url": "https://artray.co.jp/en/products/imx-ubs3-t2.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8-inch",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Mono/Color",
+    "mp_variants": "3.0",
+    "camera_count": 2,
+    "brands": "ARTRAY",
+    "series": "IMX",
+    "camera_models": "ARTRAY:ARTCAM-252IMX-NIR-USB3-T2; ARTRAY:ARTCAM-252IMX-USB3-T2",
+    "sources": "artray.co.jp/en/products/imx-ubs3-t2.html; artray.co.jp/en/products/nir-cmos-t2.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-252IMX-NIR-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 98.3,
+        "color": null,
+        "mp": 3.0,
+        "url": "https://artray.co.jp/en/products/nir-cmos-t2.html"
+      },
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-252IMX-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 98.3,
+        "color": "Mono/Color",
+        "mp": 3.0,
+        "url": "https://artray.co.jp/en/products/imx-ubs3-t2.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GSENSE400BSI-PS",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 11.0,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "",
+    "color_variants": "",
+    "mp_variants": "4.0",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "X-ray",
+    "camera_models": "ARTRAY:ARTCAM-400SX-USB3",
+    "sources": "artray.co.jp/en/products/soft-X-rays.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-400SX-USB3",
+        "series": "X-ray",
+        "interface": "USB3",
+        "fps": null,
+        "color": null,
+        "mp": 4.0,
+        "url": "https://artray.co.jp/en/products/soft-X-rays.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX185",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.75,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Rolling",
+    "color_variants": "",
+    "mp_variants": "2.07",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "IMX",
+    "camera_models": "ARTRAY:ARTCAM-185IMX-HD3",
+    "sources": "artray.co.jp/en/products/hd3.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-185IMX-HD3",
+        "series": "IMX",
+        "interface": "HD-SDI",
+        "fps": null,
+        "color": null,
+        "mp": 2.07,
+        "url": "https://artray.co.jp/en/products/hd3.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9-inch",
+    "pixel_um": 3.45,
+    "res_w": 1456,
+    "res_h": 1088,
+    "res_text": "1456x1088",
+    "shutter_variants": "Global",
+    "color_variants": "Mono/Color",
+    "mp_variants": "1.55",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "IMX",
+    "camera_models": "ARTRAY:ARTCAM-273IMX-USB3-T2",
+    "sources": "artray.co.jp/en/products/imx-ubs3-t2.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-273IMX-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 218.0,
+        "color": "Mono/Color",
+        "mp": 1.55,
+        "url": "https://artray.co.jp/en/products/imx-ubs3-t2.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX536",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3-inch",
+    "pixel_um": 2.74,
+    "res_w": 2848,
+    "res_h": 2848,
+    "res_text": "2848x2848",
+    "shutter_variants": "Global",
+    "color_variants": "Mono/Color",
+    "mp_variants": "8.1",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "IMX",
+    "camera_models": "ARTRAY:ARTCAM-536IMX-USB3-T2",
+    "sources": "artray.co.jp/en/products/imx-ubs3-t2.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-536IMX-USB3-T2",
+        "series": "IMX",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Mono/Color",
+        "mp": 8.1,
+        "url": "https://artray.co.jp/en/products/imx-ubs3-t2.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX990-AABA-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 20.3,
+    "res_w": 5,
+    "res_h": 5,
+    "res_text": "5x5",
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "1280.0",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "SWIR/TNIR",
+    "camera_models": "ARTRAY:ARTCAM-990SWIR-TEC",
+    "sources": "artray.co.jp/en/products/99xswir-series.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-990SWIR-TEC",
+        "series": "SWIR/TNIR",
+        "interface": null,
+        "fps": null,
+        "color": "SWIR",
+        "mp": 1280.0,
+        "url": "https://artray.co.jp/en/products/99xswir-series.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX990-AABJ-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "SWIR/TNIR",
+    "camera_models": "ARTRAY:ARTCAM-990SWIR",
+    "sources": "artray.co.jp/en/products/99xswir-series.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-990SWIR",
+        "series": "SWIR/TNIR",
+        "interface": null,
+        "fps": null,
+        "color": "SWIR",
+        "mp": null,
+        "url": "https://artray.co.jp/en/products/99xswir-series.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX991-AABA-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": "258fps (8bit) 137fps (12bit)",
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "640.0",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "SWIR/TNIR",
+    "camera_models": "ARTRAY:ARTCAM-991SWIR-TEC",
+    "sources": "artray.co.jp/en/products/99xswir-series.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-991SWIR-TEC",
+        "series": "SWIR/TNIR",
+        "interface": null,
+        "fps": null,
+        "color": "SWIR",
+        "mp": 640.0,
+        "url": "https://artray.co.jp/en/products/99xswir-series.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX991-AABJ-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "SWIR/TNIR",
+    "camera_models": "ARTRAY:ARTCAM-991SWIR",
+    "sources": "artray.co.jp/en/products/99xswir-series.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-991SWIR",
+        "series": "SWIR/TNIR",
+        "interface": null,
+        "fps": null,
+        "color": "SWIR",
+        "mp": null,
+        "url": "https://artray.co.jp/en/products/99xswir-series.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX992-AABA-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2560,
+    "res_h": 2048,
+    "res_text": "2560x2048",
+    "shutter_variants": "13.04μs~2s (8bit) 26.08μs~2s (12bit)",
+    "color_variants": "SWIR",
+    "mp_variants": "5.24",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "SWIR/TNIR",
+    "camera_models": "ARTRAY:ARTCAM-992SWIR-TEC-10GigE (10GigE Vision Interface)",
+    "sources": "artray.co.jp/en/products/99xswir-series.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-992SWIR-TEC-10GigE (10GigE Vision Interface)",
+        "series": "SWIR/TNIR",
+        "interface": "10GigE",
+        "fps": 131.0,
+        "color": "SWIR",
+        "mp": 5.24,
+        "url": "https://artray.co.jp/en/products/99xswir-series.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX992-AABJ-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "SWIR/TNIR",
+    "camera_models": "ARTRAY:ARTCAM-992SWIR",
+    "sources": "artray.co.jp/en/products/99xswir-series.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-992SWIR",
+        "series": "SWIR/TNIR",
+        "interface": null,
+        "fps": null,
+        "color": "SWIR",
+        "mp": null,
+        "url": "https://artray.co.jp/en/products/99xswir-series.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX993-AABA-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": "94fps (8bit) 47fps (12bit)",
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "2048.0",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "SWIR/TNIR",
+    "camera_models": "ARTRAY:ARTCAM-993SWIR-TEC",
+    "sources": "artray.co.jp/en/products/99xswir-series.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-993SWIR-TEC",
+        "series": "SWIR/TNIR",
+        "interface": null,
+        "fps": null,
+        "color": "SWIR",
+        "mp": 2048.0,
+        "url": "https://artray.co.jp/en/products/99xswir-series.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX993-AABJ-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "SWIR/TNIR",
+    "camera_models": "ARTRAY:ARTCAM-993SWIR",
+    "sources": "artray.co.jp/en/products/99xswir-series.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-993SWIR",
+        "series": "SWIR/TNIR",
+        "interface": null,
+        "fps": null,
+        "color": "SWIR",
+        "mp": null,
+        "url": "https://artray.co.jp/en/products/99xswir-series.html"
+      }
+    ]
+  },
+  {
+    "sensor": "LI3030SA",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "35mm Full Frame",
+    "pixel_um": 19.0,
+    "res_w": 2160,
+    "res_h": 1280,
+    "res_text": "2160x1280",
+    "shutter_variants": "Rolling",
+    "color_variants": "RGB-IR",
+    "mp_variants": "2.7",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "RGB-IR",
+    "camera_models": "ARTRAY:ARTCAM-3030-RGBIR-USB3",
+    "sources": "artray.co.jp/en/products/rgb-ir.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-3030-RGBIR-USB3",
+        "series": "RGB-IR",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "RGB-IR",
+        "mp": 2.7,
+        "url": "https://artray.co.jp/en/products/rgb-ir.html"
+      }
+    ]
+  },
+  {
+    "sensor": "LI5040SA",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "2/3",
+    "pixel_um": 3.4,
+    "res_w": 2592,
+    "res_h": 2056,
+    "res_text": "2592x2056",
+    "shutter_variants": "Global",
+    "color_variants": "RGB-IR",
+    "mp_variants": "5.33",
+    "camera_count": 1,
+    "brands": "ARTRAY",
+    "series": "RGB-IR",
+    "camera_models": "ARTRAY:ARTCAM-5040-RGBIR-USB3",
+    "sources": "artray.co.jp/en/products/rgb-ir.html",
+    "cameras": [
+      {
+        "brand": "ARTRAY",
+        "model": "ARTCAM-5040-RGBIR-USB3",
+        "series": "RGB-IR",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "RGB-IR",
+        "mp": 5.33,
+        "url": "https://artray.co.jp/en/products/rgb-ir.html"
+      }
+    ]
+  }
+]

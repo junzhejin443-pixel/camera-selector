@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>工业相机选型器</title>
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="header">
+      <h1>工业相机选型器 <span id="meta-line">加载中…</span></h1>
+      <nav class="top-nav">
+        <a href="index.html" class="active">选型浏览</a>
+        <a href="brand_sensors.html">品牌特色</a>
+        <a href="compare.html">机型对比</a>
+      </nav>
+      <div class="spacer"></div>
+      <div class="stat-pills" id="stat-pills"></div>
+    </header>
+
+    <nav class="tabs" id="class-tabs" aria-label="大类"></nav>
+
+    <div class="main">
+      <aside class="sidebar">
+        <h3>筛选</h3>
+        <div class="field brand-field">
+          <label>品牌 <span class="muted" id="brand-sel-hint">可多选</span></label>
+          <input id="f-brand-q" type="search" placeholder="搜索品牌…" autocomplete="off" />
+          <div class="brand-actions">
+            <button type="button" class="link-btn" id="brand-all">全选当前</button>
+            <button type="button" class="link-btn" id="brand-none">清空</button>
+            <span class="muted" id="brand-count">已选 0</span>
+          </div>
+          <div class="check-list" id="f-brand-list" role="group" aria-label="品牌多选"></div>
+        </div>
+        <div class="field brand-field">
+          <label>接口 <span class="muted" id="iface-sel-hint">可多选</span></label>
+          <div class="brand-actions">
+            <button type="button" class="link-btn" id="iface-all">全选当前</button>
+            <button type="button" class="link-btn" id="iface-none">清空</button>
+            <span class="muted" id="iface-count">已选 0</span>
+          </div>
+          <div class="check-list" id="f-iface-list" role="group" aria-label="接口多选"></div>
+        </div>
+        <div class="field brand-field">
+          <label>镜头接口 <span class="muted" id="mount-sel-hint">可多选</span></label>
+          <div class="brand-actions">
+            <button type="button" class="link-btn" id="mount-all">全选当前</button>
+            <button type="button" class="link-btn" id="mount-none">清空</button>
+            <span class="muted" id="mount-count">已选 0</span>
+          </div>
+          <div class="check-list" id="f-mount-list" role="group" aria-label="镜头接口多选"></div>
+        </div>
+        <div class="field">
+          <label for="f-color">颜色/波段</label>
+          <select id="f-color"><option value="">全部</option></select>
+        </div>
+        <div class="field">
+          <label for="f-scan">扫描类型</label>
+          <select id="f-scan">
+            <option value="">全部</option>
+            <option value="area-scan">面阵 area-scan</option>
+            <option value="line-scan">线扫 line-scan</option>
+            <option value="TDI">TDI</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-series">系列包含</label>
+          <input id="f-series" type="text" placeholder="如 ace / Sweep / Bobcat" />
+        </div>
+        <h3>芯片 / 传感器</h3>
+        <div class="field">
+          <label for="f-chip-vendor">① 芯片厂商</label>
+          <select id="f-chip-vendor">
+            <option value="">请先选择厂商…</option>
+          </select>
+        </div>
+        <div class="field chip-model-field" id="chip-model-field">
+          <label>② 芯片型号 <span class="muted" id="chip-sel-hint">先选厂商</span></label>
+          <input id="f-chip-q" type="search" placeholder="搜索型号，如 IMX250" autocomplete="off" disabled />
+          <div class="brand-actions">
+            <button type="button" class="link-btn" id="chip-all" disabled>全选当前</button>
+            <button type="button" class="link-btn" id="chip-none" disabled>清空</button>
+            <span class="muted" id="chip-count">已选 0</span>
+          </div>
+          <div class="check-list" id="f-chip-list" role="group" aria-label="芯片型号多选">
+            <div class="empty-hint">请先选择上方芯片厂商</div>
+          </div>
+        </div>
+        <div class="field check">
+          <label class="check-label">
+            <input id="f-has-chip" type="checkbox" />
+            仅显示有芯片信息的机型
+          </label>
+        </div>
+        <h3>数值范围</h3>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-mp-min">MP ≥</label>
+            <input id="f-mp-min" type="number" min="0" step="0.1" placeholder="0" />
+          </div>
+          <div class="field">
+            <label for="f-mp-max">MP ≤</label>
+            <input id="f-mp-max" type="number" min="0" step="0.1" placeholder="—" />
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-fps-min">帧率 ≥</label>
+            <input id="f-fps-min" type="number" min="0" step="1" placeholder="0" />
+          </div>
+          <div class="field">
+            <label for="f-lr-min">行频kHz ≥</label>
+            <input id="f-lr-min" type="number" min="0" step="0.1" placeholder="0" />
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-rw-min">水平像素 ≥</label>
+            <input id="f-rw-min" type="number" min="0" step="1" placeholder="0" />
+          </div>
+          <div class="field">
+            <label for="f-rw-max">水平像素 ≤</label>
+            <input id="f-rw-max" type="number" min="0" step="1" placeholder="—" />
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-px-min">像元 µm ≥</label>
+            <input id="f-px-min" type="number" min="0" step="0.1" placeholder="0" />
+          </div>
+          <div class="field">
+            <label for="f-px-max">像元 µm ≤</label>
+            <input id="f-px-max" type="number" min="0" step="0.1" placeholder="—" />
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-sz-min">靶面 mm ≥</label>
+            <input id="f-sz-min" type="number" min="0" step="0.1" placeholder="0" />
+          </div>
+          <div class="field">
+            <label for="f-sz-max">靶面 mm ≤</label>
+            <input id="f-sz-max" type="number" min="0" step="0.1" placeholder="—" />
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn primary" id="btn-apply" type="button">应用筛选</button>
+          <button class="btn" id="btn-reset" type="button">重置</button>
+        </div>
+        <div class="btn-row">
+          <button class="btn ghost" id="btn-export" type="button">导出 CSV</button>
+        </div>
+      </aside>
+
+      <section class="content">
+        <div class="toolbar">
+          <div class="search-box">
+            <input id="f-q" type="search" placeholder="搜索型号 / 品牌 / 系列…" autocomplete="off" />
+          </div>
+          <div class="result-count">匹配 <strong id="match-n">0</strong> 款</div>
+          <label class="muted" style="font-size:0.8rem">
+            每页
+            <select id="page-size">
+              <option value="50">50</option>
+              <option value="100" selected>100</option>
+              <option value="200">200</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="table-wrap" id="table-wrap">
+          <div class="loading" id="loading">正在加载 ALL_cameras_list.json…</div>
+        </div>
+
+        <div class="pager" id="pager" hidden>
+          <button type="button" id="pg-prev">上一页</button>
+          <span class="info" id="pg-info">—</span>
+          <button type="button" id="pg-next">下一页</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h2 id="d-model">—</h2>
+      <button type="button" id="d-close" title="关闭">×</button>
+    </div>
+    <div class="drawer-body" id="d-body"></div>
+  </aside>
+
+  <script src="js/shared.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

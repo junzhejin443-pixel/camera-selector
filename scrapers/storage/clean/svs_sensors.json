@@ -1,0 +1,2392 @@
+[
+  {
+    "sensor": "IMX387",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 5472,
+    "res_h": 3084,
+    "res_text": "5472x3084",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.8",
+    "camera_count": 10,
+    "brands": "SVS-Vistek",
+    "series": "EXO; HR",
+    "camera_models": "SVS-Vistek:exo387CGE; SVS-Vistek:exo387CGETR; SVS-Vistek:exo387CU3; SVS-Vistek:exo387CU3TR; SVS-Vistek:exo387MGE; SVS-Vistek:exo387MGETR; SVS-Vistek:exo387MU3; SVS-Vistek:exo387MU3TR; SVS-Vistek:hr387CXGE; SVS-Vistek:hr387MXGE",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo387CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 7.4,
+        "color": "Color",
+        "mp": 16.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo387CGETR",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 7.4,
+        "color": "Color",
+        "mp": 16.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo387CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 16.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo387CU3TR",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 16.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo387MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 7.4,
+        "color": "Mono",
+        "mp": 16.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo387MGETR",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 7.4,
+        "color": "Mono",
+        "mp": 16.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo387MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 16.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo387MU3TR",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 16.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "hr387CXGE",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 61.3,
+        "color": "Color",
+        "mp": 16.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/hr"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "hr387MXGE",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 61.3,
+        "color": "Mono",
+        "mp": 16.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/hr"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 8,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo250CCL; SVS-Vistek:exo250CGE; SVS-Vistek:exo250CU3; SVS-Vistek:exo250MCL; SVS-Vistek:exo250MGE; SVS-Vistek:exo250MU3; SVS-Vistek:exo264CGE; SVS-Vistek:exo264MGE",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo250CCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 49.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo250CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo250CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo250MCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 49.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo250MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo250MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo264CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo264MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 8,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo304CCL; SVS-Vistek:exo304CGE; SVS-Vistek:exo304CGETR; SVS-Vistek:exo304CU3; SVS-Vistek:exo304MCL; SVS-Vistek:exo304MGE; SVS-Vistek:exo304MGETR; SVS-Vistek:exo304MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo304CCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo304CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo304CGETR",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo304CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo304MCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 20.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo304MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo304MGETR",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo304MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX367",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4432,
+    "res_h": 4436,
+    "res_text": "4432x4436",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.0",
+    "camera_count": 8,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo367CGE; SVS-Vistek:exo367CGETR; SVS-Vistek:exo367CU3; SVS-Vistek:exo367CU3TR; SVS-Vistek:exo367MGE; SVS-Vistek:exo367MGETR; SVS-Vistek:exo367MU3; SVS-Vistek:exo367MU3TR",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo367CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 6.2,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo367CGETR",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 6.2,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo367CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo367CU3TR",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo367MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 6.2,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo367MGETR",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 6.2,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo367MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo367MU3TR",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX274",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 4.4,
+    "res_w": 1624,
+    "res_h": 1234,
+    "res_text": "1624x1234",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 7,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco274CPGE; SVS-Vistek:eco274CVGE; SVS-Vistek:eco274CVGE4IO; SVS-Vistek:eco274CVGE67; SVS-Vistek:eco274MVGE; SVS-Vistek:eco274MVGE4IO; SVS-Vistek:eco274MVGE67",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco274CPGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 26.5,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco274CVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 26.5,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco274CVGE4IO",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 26.5,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco274CVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 26.5,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco274MVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 26.5,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco274MVGE4IO",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 26.5,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco274MVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 26.5,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.0",
+    "camera_count": 7,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo183CCL; SVS-Vistek:exo183CGE; SVS-Vistek:exo183CU3; SVS-Vistek:exo183MCL; SVS-Vistek:exo183MGE; SVS-Vistek:exo183MGETR; SVS-Vistek:exo183MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo183CCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo183CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo183CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 17.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo183MCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo183MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo183MGETR",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo183MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 17.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX424",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "0.333333333333333\"",
+    "pixel_um": 7.4,
+    "res_w": 656,
+    "res_h": 494,
+    "res_text": "656x494",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.3",
+    "camera_count": 6,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco424CPGE; SVS-Vistek:eco424CVGE; SVS-Vistek:eco424MPGE; SVS-Vistek:eco424MVGE; SVS-Vistek:eco424MVGE4IO; SVS-Vistek:eco424MVGE67",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco424CPGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 124.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco424CVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 124.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco424MPGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 124.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco424MVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 124.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco424MVGE4IO",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 124.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco424MVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 124.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX445",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "0.333333333333333\"",
+    "pixel_um": 3.75,
+    "res_w": 1292,
+    "res_h": 964,
+    "res_text": "1292x964",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 6,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco445CVGE; SVS-Vistek:eco445CVGE4IO; SVS-Vistek:eco445CVGE67; SVS-Vistek:eco445MVGE; SVS-Vistek:eco445MVGE4IO; SVS-Vistek:eco445MVGE67",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco445CVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco445CVGE4IO",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco445CVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco445MVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco445MVGE4IO",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco445MVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2",
+    "pixel_um": 5.86,
+    "res_w": 1936,
+    "res_h": 1216,
+    "res_text": "1936x1216",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 6,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo174CCL; SVS-Vistek:exo174CGE; SVS-Vistek:exo174CU3; SVS-Vistek:exo174MCL; SVS-Vistek:exo174MGE; SVS-Vistek:exo174MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo174CCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 105.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo174CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo174CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 160.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo174MCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 105.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo174MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo174MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 160.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.2",
+    "camera_count": 6,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo252CCL; SVS-Vistek:exo252CGE; SVS-Vistek:exo252CU3; SVS-Vistek:exo252MCL; SVS-Vistek:exo252MGE; SVS-Vistek:exo252MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo252CCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 78.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo252CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo252CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 115.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo252MCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 78.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo252MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo252MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 115.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4112,
+    "res_h": 2176,
+    "res_text": "4112x2176",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.9",
+    "camera_count": 6,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo267CCL; SVS-Vistek:exo267CGE; SVS-Vistek:exo267CU3; SVS-Vistek:exo267MCL; SVS-Vistek:exo267MGE; SVS-Vistek:exo267MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo267CCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 28.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo267CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 13.5,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo267CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo267MCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 28.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo267MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 13.5,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo267MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX204",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "0.333333333333333\"",
+    "pixel_um": 4.65,
+    "res_w": 1032,
+    "res_h": 778,
+    "res_text": "1032x778",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.8",
+    "camera_count": 5,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco204CPGE; SVS-Vistek:eco204CVGE; SVS-Vistek:eco204CVGE67; SVS-Vistek:eco204MVGE; SVS-Vistek:eco204MVGE67",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco204CPGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 0.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco204CVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 0.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco204CVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 0.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco204MVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 0.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco204MVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 0.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX655",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2452,
+    "res_h": 2056,
+    "res_text": "2452x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 5,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco655CVGE; SVS-Vistek:eco655CVGE67; SVS-Vistek:eco655MVGE; SVS-Vistek:eco655MVGE4IO; SVS-Vistek:eco655MVGE67",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco655CVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco655CVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco655MVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco655MVGE4IO",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco655MVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "4.1",
+    "camera_count": 4,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo4000CGE; SVS-Vistek:exo4000CU3; SVS-Vistek:exo4000MGE; SVS-Vistek:exo4000MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo4000CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 28.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo4000CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo4000MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 28.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo4000MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 4.65,
+    "res_w": 1392,
+    "res_h": 1040,
+    "res_text": "1392x1040",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.4",
+    "camera_count": 4,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco267CPGE; SVS-Vistek:eco267M/CVGE; SVS-Vistek:eco267M/CVGE67; SVS-Vistek:eco267MVGE4IO",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco267CPGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 1.4,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco267M/CVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 1.4,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco267M/CVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 1.4,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco267MVGE4IO",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 1.4,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX414",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 9.9,
+    "res_w": 656,
+    "res_h": 492,
+    "res_text": "656x492",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.3",
+    "camera_count": 4,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco414CVGE; SVS-Vistek:eco414CVGE67; SVS-Vistek:eco414MVGE; SVS-Vistek:eco414MVGE67",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco414CVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 125.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco414CVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 125.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco414MVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 125.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco414MVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 125.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX625",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2452,
+    "res_h": 2056,
+    "res_text": "2452x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 4,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco625CTLGEA; SVS-Vistek:eco625CTLGEA4IO; SVS-Vistek:eco625MTLGEA; SVS-Vistek:eco625MTLGEA4IO",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco625CTLGEA",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco625CTLGEA4IO",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco625MTLGEA",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco625MTLGEA4IO",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX694",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 4.54,
+    "res_w": 2750,
+    "res_h": 2200,
+    "res_text": "2750x2200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.0",
+    "camera_count": 4,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo694CCL; SVS-Vistek:exo694CU3; SVS-Vistek:exo694MCL; SVS-Vistek:exo694MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo694CCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 6.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo694CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 6.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo694MCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 6.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo694MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 6.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX814",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.69,
+    "res_w": 3384,
+    "res_h": 2710,
+    "res_text": "3384x2710",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "9.0",
+    "camera_count": 4,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo814CCL; SVS-Vistek:exo814CU3; SVS-Vistek:exo814MCL; SVS-Vistek:exo814MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo814CCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 9.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo814CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 9.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo814MCL",
+        "series": "EXO",
+        "interface": "CL",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo814MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2",
+    "pixel_um": 5.86,
+    "res_w": 1936,
+    "res_h": 1216,
+    "res_text": "1936x1216",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 4,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo249CGE; SVS-Vistek:exo249CU3; SVS-Vistek:exo249MGE; SVS-Vistek:exo249MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo249CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo249CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo249MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo249MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.2",
+    "camera_count": 4,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo265CGE; SVS-Vistek:exo265CU3; SVS-Vistek:exo265MGE; SVS-Vistek:exo265MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo265CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo265CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo265MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo265MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX342",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "APS-C",
+    "pixel_um": 3.45,
+    "res_w": 6480,
+    "res_h": 4860,
+    "res_text": "6480x4860",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.5",
+    "camera_count": 4,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo342CGE; SVS-Vistek:exo342CU3; SVS-Vistek:exo342MGE; SVS-Vistek:exo342MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo342CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 31.5,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo342CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 31.5,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo342MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 31.5,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo342MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 31.5,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX428",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 4.5,
+    "res_w": 3208,
+    "res_h": 2200,
+    "res_text": "3208x2200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "7.0",
+    "camera_count": 4,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo428CGE; SVS-Vistek:exo428CU3; SVS-Vistek:exo428MGE; SVS-Vistek:exo428MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo428CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 17.5,
+        "color": "Color",
+        "mp": 7.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo428CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 51.4,
+        "color": "Color",
+        "mp": 7.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo428MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 17.5,
+        "color": "Mono",
+        "mp": 7.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo428MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 51.4,
+        "color": "Mono",
+        "mp": 7.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX415",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 8.3,
+    "res_w": 780,
+    "res_h": 582,
+    "res_text": "780x582",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.4",
+    "camera_count": 3,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco415CVGE; SVS-Vistek:eco415MVGE; SVS-Vistek:eco415MVGE67",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco415CVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 86.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco415MVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 86.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco415MVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 86.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX618",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "0.25\"",
+    "pixel_um": 5.6,
+    "res_w": 656,
+    "res_h": 492,
+    "res_text": "656x492",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "0.3",
+    "camera_count": 3,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco618MVGE; SVS-Vistek:eco618MVGE4IO; SVS-Vistek:eco618MVGE67",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco618MVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 124.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco618MVGE4IO",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 124.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco618MVGE67",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 124.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX285",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 6.45,
+    "res_w": 1388,
+    "res_h": 1038,
+    "res_text": "1388x1038",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.4",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco285CVGE; SVS-Vistek:eco285MVGE",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco285CVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 34.0,
+        "color": "Color",
+        "mp": 1.4,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco285MVGE",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 34.0,
+        "color": "Mono",
+        "mp": 1.4,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX674",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.54,
+    "res_w": 1936,
+    "res_h": 1458,
+    "res_text": "1936x1458",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.8",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco674CTLGEC; SVS-Vistek:eco674MTLGEC",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco674CTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 19.9,
+        "color": "Color",
+        "mp": 2.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco674MTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 19.9,
+        "color": "Mono",
+        "mp": 2.8,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX695",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 4.54,
+    "res_w": 2752,
+    "res_h": 2204,
+    "res_text": "2752x2204",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.0",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco695CTLGEC; SVS-Vistek:eco695MTLGEC",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco695CTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 19.9,
+        "color": "Color",
+        "mp": 6.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco695MTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 19.9,
+        "color": "Mono",
+        "mp": 6.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX815",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.69,
+    "res_w": 3360,
+    "res_h": 2712,
+    "res_text": "3360x2712",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "9.0",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco815CTLGEC; SVS-Vistek:eco815MTLGEC",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco815CTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": "Color",
+        "mp": 9.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco815MTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX834",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.1,
+    "res_w": 4240,
+    "res_h": 2824,
+    "res_text": "4240x2824",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco834CTLGEC; SVS-Vistek:eco834MTLGEC",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco834CTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 5.5,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco834MTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 5.5,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250MZR",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Polarization",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo250ZGE; SVS-Vistek:exo250ZU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo250ZGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo250ZU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4112,
+    "res_h": 3008,
+    "res_text": "4112x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo253CU3; SVS-Vistek:exo253MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo253CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo253MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX255",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.45,
+    "res_w": 4112,
+    "res_h": 2176,
+    "res_text": "4112x2176",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.9",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo255CU3; SVS-Vistek:exo255MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo255CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 42.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo255MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 42.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo264CU3; SVS-Vistek:exo264MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo264CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo264MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.6",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo273CGE; SVS-Vistek:exo273MGE",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo273CGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo273MGE",
+        "series": "EXO",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5320,
+    "res_h": 4600,
+    "res_text": "5320x4600",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.5",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "EXO",
+    "camera_models": "SVS-Vistek:exo540CU3; SVS-Vistek:exo540MU3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo540CU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 14.8,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "exo540MU3",
+        "series": "EXO",
+        "interface": "USB3",
+        "fps": 14.8,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/exo"
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-02050",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "2/3\"",
+    "pixel_um": 5.5,
+    "res_w": 1600,
+    "res_h": 1200,
+    "res_text": "1600x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco2050CTLGEC; SVS-Vistek:eco2050MTLGEC",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco2050CTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 33.2,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco2050MTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 33.2,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-02150",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "2/3\"",
+    "pixel_um": 5.5,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco2150CTLGEC; SVS-Vistek:eco2150MTLGEC",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco2150CTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 31.7,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco2150MTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 31.7,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON-25K",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "35mm",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "25.0",
+    "camera_count": 2,
+    "brands": "SVS-Vistek",
+    "series": "HR",
+    "camera_models": "SVS-Vistek:hr25CCL; SVS-Vistek:hr25MCL",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "hr25CCL",
+        "series": "HR",
+        "interface": "CL",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/hr"
+      },
+      {
+        "brand": "SVS-Vistek",
+        "model": "hr25MCL",
+        "series": "HR",
+        "interface": "CL",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/hr"
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-04050",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "1\"",
+    "pixel_um": 5.5,
+    "res_w": 2336,
+    "res_h": 1752,
+    "res_text": "2336x1752",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "4.0",
+    "camera_count": 1,
+    "brands": "SVS-Vistek",
+    "series": "ECO",
+    "camera_models": "SVS-Vistek:eco4050MTLGEC",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "SVS-Vistek",
+        "model": "eco4050MTLGEC",
+        "series": "ECO",
+        "interface": "GigE",
+        "fps": 16.8,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras"
+      }
+    ]
+  }
+]

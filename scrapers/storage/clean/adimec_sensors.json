@@ -1,0 +1,960 @@
+[
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 3.2,
+    "res_w": 9344,
+    "res_h": 7000,
+    "res_text": "9344x7000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "65.0",
+    "camera_count": 10,
+    "brands": "ADIMEC",
+    "series": "Diamond; Sapphire",
+    "camera_models": "ADIMEC:D-65A09JC/CXP; ADIMEC:D-65A09JM/CXP; ADIMEC:D-65A30-TJC/CXP; ADIMEC:D-65A30-TJM/CXP; ADIMEC:D-65A30JC/CXP; ADIMEC:D-65A30JM/CXP; ADIMEC:S-65A35JC/CXP; ADIMEC:S-65A35JM/CXP; ADIMEC:S-65A70JC/CXP; ADIMEC:S-65A70JM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "D-65A09JC/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-series-for-display-inspection/d-65a09-kx-cxp-6/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "D-65A09JM/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-series-for-display-inspection/d-65a09-kx-cxp-6/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "D-65A30-TJC/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-series-for-display-inspection/d-65a30-t01-coaxpress-camera//"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "D-65A30-TJM/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-series-for-display-inspection/d-65a30-t01-coaxpress-camera//"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "D-65A30JC/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-series-for-display-inspection/gmax3265//"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "D-65A30JM/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-series-for-display-inspection/gmax3265//"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "S-65A35JC/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-s-65a35-camera/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "S-65A35JM/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-s-65a35-camera/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "S-65A70JC/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 70.0,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-s-65a70-camera/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "S-65A70JM/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 70.0,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-s-65a70-camera/"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV12000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": null,
+    "pixel_um": 5.5,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 4,
+    "brands": "ADIMEC",
+    "series": "Quartz",
+    "camera_models": "ADIMEC:Q-12A180JC/CXP; ADIMEC:Q-12A180JM/CXP; ADIMEC:Q-12A65C; ADIMEC:Q-12A65M",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "Q-12A180JC/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 187.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/quartz-q-12a180-coaxpress-camera/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Q-12A180JM/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 187.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/quartz-q-12a180-coaxpress-camera/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Q-12A65C",
+        "series": "Quartz",
+        "interface": "CL",
+        "fps": 66.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-12a65/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Q-12A65M",
+        "series": "Quartz",
+        "interface": "CL",
+        "fps": 66.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-12a65/"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": null,
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "4.0",
+    "camera_count": 4,
+    "brands": "ADIMEC",
+    "series": "Qs; Quartz",
+    "camera_models": "ADIMEC:Q-4A180JC/CXP; ADIMEC:Q-4A180JM/CXP; ADIMEC:Qs-4A60C; ADIMEC:Qs-4A60M",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "Q-4A180JC/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 180.0,
+        "color": "Color",
+        "mp": 4.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-4a180-2/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Q-4A180JM/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 180.0,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-4a180-2/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Qs-4A60C",
+        "series": "Qs",
+        "interface": "CL",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 4.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/qs-4a60/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Qs-4A60M",
+        "series": "Qs",
+        "interface": "CL",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/qs-4a60/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3249",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 3.2,
+    "res_w": 7008,
+    "res_h": 7000,
+    "res_text": "7008x7000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "49.0",
+    "camera_count": 4,
+    "brands": "ADIMEC",
+    "series": "Sapphire",
+    "camera_models": "ADIMEC:S-49A35JC/CXP; ADIMEC:S-49A35JM/CXP; ADIMEC:S-49A70JC/CXP; ADIMEC:S-49A70JM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "S-49A35JC/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 49.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-s-49a35-camera/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "S-49A35JM/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 49.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-s-49a35-camera/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "S-49A70JC/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 70.0,
+        "color": "Color",
+        "mp": 49.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-s-49a70-camera-with-gpixel-gmax3249//"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "S-49A70JM/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 70.0,
+        "color": "Mono",
+        "mp": 49.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-s-49a70-camera-with-gpixel-gmax3249//"
+      }
+    ]
+  },
+  {
+    "sensor": "VITA25K",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "25.0",
+    "camera_count": 4,
+    "brands": "ADIMEC",
+    "series": "Sapphire",
+    "camera_models": "ADIMEC:S-25A30C; ADIMEC:S-25A30M; ADIMEC:S-25A70JC/CXP; ADIMEC:S-25A70JM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "S-25A30C",
+        "series": "Sapphire",
+        "interface": "CL",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/s-25a30/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "S-25A30M",
+        "series": "Sapphire",
+        "interface": "CL",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/s-25a30/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "S-25A70JC/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 70.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-s-25a70-camera/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "S-25A70JM/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 70.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-s-25a70-camera/"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV50000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": null,
+    "pixel_um": 4.6,
+    "res_w": 7920,
+    "res_h": 6004,
+    "res_text": "7920x6004",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "50.0",
+    "camera_count": 2,
+    "brands": "ADIMEC",
+    "series": "Sapphire",
+    "camera_models": "ADIMEC:S-50A30JC/CXP; ADIMEC:S-50A30JM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "S-50A30JC/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 50.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-50-mpx-coaxpress-camera/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "S-50A30JM/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 50.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-50-mpx-coaxpress-camera/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX32103",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 3.2,
+    "res_w": 11264,
+    "res_h": 9200,
+    "res_text": "11264x9200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "103.0",
+    "camera_count": 2,
+    "brands": "ADIMEC",
+    "series": "Diamond",
+    "camera_models": "ADIMEC:D-103A12-TJC/CXP; ADIMEC:D-103A12-TJM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "D-103A12-TJC/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 103.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-series-for-display-inspection/d-103a12x-cxp-t01-gmax32103/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "D-103A12-TJM/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 103.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-series-for-display-inspection/d-103a12x-cxp-t01-gmax32103/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX32152",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 3.2,
+    "res_w": 16544,
+    "res_h": 9200,
+    "res_text": "16544x9200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "152.0",
+    "camera_count": 2,
+    "brands": "ADIMEC",
+    "series": "Diamond",
+    "camera_models": "ADIMEC:D-152A16-TJC/CXP; ADIMEC:D-152A16-TJM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "D-152A16-TJC/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 16.0,
+        "color": "Color",
+        "mp": 152.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-series-for-display-inspection/d-152a16x-cxp-t01-with-gmax-32152/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "D-152A16-TJM/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 16.0,
+        "color": "Mono",
+        "mp": 152.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-series-for-display-inspection/d-152a16x-cxp-t01-with-gmax-32152/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4521",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 4096,
+    "res_text": "5120x4096",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "21.0",
+    "camera_count": 2,
+    "brands": "ADIMEC",
+    "series": "Quartz",
+    "camera_models": "ADIMEC:Q-21A230JC/CXP; ADIMEC:Q-21A230JM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "Q-21A230JC/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 230.0,
+        "color": "Color",
+        "mp": 21.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/the-quartz-q-21a230x-cxp-sa-camera/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Q-21A230JM/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 230.0,
+        "color": "Mono",
+        "mp": 21.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/the-quartz-q-21a230x-cxp-sa-camera/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX530",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 4608,
+    "res_text": "5328x4608",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.5",
+    "camera_count": 2,
+    "brands": "ADIMEC",
+    "series": "Quartz",
+    "camera_models": "ADIMEC:Q-24A95JC/CXP; ADIMEC:Q-24A95JM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "Q-24A95JC/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 95.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-24a95/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Q-24A95JM/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 95.0,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-24a95/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX531",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 4512,
+    "res_h": 4512,
+    "res_text": "4512x4512",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.3",
+    "camera_count": 2,
+    "brands": "ADIMEC",
+    "series": "Quartz",
+    "camera_models": "ADIMEC:Q-20A105JC/CXP; ADIMEC:Q-20A105JM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "Q-20A105JC/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 105.0,
+        "color": "Color",
+        "mp": 20.3,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-20a105/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Q-20A105JM/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 105.0,
+        "color": "Mono",
+        "mp": 20.3,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-20a105/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX532",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 3040,
+    "res_text": "5328x3040",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.1",
+    "camera_count": 2,
+    "brands": "ADIMEC",
+    "series": "Quartz",
+    "camera_models": "ADIMEC:Q-16A140JC/CXP; ADIMEC:Q-16A140JM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "Q-16A140JC/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 140.0,
+        "color": "Color",
+        "mp": 16.1,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-16a140/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Q-16A140JM/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 140.0,
+        "color": "Mono",
+        "mp": 16.1,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-16a140/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX535",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 4128,
+    "res_h": 3008,
+    "res_text": "4128x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.4",
+    "camera_count": 2,
+    "brands": "ADIMEC",
+    "series": "Quartz",
+    "camera_models": "ADIMEC:Q-12A175JC/CXP; ADIMEC:Q-12A175JM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "Q-12A175JC/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 175.0,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-12a175/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Q-12A175JM/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 175.0,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-12a175/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX536",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 2856,
+    "res_h": 2848,
+    "res_text": "2856x2848",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.1",
+    "camera_count": 2,
+    "brands": "ADIMEC",
+    "series": "Quartz",
+    "camera_models": "ADIMEC:Q-8A190JC/CXP; ADIMEC:Q-8A190JM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "Q-8A190JC/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 190.0,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-8a190/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Q-8A190JM/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 190.0,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-8a190/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX537",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 2472,
+    "res_h": 2064,
+    "res_text": "2472x2064",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.1",
+    "camera_count": 2,
+    "brands": "ADIMEC",
+    "series": "Quartz",
+    "camera_models": "ADIMEC:Q-5A255JC/CXP; ADIMEC:Q-5A255JM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "Q-5A255JC/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 255.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-5a255/"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "Q-5A255JM/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 255.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/quartz-series/q-5a255/"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON25K",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": null,
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "25.0",
+    "camera_count": 2,
+    "brands": "ADIMEC",
+    "series": "Sapphire",
+    "camera_models": "ADIMEC:S-25A80JC/CXP; ADIMEC:S-25A80JM/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "S-25A80JC/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 80.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-s-25a80-camera-delivers-superior-performance//"
+      },
+      {
+        "brand": "ADIMEC",
+        "model": "S-25A80JM/CXP",
+        "series": "Sapphire",
+        "interface": "CXP",
+        "fps": 80.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/sapphire-series/the-sapphire-s-25a80-camera-delivers-superior-performance//"
+      }
+    ]
+  },
+  {
+    "sensor": "16",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "16.0",
+    "camera_count": 1,
+    "brands": "ADIMEC",
+    "series": "Quartz",
+    "camera_models": "ADIMEC:Q-16A150/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "Q-16A150/CXP",
+        "series": "Quartz",
+        "interface": "CXP",
+        "fps": 150.0,
+        "color": null,
+        "mp": 16.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras/quartz-series/q-16a150-with-sony-imx532-sensor/"
+      }
+    ]
+  },
+  {
+    "sensor": "5",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "5.0",
+    "camera_count": 1,
+    "brands": "ADIMEC",
+    "series": "Norite",
+    "camera_models": "ADIMEC:N-5A100/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "N-5A100/CXP",
+        "series": "Norite",
+        "interface": "CXP",
+        "fps": 105.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras/norite-series/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX487",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 2856,
+    "res_h": 2848,
+    "res_text": "2856x2848",
+    "shutter_variants": "Global",
+    "color_variants": "UV",
+    "mp_variants": "8.0",
+    "camera_count": 1,
+    "brands": "ADIMEC",
+    "series": "Diamond",
+    "camera_models": "ADIMEC:D-8A190/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "D-8A190/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 190.0,
+        "color": "UV",
+        "mp": 8.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-uv-series/d-8a190-uv/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX992",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2560,
+    "res_h": 2048,
+    "res_text": "2560x2048",
+    "shutter_variants": "Global",
+    "color_variants": "SWIR",
+    "mp_variants": "5.0",
+    "camera_count": 1,
+    "brands": "ADIMEC",
+    "series": "Diamond",
+    "camera_models": "ADIMEC:D-5A130/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "D-5A130/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 130.0,
+        "color": "SWIR",
+        "mp": 5.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-swir-series/d-5a130-swir/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX993",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": 2080,
+    "res_h": 1544,
+    "res_text": "2080x1544",
+    "shutter_variants": "Global",
+    "color_variants": "SWIR",
+    "mp_variants": "3.0",
+    "camera_count": 1,
+    "brands": "ADIMEC",
+    "series": "Diamond",
+    "camera_models": "ADIMEC:D-3A170/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "D-3A170/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 170.0,
+        "color": "SWIR",
+        "mp": 3.0,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-swir-series/d-3a170-swir/"
+      }
+    ]
+  },
+  {
+    "sensor": "SCD Cardinal 1280",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 10.0,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "SWIR",
+    "mp_variants": "1.3",
+    "camera_count": 1,
+    "brands": "ADIMEC",
+    "series": "Diamond",
+    "camera_models": "ADIMEC:D-1.2A150/CXP",
+    "sources": "adimec.com/portfolio+series",
+    "cameras": [
+      {
+        "brand": "ADIMEC",
+        "model": "D-1.2A150/CXP",
+        "series": "Diamond",
+        "interface": "CXP",
+        "fps": 150.0,
+        "color": "SWIR",
+        "mp": 1.3,
+        "url": "https://www.adimec.com/cameras/machine-vision-cameras-for-inline-inspections-and-metrology/diamond-swir-series/d-1-2a150-swir/"
+      }
+    ]
+  }
+]

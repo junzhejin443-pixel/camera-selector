@@ -1,0 +1,2391 @@
+[
+  {
+    "sensor": "IMX342",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "APS-C",
+    "pixel_um": null,
+    "res_w": 6480,
+    "res_h": 4860,
+    "res_text": "6480x4860",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "31.0",
+    "camera_count": 12,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF; Cheetah/CXP; Cheetah/POE; Cheetah/SFP",
+    "camera_models": "Imperx:CLF-C6420C; Imperx:CLF-C6420C-T; Imperx:CLF-C6420M; Imperx:CLF-C6420M-T; Imperx:CXP-C6440C; Imperx:CXP-C6440M; Imperx:POE-C6410C; Imperx:POE-C6410C-T; Imperx:POE-C6410M; Imperx:POE-C6410M-T; Imperx:SFP-C6440C; Imperx:SFP-C6440M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C6420C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 17.0,
+        "color": "Color",
+        "mp": 31.0,
+        "url": "https://www.imperx.com/cmos-cameras/C6420/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C6420C-T",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 17.0,
+        "color": "Color",
+        "mp": 31.0,
+        "url": "https://www.imperx.com/cmos-cameras/c6420-t/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C6420M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 17.0,
+        "color": "Mono",
+        "mp": 31.0,
+        "url": "https://www.imperx.com/cmos-cameras/C6420/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C6420M-T",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 17.0,
+        "color": "Mono",
+        "mp": 31.0,
+        "url": "https://www.imperx.com/cmos-cameras/c6420-t/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C6440C",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 35.4,
+        "color": "Color",
+        "mp": 31.0,
+        "url": "https://www.imperx.com/cmos-cameras/cxp-c6440/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C6440M",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 35.4,
+        "color": "Mono",
+        "mp": 31.0,
+        "url": "https://www.imperx.com/cmos-cameras/cxp-c6440/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C6410C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 3.7,
+        "color": "Color",
+        "mp": 31.0,
+        "url": "https://www.imperx.com/cmos-cameras/C6410/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C6410C-T",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 3.7,
+        "color": "Color",
+        "mp": 31.0,
+        "url": "https://www.imperx.com/cmos-cameras/c6410-t/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C6410M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 3.7,
+        "color": "Mono",
+        "mp": 31.0,
+        "url": "https://www.imperx.com/cmos-cameras/C6410/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C6410M-T",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 3.7,
+        "color": "Mono",
+        "mp": 31.0,
+        "url": "https://www.imperx.com/cmos-cameras/c6410-t/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C6440C",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 35.4,
+        "color": "Color",
+        "mp": 31.0,
+        "url": "https://www.imperx.com/cmos-cameras/C6440/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C6440M",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 35.4,
+        "color": "Mono",
+        "mp": 31.0,
+        "url": "https://www.imperx.com/cmos-cameras/C6440/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX367",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "4/3\"",
+    "pixel_um": null,
+    "res_w": 4432,
+    "res_h": 4436,
+    "res_text": "4432x4436",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.0",
+    "camera_count": 12,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF; Cheetah/CXP; Cheetah/POE; Cheetah/SFP",
+    "camera_models": "Imperx:CLF-C4420C; Imperx:CLF-C4420C-T; Imperx:CLF-C4420M; Imperx:CLF-C4420M-T; Imperx:CXP-C4440C; Imperx:CXP-C4440M; Imperx:POE-C4410C; Imperx:POE-C4410C-T; Imperx:POE-C4410M; Imperx:POE-C4410M-T; Imperx:SFP-C4440C; Imperx:SFP-C4440M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C4420C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 28.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.imperx.com/cmos-cameras/C4420/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C4420C-T",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 28.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.imperx.com/cmos-cameras/C4420-t/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C4420M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 28.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.imperx.com/cmos-cameras/C4420/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C4420M-T",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 28.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.imperx.com/cmos-cameras/C4420-t/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C4440C",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 39.6,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.imperx.com/cmos-cameras/cxp-c4440/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C4440M",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 39.6,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.imperx.com/cmos-cameras/cxp-c4440/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C4410C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.imperx.com/cmos-cameras/C4410/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C4410C-T",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.imperx.com/cmos-cameras/c4410-t/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C4410M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.imperx.com/cmos-cameras/C4410/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C4410M-T",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.imperx.com/cmos-cameras/c4410-t/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C4440C",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 43.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.imperx.com/cmos-cameras/C4440/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C4440M",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 43.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.imperx.com/cmos-cameras/C4440/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX387",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "4/3\"",
+    "pixel_um": null,
+    "res_w": 5472,
+    "res_h": 3084,
+    "res_text": "5472x3084",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "17.0",
+    "camera_count": 12,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF; Cheetah/CXP; Cheetah/POE; Cheetah/SFP",
+    "camera_models": "Imperx:CLF-C5420C; Imperx:CLF-C5420C-T; Imperx:CLF-C5420M; Imperx:CLF-C5420M-T; Imperx:CXP-C5440C; Imperx:CXP-C5440M; Imperx:POE-C5410C; Imperx:POE-C5410C-T; Imperx:POE-C5410M; Imperx:POE-C5410M-T; Imperx:SFP-C5440C; Imperx:SFP-C5440M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C5420C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 17.0,
+        "url": "https://www.imperx.com/cmos-cameras/C5420/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C5420C-T",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 17.0,
+        "url": "https://www.imperx.com/cmos-cameras/c5420-t/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C5420M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 17.0,
+        "url": "https://www.imperx.com/cmos-cameras/C5420/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C5420M-T",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 17.0,
+        "url": "https://www.imperx.com/cmos-cameras/c5420-t/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C5440C",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 61.3,
+        "color": "Color",
+        "mp": 17.0,
+        "url": "https://www.imperx.com/cmos-cameras/cxp-c5440/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C5440M",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 61.3,
+        "color": "Mono",
+        "mp": 17.0,
+        "url": "https://www.imperx.com/cmos-cameras/cxp-c5440/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C5410C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": "Color",
+        "mp": 17.0,
+        "url": "https://www.imperx.com/cmos-cameras/C5410/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C5410C-T",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": "Color",
+        "mp": 17.0,
+        "url": "https://www.imperx.com/cmos-cameras/c5410-t/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C5410M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": "Mono",
+        "mp": 17.0,
+        "url": "https://www.imperx.com/cmos-cameras/C5410/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C5410M-T",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": "Mono",
+        "mp": 17.0,
+        "url": "https://www.imperx.com/cmos-cameras/c5410-t/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C5440C",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 61.3,
+        "color": "Color",
+        "mp": 17.0,
+        "url": "https://www.imperx.com/cmos-cameras/C5440/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C5440M",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 61.3,
+        "color": "Mono",
+        "mp": 17.0,
+        "url": "https://www.imperx.com/cmos-cameras/C5440/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": 2064,
+    "res_h": 1544,
+    "res_text": "2064x1544",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0; 3.0",
+    "camera_count": 6,
+    "brands": "Imperx",
+    "series": "Cheetah/P67; Cheetah/POE; Cheetah/SDI",
+    "camera_models": "Imperx:P67-C2010C; Imperx:P67-C2010M; Imperx:POE-C2010C; Imperx:POE-C2010M; Imperx:SDI-C2010C; Imperx:SDI-C2010M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "P67-C2010C",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.0,
+        "url": "https://www.imperx.com/cmos-cameras/ip67-c2010/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C2010M",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.0,
+        "url": "https://www.imperx.com/cmos-cameras/ip67-c2010/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C2010C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.0,
+        "url": "https://www.imperx.com/cmos-cameras/c2010-poe/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C2010M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.0,
+        "url": "https://www.imperx.com/cmos-cameras/c2010-poe/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SDI-C2010C",
+        "series": "Cheetah/SDI",
+        "interface": "HD-SDI",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/cmos-cameras/c2010-3g-sdi/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SDI-C2010M",
+        "series": "Cheetah/SDI",
+        "interface": "HD-SDI",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/cmos-cameras/c2010-3g-sdi/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX420",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": 3216,
+    "res_h": 2208,
+    "res_text": "3216x2208",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "7.0; 7.1",
+    "camera_count": 6,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF; Cheetah/CXP; Cheetah/SFP",
+    "camera_models": "Imperx:CLF-C3220C; Imperx:CLF-C3220M; Imperx:CXP-C3240C; Imperx:CXP-C3240M; Imperx:SFP-C3240C; Imperx:SFP-C3240M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C3220C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 74.0,
+        "color": "Color",
+        "mp": 7.1,
+        "url": "https://www.imperx.com/cmos-cameras/C3220/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C3220M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 7.1,
+        "url": "https://www.imperx.com/cmos-cameras/C3220/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C3240C",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 152.3,
+        "color": "Color",
+        "mp": 7.0,
+        "url": "https://www.imperx.com/cmos-cameras/cxp-c3240/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C3240M",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 152.3,
+        "color": "Mono",
+        "mp": 7.0,
+        "url": "https://www.imperx.com/cmos-cameras/cxp-c3240/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C3240C",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 129.0,
+        "color": "Color",
+        "mp": 7.0,
+        "url": "https://www.imperx.com/cmos-cameras/sfp-c3240/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C3240M",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 129.0,
+        "color": "Mono",
+        "mp": 7.0,
+        "url": "https://www.imperx.com/cmos-cameras/sfp-c3240/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX421",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": 1944,
+    "res_h": 1472,
+    "res_text": "1944x1472",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.86",
+    "camera_count": 6,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF; Cheetah/CXP; Cheetah/SFP",
+    "camera_models": "Imperx:CLF-C1921C; Imperx:CLF-C1921M; Imperx:CXP-C1941C; Imperx:CXP-C1941M; Imperx:SFP-C1941C; Imperx:SFP-C1941M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C1921C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 174.0,
+        "color": "Color",
+        "mp": 2.86,
+        "url": "https://www.imperx.com/cmos-cameras/c1921/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C1921M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 174.0,
+        "color": "Mono",
+        "mp": 2.86,
+        "url": "https://www.imperx.com/cmos-cameras/c1921/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C1941C",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 371.8,
+        "color": "Color",
+        "mp": 2.86,
+        "url": "https://www.imperx.com/cmos-cameras/cxp-c1941/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C1941M",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 371.8,
+        "color": "Mono",
+        "mp": 2.86,
+        "url": "https://www.imperx.com/cmos-cameras/cxp-c1941/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C1941C",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 319.4,
+        "color": "Color",
+        "mp": 2.86,
+        "url": "https://www.imperx.com/cmos-cameras/SFP-C1941/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C1941M",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 319.4,
+        "color": "Mono",
+        "mp": 2.86,
+        "url": "https://www.imperx.com/cmos-cameras/SFP-C1941/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX429",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": 1944,
+    "res_h": 1472,
+    "res_text": "1944x1472",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0; 2.86",
+    "camera_count": 6,
+    "brands": "Imperx",
+    "series": "Cheetah/P67; Cheetah/POE; Cheetah/SDI",
+    "camera_models": "Imperx:P67-C1911C; Imperx:P67-C1911M; Imperx:POE-C1911C; Imperx:POE-C1911M; Imperx:SDI-C1911C; Imperx:SDI-C1911M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "P67-C1911C",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 40.0,
+        "color": "Color",
+        "mp": 2.86,
+        "url": "https://www.imperx.com/cmos-cameras/ip67-c1911/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C1911M",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 2.86,
+        "url": "https://www.imperx.com/cmos-cameras/ip67-c1911/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C1911C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 40.0,
+        "color": "Color",
+        "mp": 2.86,
+        "url": "https://www.imperx.com/cmos-cameras/C1911/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C1911M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 2.86,
+        "url": "https://www.imperx.com/cmos-cameras/C1911/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SDI-C1911C",
+        "series": "Cheetah/SDI",
+        "interface": "HD-SDI",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/cmos-cameras/c1911-3g-sdi/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SDI-C1911M",
+        "series": "Cheetah/SDI",
+        "interface": "HD-SDI",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/cmos-cameras/c1911-3g-sdi/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX487",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": 2856,
+    "res_h": 2848,
+    "res_text": "2856x2848",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.1",
+    "camera_count": 6,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF; Cheetah/P67; Cheetah/POE",
+    "camera_models": "Imperx:CLF-C2820C; Imperx:CLF-C2820M; Imperx:P67-C2820C; Imperx:P67-C2820M; Imperx:POE-C2820C; Imperx:POE-C2820M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C2820C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.imperx.com/cmos-cameras/clf-c2820/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C2820M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.imperx.com/cmos-cameras/clf-c2820/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C2820C",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 14.8,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.imperx.com/cmos-cameras/p67-c2820/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C2820M",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 14.8,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.imperx.com/cmos-cameras/p67-c2820/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C2820C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 14.8,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.imperx.com/cmos-cameras/poe-c2820/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C2820M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 14.8,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.imperx.com/cmos-cameras/poe-c2820/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": null,
+    "res_w": 5328,
+    "res_h": 4608,
+    "res_text": "5328x4608",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.6",
+    "camera_count": 6,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF; Cheetah/P67; Cheetah/POE",
+    "camera_models": "Imperx:CLF-C5310C; Imperx:CLF-C5310M; Imperx:P67-C5310C; Imperx:P67-C5310M; Imperx:POE-C5310C; Imperx:POE-C5310M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C5310C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 21.7,
+        "color": "Color",
+        "mp": 24.6,
+        "url": "https://www.imperx.com/cmos-cameras/C5310/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C5310M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 21.7,
+        "color": "Mono",
+        "mp": 24.6,
+        "url": "https://www.imperx.com/cmos-cameras/C5310/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C5310C",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 4.9,
+        "color": "Color",
+        "mp": 24.6,
+        "url": "https://www.imperx.com/cmos-cameras/p67-c5310/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C5310M",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 4.9,
+        "color": "Mono",
+        "mp": 24.6,
+        "url": "https://www.imperx.com/cmos-cameras/p67-c5310/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C5310C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 4.9,
+        "color": "Color",
+        "mp": 24.6,
+        "url": "https://www.imperx.com/cmos-cameras/poe-c5310/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C5310M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 4.9,
+        "color": "Mono",
+        "mp": 24.6,
+        "url": "https://www.imperx.com/cmos-cameras/poe-c5310/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX541",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": 4512,
+    "res_h": 4512,
+    "res_text": "4512x4512",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.4",
+    "camera_count": 6,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF; Cheetah/P67; Cheetah/POE",
+    "camera_models": "Imperx:CLF-C4510C; Imperx:CLF-C4510M; Imperx:P67-C4510C; Imperx:P67-C4510M; Imperx:POE-C4510C; Imperx:POE-C4510M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C4510C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 25.9,
+        "color": "Color",
+        "mp": 20.4,
+        "url": "https://www.imperx.com/cmos-cameras/C4510/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C4510M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 25.9,
+        "color": "Mono",
+        "mp": 20.4,
+        "url": "https://www.imperx.com/cmos-cameras/C4510/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C4510C",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Color",
+        "mp": 20.4,
+        "url": "https://www.imperx.com/cmos-cameras/p67-c4510/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C4510M",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Mono",
+        "mp": 20.4,
+        "url": "https://www.imperx.com/cmos-cameras/p67-c4510/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C4510C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Color",
+        "mp": 20.4,
+        "url": "https://www.imperx.com/cmos-cameras/poe-c4510/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C4510M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Mono",
+        "mp": 20.4,
+        "url": "https://www.imperx.com/cmos-cameras/poe-c4510/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX542",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": 5328,
+    "res_h": 3040,
+    "res_text": "5328x3040",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.2",
+    "camera_count": 6,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF; Cheetah/P67; Cheetah/POE",
+    "camera_models": "Imperx:CLF-C5311C; Imperx:CLF-C5311M; Imperx:P67-C5311C; Imperx:P67-C5311M; Imperx:POE-C5311C; Imperx:POE-C5311M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C5311C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 32.6,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://www.imperx.com/cmos-cameras/C5311/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C5311M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 32.6,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://www.imperx.com/cmos-cameras/C5311/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C5311C",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 7.4,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://www.imperx.com/cmos-cameras/p67-c5311/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C5311M",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 7.4,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://www.imperx.com/cmos-cameras/p67-c5311/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C5311C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 7.4,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://www.imperx.com/cmos-cameras/poe-c5311/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C5311M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 7.4,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://www.imperx.com/cmos-cameras/poe-c5311/"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX814",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.0\"",
+    "pixel_um": null,
+    "res_w": 3388,
+    "res_h": 2712,
+    "res_text": "3388x2712",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "9.0",
+    "camera_count": 4,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B3420C; Imperx:B3420M; Imperx:B3440C; Imperx:B3440M",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B3420C",
+        "series": "Bobcat",
+        "interface": "CXP",
+        "fps": 8.6,
+        "color": "Color",
+        "mp": 9.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B3420M",
+        "series": "Bobcat",
+        "interface": "CXP",
+        "fps": 8.6,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B3440C",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 17.2,
+        "color": "Color",
+        "mp": 9.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B3440M",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 17.2,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 4,
+    "brands": "Imperx",
+    "series": "Cheetah/P67; Cheetah/POE",
+    "camera_models": "Imperx:P67-C2410C; Imperx:P67-C2410M; Imperx:POE-C2410C; Imperx:POE-C2410M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "P67-C2410C",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.imperx.com/cmos-cameras/ip67-c2410/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C2410M",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.imperx.com/cmos-cameras/ip67-c2410/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C2410C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.imperx.com/cmos-cameras/c2410/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C2410M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.imperx.com/cmos-cameras/c2410/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": null,
+    "res_w": 4112,
+    "res_h": 2176,
+    "res_text": "4112x2176",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "9.0",
+    "camera_count": 4,
+    "brands": "Imperx",
+    "series": "Cheetah/P67; Cheetah/POE",
+    "camera_models": "Imperx:P67-C4010C; Imperx:P67-C4010M; Imperx:POE-C4010C; Imperx:POE-C4010M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "P67-C4010C",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 13.2,
+        "color": "Color",
+        "mp": 9.0,
+        "url": "https://www.imperx.com/cmos-cameras/ip67-c4010/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C4010M",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 13.2,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://www.imperx.com/cmos-cameras/ip67-c4010/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C4010C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 13.2,
+        "color": "Color",
+        "mp": 9.0,
+        "url": "https://www.imperx.com/cmos-cameras/c4010/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C4010M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 13.2,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://www.imperx.com/cmos-cameras/c4010/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": 4112,
+    "res_h": 3008,
+    "res_text": "4112x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 4,
+    "brands": "Imperx",
+    "series": "Cheetah/P67; Cheetah/POE",
+    "camera_models": "Imperx:P67-C4110C; Imperx:P67-C4110M; Imperx:POE-C4110C; Imperx:POE-C4110M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "P67-C4110C",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 9.6,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.imperx.com/cmos-cameras/ip67-c4110/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C4110M",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 9.6,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.imperx.com/cmos-cameras/ip67-c4110/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C4110C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 9.6,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.imperx.com/cmos-cameras/c4110/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C4110M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 9.6,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.imperx.com/cmos-cameras/c4110/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX422",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": null,
+    "res_w": 1632,
+    "res_h": 1248,
+    "res_text": "1632x1248",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 4,
+    "brands": "Imperx",
+    "series": "Cheetah/CXP; Cheetah/SFP",
+    "camera_models": "Imperx:CXP-C1640C; Imperx:CXP-C1640M; Imperx:SFP-C1640C; Imperx:SFP-C1640M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CXP-C1640C",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 434.2,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/cmos-cameras/SFP-C1640/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C1640M",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 434.2,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/cmos-cameras/cxp-c1640/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C1640C",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 432.2,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/cmos-cameras/SFP-C1640/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C1640M",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 432.2,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/cmos-cameras/SFP-C1640/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX428",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": 3216,
+    "res_h": 2208,
+    "res_text": "3216x2208",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "7.1",
+    "camera_count": 4,
+    "brands": "Imperx",
+    "series": "Cheetah/P67; Cheetah/POE",
+    "camera_models": "Imperx:P67-C3210C; Imperx:P67-C3210M; Imperx:POE-C3210C; Imperx:POE-C3210M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "P67-C3210C",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 16.0,
+        "color": "Color",
+        "mp": 7.1,
+        "url": "https://www.imperx.com/cmos-cameras/ip67-c3210/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "P67-C3210M",
+        "series": "Cheetah/P67",
+        "interface": "GigE",
+        "fps": 16.0,
+        "color": "Mono",
+        "mp": 7.1,
+        "url": "https://www.imperx.com/cmos-cameras/ip67-c3210/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C3210C",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 16.0,
+        "color": "Color",
+        "mp": 7.1,
+        "url": "https://www.imperx.com/cmos-cameras/C3210/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C3210M",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 16.0,
+        "color": "Mono",
+        "mp": 7.1,
+        "url": "https://www.imperx.com/cmos-cameras/C3210/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX530",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": null,
+    "res_w": 5312,
+    "res_h": 4608,
+    "res_text": "5312x4608",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.6",
+    "camera_count": 4,
+    "brands": "Imperx",
+    "series": "Cheetah/CXP; Cheetah/SFP",
+    "camera_models": "Imperx:CXP-C5340C; Imperx:CXP-C5340M; Imperx:SFP-C5340C; Imperx:SFP-C5340M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CXP-C5340C",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 46.6,
+        "color": "Color",
+        "mp": 24.6,
+        "url": "https://www.imperx.com/cmos-cameras/C5340/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C5340M",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 46.6,
+        "color": "Mono",
+        "mp": 24.6,
+        "url": "https://www.imperx.com/cmos-cameras/C5340/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C5340C",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 37.9,
+        "color": "Color",
+        "mp": 24.6,
+        "url": "https://www.imperx.com/cmos-cameras/sfp-c5340/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C5340M",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 37.9,
+        "color": "Mono",
+        "mp": 24.6,
+        "url": "https://www.imperx.com/cmos-cameras/sfp-c5340/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX531",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": 4512,
+    "res_h": 4512,
+    "res_text": "4512x4512",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.4",
+    "camera_count": 4,
+    "brands": "Imperx",
+    "series": "Cheetah/CXP; Cheetah/SFP",
+    "camera_models": "Imperx:CXP-C4540C; Imperx:CXP-C4540M; Imperx:SFP-C4540C; Imperx:SFP-C4540M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CXP-C4540C",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 55.8,
+        "color": "Color",
+        "mp": 20.4,
+        "url": "https://www.imperx.com/cmos-cameras/C4540/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C4540M",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 55.8,
+        "color": "Mono",
+        "mp": 20.4,
+        "url": "https://www.imperx.com/cmos-cameras/C4540/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C4540C",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 45.6,
+        "color": "Color",
+        "mp": 20.4,
+        "url": "https://www.imperx.com/cmos-cameras/sfp-C4540/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C4540M",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 45.6,
+        "color": "Mono",
+        "mp": 20.4,
+        "url": "https://www.imperx.com/cmos-cameras/sfp-C4540/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX532",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": 5312,
+    "res_h": 3040,
+    "res_text": "5312x3040",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.0",
+    "camera_count": 4,
+    "brands": "Imperx",
+    "series": "Cheetah/CXP; Cheetah/SFP",
+    "camera_models": "Imperx:CXP-C5341C; Imperx:CXP-C5341M; Imperx:SFP-C5341C; Imperx:SFP-C5341M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CXP-C5341C",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 69.5,
+        "color": "Color",
+        "mp": 16.0,
+        "url": "https://www.imperx.com/cmos-cameras/C5341/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C5341M",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 69.5,
+        "color": "Mono",
+        "mp": 16.0,
+        "url": "https://www.imperx.com/cmos-cameras/C5341/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C5341C",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 56.6,
+        "color": "Color",
+        "mp": 16.0,
+        "url": "https://www.imperx.com/cmos-cameras/sfp-c5341/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SFP-C5341M",
+        "series": "Cheetah/SFP",
+        "interface": "10GigE-Fiber",
+        "fps": 56.6,
+        "color": "Mono",
+        "mp": 16.0,
+        "url": "https://www.imperx.com/cmos-cameras/sfp-c5341/"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX694",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.0\"",
+    "pixel_um": null,
+    "res_w": 2750,
+    "res_h": 2200,
+    "res_text": "2750x2200",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.0",
+    "camera_count": 3,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B2720; Imperx:B2740C; Imperx:B2740M",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B2720",
+        "series": "Bobcat",
+        "interface": "CXP",
+        "fps": 12.7,
+        "color": "Color",
+        "mp": 6.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B2740C",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 25.4,
+        "color": "Color",
+        "mp": 6.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B2740M",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 25.4,
+        "color": "Mono",
+        "mp": 6.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-16000",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "43mm",
+    "pixel_um": null,
+    "res_w": 4872,
+    "res_h": 3248,
+    "res_text": "4872x3248",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.0",
+    "camera_count": 3,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B4820; Imperx:B4820C; Imperx:B4820M",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B4820",
+        "series": "Bobcat",
+        "interface": "CXP",
+        "fps": 4.2,
+        "color": "Mono",
+        "mp": 16.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B4820C",
+        "series": "Bobcat",
+        "interface": "CXP",
+        "fps": 4.2,
+        "color": "Color",
+        "mp": 16.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B4820M",
+        "series": "Bobcat",
+        "interface": "CXP",
+        "fps": 4.2,
+        "color": "Mono",
+        "mp": 16.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "37.4 mm",
+    "pixel_um": null,
+    "res_w": 9344,
+    "res_h": 7000,
+    "res_text": "9344x7000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "65.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Cheetah/CXP",
+    "camera_models": "Imperx:CXP-C9440C; Imperx:CXP-C9440M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CXP-C9440C",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 34.7,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://www.imperx.com/cmos-cameras/C9440/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CXP-C9440M",
+        "series": "Cheetah/CXP",
+        "interface": "CXP",
+        "fps": 34.7,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://www.imperx.com/cmos-cameras/C9440/"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX445",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3\"",
+    "pixel_um": null,
+    "res_w": 1280,
+    "res_h": 960,
+    "res_text": "1280x960",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B1310C; Imperx:B1310M",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B1310C",
+        "series": "Bobcat",
+        "interface": "CXP",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B1310M",
+        "series": "Bobcat",
+        "interface": "CXP",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX674",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": 1940,
+    "res_h": 1460,
+    "res_text": "1940x1460",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B1942C; Imperx:B1942M",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B1942C",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 54.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B1942M",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 54.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.23\"",
+    "pixel_um": null,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Cheetah/SDI",
+    "camera_models": "Imperx:SDI-C1920C; Imperx:SDI-C1920M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "SDI-C1920C",
+        "series": "Cheetah/SDI",
+        "interface": "HD-SDI",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/cmos-cameras/c1920/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "SDI-C1920M",
+        "series": "Cheetah/SDI",
+        "interface": "HD-SDI",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/cmos-cameras/c1920/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF",
+    "camera_models": "Imperx:CLF-C2420C; Imperx:CLF-C2420M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C2420C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 97.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.imperx.com/cmos-cameras/c2420/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C2420M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 97.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.imperx.com/cmos-cameras/c2420/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250MY",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Cheetah/POE",
+    "camera_models": "Imperx:POE-C2410Y; Imperx:POE-C2410Z",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "POE-C2410Y",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.imperx.com/cmos-cameras/c2410-yz/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "POE-C2410Z",
+        "series": "Cheetah/POE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.imperx.com/cmos-cameras/c2410-yz/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250MZR",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF",
+    "camera_models": "Imperx:CLF-C2420Y; Imperx:CLF-C2420Z",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C2420Y",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 97.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.imperx.com/cmos-cameras/c2420-z/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C2420Z",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 97.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.imperx.com/cmos-cameras/c2420-z/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": null,
+    "res_w": 2064,
+    "res_h": 1544,
+    "res_text": "2064x1544",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.1",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF",
+    "camera_models": "Imperx:CLF-C2020C; Imperx:CLF-C2020M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C2020C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 151.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.imperx.com/cmos-cameras/c2020/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C2020M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 151.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.imperx.com/cmos-cameras/c2020/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": 4112,
+    "res_h": 3008,
+    "res_text": "4112x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF",
+    "camera_models": "Imperx:CLF-C4120C; Imperx:CLF-C4120M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C4120C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 42.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.imperx.com/cmos-cameras/c4120/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C4120M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 42.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.imperx.com/cmos-cameras/c4120/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX255",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": null,
+    "res_w": 4112,
+    "res_h": 2176,
+    "res_text": "4112x2176",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "9.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF",
+    "camera_models": "Imperx:CLF-C4020C; Imperx:CLF-C4020M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C4020C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 9.0,
+        "url": "https://www.imperx.com/cmos-cameras/c4020/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C4020M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 57.0,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://www.imperx.com/cmos-cameras/c4020/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX425",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": null,
+    "res_w": 1528,
+    "res_h": 1104,
+    "res_text": "1528x1104",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.68",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Cheetah/CLF",
+    "camera_models": "Imperx:CLF-C1621C; Imperx:CLF-C1621M",
+    "sources": "imperx camera2s API",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "CLF-C1621C",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 252.0,
+        "color": "Color",
+        "mp": 1.68,
+        "url": "https://www.imperx.com/cmos-cameras/clf-c1621/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "CLF-C1621M",
+        "series": "Cheetah/CLF",
+        "interface": "CL-Full",
+        "fps": 252.0,
+        "color": "Mono",
+        "mp": 1.68,
+        "url": "https://www.imperx.com/cmos-cameras/clf-c1621/"
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-01050",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "1/2\"",
+    "pixel_um": null,
+    "res_w": 1024,
+    "res_h": 1024,
+    "res_text": "1024x1024",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B1040C; Imperx:B1040M",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B1040C",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 148.0,
+        "color": "Color",
+        "mp": 1.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B1040M",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 148.0,
+        "color": "Mono",
+        "mp": 1.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-01150",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "1/2\"",
+    "pixel_um": null,
+    "res_w": 1280,
+    "res_h": 720,
+    "res_text": "1280x720",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B1340C; Imperx:B1340M",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B1340C",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 169.0,
+        "color": "Color",
+        "mp": 1.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B1340M",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 169.0,
+        "color": "Mono",
+        "mp": 1.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-02050",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": 1600,
+    "res_h": 1200,
+    "res_text": "1600x1200",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B1641C; Imperx:B1641M",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B1641C",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 83.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B1641M",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 83.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-02150",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "2/3\"",
+    "pixel_um": null,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B1941C; Imperx:B1941M",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B1941C",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 79.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B1941M",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 79.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-08050",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "4/3\"",
+    "pixel_um": null,
+    "res_w": 3296,
+    "res_h": 2472,
+    "res_text": "3296x2472",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.0",
+    "camera_count": 2,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B3340C; Imperx:B3340M",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B3340C",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 21.0,
+        "color": "Color",
+        "mp": 8.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      },
+      {
+        "brand": "Imperx",
+        "model": "B3340M",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 21.0,
+        "color": "Mono",
+        "mp": 8.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-04050",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "1.0\"",
+    "pixel_um": null,
+    "res_w": 2336,
+    "res_h": 1752,
+    "res_text": "2336x1752",
+    "shutter_variants": "",
+    "color_variants": "Color",
+    "mp_variants": "4.0",
+    "camera_count": 1,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B2340",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B2340",
+        "series": "Bobcat",
+        "interface": "CL",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 4.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-16050",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "32.36mm",
+    "pixel_um": null,
+    "res_w": 4896,
+    "res_h": 3264,
+    "res_text": "4896x3264",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "16.0",
+    "camera_count": 1,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B4821",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B4821",
+        "series": "Bobcat",
+        "interface": "CXP",
+        "fps": 4.2,
+        "color": "Mono",
+        "mp": 16.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-16070",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "43mm",
+    "pixel_um": null,
+    "res_w": 4864,
+    "res_h": 3232,
+    "res_text": "4864x3232",
+    "shutter_variants": "",
+    "color_variants": "Color",
+    "mp_variants": "16.0",
+    "camera_count": 1,
+    "brands": "Imperx",
+    "series": "Bobcat",
+    "camera_models": "Imperx:B4822",
+    "sources": "imperx.com/ccd-cameras",
+    "cameras": [
+      {
+        "brand": "Imperx",
+        "model": "B4822",
+        "series": "Bobcat",
+        "interface": "CXP",
+        "fps": 4.1,
+        "color": "Color",
+        "mp": 16.0,
+        "url": "https://www.imperx.com/ccd-cameras/"
+      }
+    ]
+  }
+]

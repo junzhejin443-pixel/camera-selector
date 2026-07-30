@@ -1,0 +1,1968 @@
+[
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.2",
+    "camera_count": 10,
+    "brands": "博视像元",
+    "series": "BC-SC; BC-SM",
+    "camera_models": "博视像元:BC-SC3M10X1; 博视像元:BC-SC3M10X1-AN; 博视像元:BC-SC3M6X1; 博视像元:BC-SC3M6X1-AN; 博视像元:BC-SC3MCL; 博视像元:BC-SM3M10X1; 博视像元:BC-SM3M10X1-AN; 博视像元:BC-SM3M6X1; 博视像元:BC-SM3M6X1-AN; 博视像元:BC-SM3MCL",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SC3M10X1",
+        "series": "BC-SC",
+        "interface": "CXP",
+        "fps": 215.84,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.bopixel.com/product-speed-model/1405.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC3M10X1-AN",
+        "series": "BC-SC",
+        "interface": "CXP",
+        "fps": 215.84,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.bopixel.com/product-speed-model/1406.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC3M6X1",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 187.46,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.bopixel.com/product-speed-model/1396.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC3M6X1-AN",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 187.46,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.bopixel.com/product-speed-model/1398.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC3MCL",
+        "series": "BC-SC",
+        "interface": "CL",
+        "fps": 216.2,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.bopixel.com/product-speed-model/1403.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM3M10X1",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 215.84,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.bopixel.com/product-speed-model/476.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM3M10X1-AN",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 215.84,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.bopixel.com/product-speed-model/477.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM3M6X1",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 187.46,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.bopixel.com/product-speed-model/313.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM3M6X1-AN",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 187.46,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.bopixel.com/product-speed-model/435.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM3MCL",
+        "series": "BC-SM",
+        "interface": "CL",
+        "fps": 216.2,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.bopixel.com/product-speed-model/325.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.3",
+    "camera_count": 10,
+    "brands": "博视像元",
+    "series": "BC-SC; BC-SM",
+    "camera_models": "博视像元:BC-SC12M10X1; 博视像元:BC-SC12M10X1-AN; 博视像元:BC-SC12M6X1; 博视像元:BC-SC12M6X1-AN; 博视像元:BC-SC12MCL; 博视像元:BC-SM12M10X1; 博视像元:BC-SM12M10X1-AN; 博视像元:BC-SM12M6X1; 博视像元:BC-SM12M6X1-AN; 博视像元:BC-SM12MCL",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SC12M10X1",
+        "series": "BC-SC",
+        "interface": "CXP",
+        "fps": 68.44,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.bopixel.com/product-speed-model/1414.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC12M10X1-AN",
+        "series": "BC-SC",
+        "interface": "CXP",
+        "fps": 68.44,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.bopixel.com/product-speed-model/1415.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC12M6X1",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 48.59,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.bopixel.com/product-speed-model/1402.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC12M6X1-AN",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 48.59,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.bopixel.com/product-speed-model/1404.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC12MCL",
+        "series": "BC-SC",
+        "interface": "CL",
+        "fps": 66.6,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.bopixel.com/product-speed-model/1411.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM12M10X1",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 68.44,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.bopixel.com/product-speed-model/482.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM12M10X1-AN",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 68.44,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.bopixel.com/product-speed-model/483.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM12M6X1",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 48.59,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.bopixel.com/product-speed-model/455.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM12M6X1-AN",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 48.59,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.bopixel.com/product-speed-model/456.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM12MCL",
+        "series": "BC-SM",
+        "interface": "CL",
+        "fps": 66.6,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.bopixel.com/product-speed-model/489.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX255",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.9",
+    "camera_count": 10,
+    "brands": "博视像元",
+    "series": "BC-SC; BC-SM",
+    "camera_models": "博视像元:BC-SC9M10X1; 博视像元:BC-SC9M10X1-AN; 博视像元:BC-SC9M6X1; 博视像元:BC-SC9M6X1-AN; 博视像元:BC-SC9MCL; 博视像元:BC-SM9M10X1; 博视像元:BC-SM9M10X1-AN; 博视像元:BC-SM9M6X1; 博视像元:BC-SM9M6X1-AN; 博视像元:BC-SM9MCL",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SC9M10X1",
+        "series": "BC-SC",
+        "interface": "CXP",
+        "fps": 93.59,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.bopixel.com/product-speed-model/1412.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC9M10X1-AN",
+        "series": "BC-SC",
+        "interface": "CXP",
+        "fps": 93.59,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.bopixel.com/product-speed-model/1413.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC9M6X1",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 67.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.bopixel.com/product-speed-model/1400.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC9M6X1-AN",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 67.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.bopixel.com/product-speed-model/1401.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC9MCL",
+        "series": "BC-SC",
+        "interface": "CL",
+        "fps": 91.47,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.bopixel.com/product-speed-model/1409.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM9M10X1",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 93.59,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.bopixel.com/product-speed-model/480.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM9M10X1-AN",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 93.59,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.bopixel.com/product-speed-model/481.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM9M6X1",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 67.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.bopixel.com/product-speed-model/453.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM9M6X1-AN",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 67.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.bopixel.com/product-speed-model/454.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM9MCL",
+        "series": "BC-SM",
+        "interface": "CL",
+        "fps": 91.47,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.bopixel.com/product-speed-model/488.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX530",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2",
+    "pixel_um": 2.74,
+    "res_w": 5312,
+    "res_h": 4608,
+    "res_text": "5312x4608",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.6",
+    "camera_count": 10,
+    "brands": "博视像元",
+    "series": "BC-SC; BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SC24M10X4; 博视像元:BC-SC24M10X4-AN; 博视像元:BC-SC24M6X4; 博视像元:BC-SC24M6X4-AN; 博视像元:BC-SCS24M12X1H; 博视像元:BC-SM24M10X4; 博视像元:BC-SM24M10X4-AN; 博视像元:BC-SM24M6X4; 博视像元:BC-SM24M6X4-AN; 博视像元:BC-SMS24M12X1H",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SC24M10X4",
+        "series": "BC-SC",
+        "interface": "CXP",
+        "fps": 106.9,
+        "color": "Color",
+        "mp": 24.6,
+        "url": "https://www.bopixel.com/product-speed-model/1424.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC24M10X4-AN",
+        "series": "BC-SC",
+        "interface": "CXP",
+        "fps": 106.9,
+        "color": "Color",
+        "mp": 24.6,
+        "url": "https://www.bopixel.com/product-speed-model/1425.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC24M6X4",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 94.5,
+        "color": "Color",
+        "mp": 24.6,
+        "url": "https://www.bopixel.com/product-speed-model/1420.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC24M6X4-AN",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 94.5,
+        "color": "Color",
+        "mp": 24.6,
+        "url": "https://www.bopixel.com/product-speed-model/1421.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS24M12X1H",
+        "series": "BC-SCS",
+        "interface": "CXP-12",
+        "fps": 47.2,
+        "color": "Color",
+        "mp": 24.6,
+        "url": "https://www.bopixel.com/product-speed-model/1395.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM24M10X4",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 106.9,
+        "color": "Mono",
+        "mp": 24.6,
+        "url": "https://www.bopixel.com/product-speed-model/466.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM24M10X4-AN",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 106.9,
+        "color": "Mono",
+        "mp": 24.6,
+        "url": "https://www.bopixel.com/product-speed-model/467.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM24M6X4",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 94.5,
+        "color": "Mono",
+        "mp": 24.6,
+        "url": "https://www.bopixel.com/product-speed-model/462.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM24M6X4-AN",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 94.5,
+        "color": "Mono",
+        "mp": 24.6,
+        "url": "https://www.bopixel.com/product-speed-model/463.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS24M12X1H",
+        "series": "BC-SM",
+        "interface": "CXP-12",
+        "fps": 47.2,
+        "color": "Mono",
+        "mp": 24.6,
+        "url": "https://www.bopixel.com/product-speed-model/475.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX532",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1",
+    "pixel_um": 2.74,
+    "res_w": 5312,
+    "res_h": 3040,
+    "res_text": "5312x3040",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.2",
+    "camera_count": 9,
+    "brands": "博视像元",
+    "series": "BC-SC; BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SC16M10X4-AN; 博视像元:BC-SC16M6X4; 博视像元:BC-SC16M6X4-AN; 博视像元:BC-SCS16M12X1H; 博视像元:BC-SM16M10X4; 博视像元:BC-SM16M10X4-AN; 博视像元:BC-SM16M6X4; 博视像元:BC-SM16M6X4-AN; 博视像元:BC-SMS16M12X1H",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SC16M10X4-AN",
+        "series": "BC-SC",
+        "interface": "CXP",
+        "fps": 158.8,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://www.bopixel.com/product-speed-model/1423.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC16M6X4",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 140.4,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://www.bopixel.com/product-speed-model/1416.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC16M6X4-AN",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 140.4,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://www.bopixel.com/product-speed-model/1417.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS16M12X1H",
+        "series": "BC-SCS",
+        "interface": "CXP-12",
+        "fps": 70.2,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://www.bopixel.com/product-speed-model/1393.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM16M10X4",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 158.8,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://www.bopixel.com/product-speed-model/464.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM16M10X4-AN",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 158.8,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://www.bopixel.com/product-speed-model/465.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM16M6X4",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 140.4,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://www.bopixel.com/product-speed-model/305.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM16M6X4-AN",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 140.4,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://www.bopixel.com/product-speed-model/460.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS16M12X1H",
+        "series": "BC-SM",
+        "interface": "CXP-12",
+        "fps": 70.2,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://www.bopixel.com/product-speed-model/473.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "37.44 mm diag",
+    "pixel_um": 3.2,
+    "res_w": 9344,
+    "res_h": 7000,
+    "res_text": "9344x7000",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "65.0",
+    "camera_count": 8,
+    "brands": "博视像元",
+    "series": "BC-GC; BC-GM",
+    "camera_models": "博视像元:BC-GC65M12X4; 博视像元:BC-GC65M12X4-AN; 博视像元:BC-GC65M6X4H; 博视像元:BC-GC65M6X4H-AN; 博视像元:BC-GM65M12X4; 博视像元:BC-GM65M12X4-AN; 博视像元:BC-GM65M6X4H; 博视像元:BC-GM65M6X4H-AN",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-GC65M12X4",
+        "series": "BC-GC",
+        "interface": "CXP-12",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://www.bopixel.com/product-speed-model/1430.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GC65M12X4-AN",
+        "series": "BC-GC",
+        "interface": "CXP-12",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://www.bopixel.com/product-speed-model/1431.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GC65M6X4H",
+        "series": "BC-GC",
+        "interface": "CXP-6",
+        "fps": 35.5,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://www.bopixel.com/product-speed-model/1428.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GC65M6X4H-AN",
+        "series": "BC-GC",
+        "interface": "CXP-6",
+        "fps": 35.5,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://www.bopixel.com/product-speed-model/1429.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GM65M12X4",
+        "series": "BC-GM",
+        "interface": "CXP-12",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://www.bopixel.com/product-speed-model/485.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GM65M12X4-AN",
+        "series": "BC-GM",
+        "interface": "CXP-12",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://www.bopixel.com/product-speed-model/486.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GM65M6X4H",
+        "series": "BC-GM",
+        "interface": "CXP-6",
+        "fps": 35.5,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://www.bopixel.com/product-speed-model/211.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GM65M6X4H-AN",
+        "series": "BC-GM",
+        "interface": "CXP-6",
+        "fps": 35.5,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://www.bopixel.com/product-speed-model/484.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 8,
+    "brands": "博视像元",
+    "series": "BC-SC; BC-SM",
+    "camera_models": "博视像元:BC-SC5M10X1; 博视像元:BC-SC5M10X1-AN; 博视像元:BC-SC5M6X1-AN; 博视像元:BC-SC5MCL; 博视像元:BC-SM5M10X1; 博视像元:BC-SM5M10X1-AN; 博视像元:BC-SM5M6X1-AN; 博视像元:BC-SM5MCL",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SC5M10X1",
+        "series": "BC-SC",
+        "interface": "CXP",
+        "fps": 163.71,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.bopixel.com/product-speed-model/1408.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC5M10X1-AN",
+        "series": "BC-SC",
+        "interface": "CXP",
+        "fps": 163.71,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.bopixel.com/product-speed-model/1410.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC5M6X1-AN",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 117.63,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.bopixel.com/product-speed-model/1397.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC5MCL",
+        "series": "BC-SC",
+        "interface": "CL",
+        "fps": 161.9,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.bopixel.com/product-speed-model/1407.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM5M10X1",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 163.71,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.bopixel.com/product-speed-model/478.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM5M10X1-AN",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 163.71,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.bopixel.com/product-speed-model/479.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM5M6X1-AN",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 117.63,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.bopixel.com/product-speed-model/436.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM5MCL",
+        "series": "BC-SM",
+        "interface": "CL",
+        "fps": 161.9,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.bopixel.com/product-speed-model/487.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX531",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1",
+    "pixel_um": 2.74,
+    "res_w": 4504,
+    "res_h": 4504,
+    "res_text": "4504x4504",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.4",
+    "camera_count": 5,
+    "brands": "博视像元",
+    "series": "BC; BC-SC; BC-SM",
+    "camera_models": "博视像元:BC - SC20M6X4; 博视像元:BC - SM20M6X4; 博视像元:BC-SC20M6X4-AN; 博视像元:BC-SM20M6X4-AN; 博视像元:BC-SMS20M12X1H",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC - SC20M6X4",
+        "series": "BC",
+        "interface": "CXP-6",
+        "fps": 109.0,
+        "color": "Color",
+        "mp": 20.4,
+        "url": "https://www.bopixel.com/product-speed-model/1418.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC - SM20M6X4",
+        "series": "BC",
+        "interface": "CXP-6",
+        "fps": 109.0,
+        "color": "Mono",
+        "mp": 20.4,
+        "url": "https://www.bopixel.com/product-speed-model/388.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SC20M6X4-AN",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 109.0,
+        "color": "Color",
+        "mp": 20.4,
+        "url": "https://www.bopixel.com/product-speed-model/1419.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM20M6X4-AN",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 109.0,
+        "color": "Mono",
+        "mp": 20.4,
+        "url": "https://www.bopixel.com/product-speed-model/461.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS20M12X1H",
+        "series": "BC-SM",
+        "interface": "CXP-12",
+        "fps": 56.6,
+        "color": "Mono",
+        "mp": 20.4,
+        "url": "https://www.bopixel.com/product-speed-model/474.html"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON25k",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "23x23mm",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "25.0",
+    "camera_count": 5,
+    "brands": "博视像元",
+    "series": "BC; BC-OC; BC-OM",
+    "camera_models": "博视像元:BC-0M25M12X2; 博视像元:BC-OC25M12X2-FAN; 博视像元:BC-OC25MCL-PS; 博视像元:BC-OM25M12X2-FAN; 博视像元:BC-OM25MCL-PS",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-0M25M12X2",
+        "series": "BC",
+        "interface": "CXP-12",
+        "fps": 84.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.bopixel.com/product-speed-model/1147.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-OC25M12X2-FAN",
+        "series": "BC-OC",
+        "interface": "CXP-12",
+        "fps": 84.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://www.bopixel.com/product-speed-model/1445.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-OC25MCL-PS",
+        "series": "BC-OC",
+        "interface": null,
+        "fps": 16.9,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://www.bopixel.com/product-speed-model/1446.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-OM25M12X2-FAN",
+        "series": "BC-OM",
+        "interface": "CXP-12",
+        "fps": 84.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.bopixel.com/product-speed-model/1148.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-OM25MCL-PS",
+        "series": "BC-OM",
+        "interface": null,
+        "fps": 16.9,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.bopixel.com/product-speed-model/490.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4510",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "4/3\"",
+    "pixel_um": 4.5,
+    "res_w": 4608,
+    "res_h": 2176,
+    "res_text": "4608x2176",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "10.0",
+    "camera_count": 4,
+    "brands": "博视像元",
+    "series": "BC-GC; BC-GM",
+    "camera_models": "博视像元:BC-GC10M12X4; 博视像元:BC-GM10C12X4-FAN; 博视像元:BC-GM10M12X4; 博视像元:BC-GM10M12X4-FAN",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-GC10M12X4",
+        "series": "BC-GC",
+        "interface": "CXP-12",
+        "fps": 470.1,
+        "color": "Color",
+        "mp": 10.0,
+        "url": "https://www.bopixel.com/product-speed-model/1432.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GM10C12X4-FAN",
+        "series": "BC-GM",
+        "interface": "CXP-12",
+        "fps": 470.1,
+        "color": "Color",
+        "mp": 10.0,
+        "url": "https://www.bopixel.com/product-speed-model/1439.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GM10M12X4",
+        "series": "BC-GM",
+        "interface": "CXP-12",
+        "fps": 470.1,
+        "color": "Mono",
+        "mp": 10.0,
+        "url": "https://www.bopixel.com/product-speed-model/1294.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GM10M12X4-FAN",
+        "series": "BC-GM",
+        "interface": "CXP-12",
+        "fps": 470.1,
+        "color": "Mono",
+        "mp": 10.0,
+        "url": "https://www.bopixel.com/product-speed-model/1293.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4521",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "29.5 mm diag",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 4096,
+    "res_text": "5120x4096",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "21.0",
+    "camera_count": 4,
+    "brands": "博视像元",
+    "series": "BC-GC; BC-GM",
+    "camera_models": "博视像元:BC-GC21M12X4; 博视像元:BC-GC21M12X4-FAN; 博视像元:BC-GM21M12X4; 博视像元:BC-GM21M12X4-FAN",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-GC21M12X4",
+        "series": "BC-GC",
+        "interface": "CXP-12",
+        "fps": 229.1,
+        "color": "Color",
+        "mp": 21.0,
+        "url": "https://www.bopixel.com/product-speed-model/1442.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GC21M12X4-FAN",
+        "series": "BC-GC",
+        "interface": "CXP-12",
+        "fps": 229.1,
+        "color": "Color",
+        "mp": 21.0,
+        "url": "https://www.bopixel.com/product-speed-model/1443.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GM21M12X4",
+        "series": "BC-GM",
+        "interface": "CXP-12",
+        "fps": 229.1,
+        "color": "Mono",
+        "mp": 21.0,
+        "url": "https://www.bopixel.com/product-speed-model/1036.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GM21M12X4-FAN",
+        "series": "BC-GM",
+        "interface": "CXP-12",
+        "fps": 229.1,
+        "color": "Mono",
+        "mp": 21.0,
+        "url": "https://www.bopixel.com/product-speed-model/1037.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT5514",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "ASP-C(30.46 mm)",
+    "pixel_um": 5.5,
+    "res_w": 4608,
+    "res_h": 3072,
+    "res_text": "4608x3072",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "14.0",
+    "camera_count": 4,
+    "brands": "博视像元",
+    "series": "BC-GC; BC-GM",
+    "camera_models": "博视像元:BC-GC14M12X4; 博视像元:BC-GC14M12X4-FAN; 博视像元:BC-GM14M12X4; 博视像元:BC-GM14M12X4-FAN",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-GC14M12X4",
+        "series": "BC-GC",
+        "interface": "CXP-12",
+        "fps": 344.5,
+        "color": "Color",
+        "mp": 14.0,
+        "url": "https://www.bopixel.com/product-speed-model/1440.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GC14M12X4-FAN",
+        "series": "BC-GC",
+        "interface": "CXP-12",
+        "fps": 344.5,
+        "color": "Color",
+        "mp": 14.0,
+        "url": "https://www.bopixel.com/product-speed-model/1441.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GM14M12X4",
+        "series": "BC-GM",
+        "interface": "CXP-12",
+        "fps": 344.5,
+        "color": "Mono",
+        "mp": 14.0,
+        "url": "https://www.bopixel.com/product-speed-model/1145.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GM14M12X4-FAN",
+        "series": "BC-GM",
+        "interface": "CXP-12",
+        "fps": 344.5,
+        "color": "Mono",
+        "mp": 14.0,
+        "url": "https://www.bopixel.com/product-speed-model/1146.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX 0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1",
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono; NIR",
+    "mp_variants": "25.0",
+    "camera_count": 3,
+    "brands": "博视像元",
+    "series": "BC-GC; BC-GM; BC-GN",
+    "camera_models": "博视像元:BC-GC25M12X4; 博视像元:BC-GM25M12X4; 博视像元:BC-GN25M12X4",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-GC25M12X4",
+        "series": "BC-GC",
+        "interface": "CXP-12",
+        "fps": 150.3,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://www.bopixel.com/product-speed-model/1427.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GM25M12X4",
+        "series": "BC-GM",
+        "interface": "CXP-12",
+        "fps": 150.3,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.bopixel.com/product-speed-model/1033.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-GN25M12X4",
+        "series": "BC-GN",
+        "interface": "CXP-12",
+        "fps": 150.3,
+        "color": "NIR",
+        "mp": 25.0,
+        "url": "https://www.bopixel.com/product-speed-model/1034.html"
+      }
+    ]
+  },
+  {
+    "sensor": "SONY IMX992",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": null,
+    "res_h": null,
+    "res_text": "2560 (H) x 2048 (V)",
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "5.24",
+    "camera_count": 3,
+    "brands": "博视像元",
+    "series": "BC-SSW",
+    "camera_models": "博视像元:BC-SSW5M12X1; 博视像元:BC-SSW5M12X1-TEC; 博视像元:BC-SSW5M12X1-TEC2",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SSW5M12X1",
+        "series": "BC-SSW",
+        "interface": "CXP-12",
+        "fps": 131.0,
+        "color": "SWIR",
+        "mp": 5.24,
+        "url": "https://www.bopixel.com/product-speed-model/1112.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SSW5M12X1-TEC",
+        "series": "BC-SSW",
+        "interface": "CXP-12",
+        "fps": 131.0,
+        "color": "SWIR",
+        "mp": 5.24,
+        "url": "https://www.bopixel.com/product-speed-model/1448.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SSW5M12X1-TEC2",
+        "series": "BC-SSW",
+        "interface": "CXP-12",
+        "fps": 131.0,
+        "color": "SWIR",
+        "mp": 5.24,
+        "url": "https://www.bopixel.com/product-speed-model/1447.html"
+      }
+    ]
+  },
+  {
+    "sensor": "SONY IMX993 SWIR",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.45,
+    "res_w": null,
+    "res_h": null,
+    "res_text": "2048 (H) x 1536(V)",
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "3.0",
+    "camera_count": 3,
+    "brands": "博视像元",
+    "series": "BC-SSW",
+    "camera_models": "博视像元:BC-SSW3M12X1; 博视像元:BC-SSW3M12X1-TEC; 博视像元:BC-SSW3M12X1-TEC2",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SSW3M12X1",
+        "series": "BC-SSW",
+        "interface": "CXP-12",
+        "fps": 173.0,
+        "color": "SWIR",
+        "mp": 3.0,
+        "url": "https://www.bopixel.com/product-speed-model/1184.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SSW3M12X1-TEC",
+        "series": "BC-SSW",
+        "interface": "CXP-12",
+        "fps": 173.0,
+        "color": "SWIR",
+        "mp": 3.0,
+        "url": "https://www.bopixel.com/product-speed-model/1449.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SSW3M12X1-TEC2",
+        "series": "BC-SSW",
+        "interface": "CXP-12",
+        "fps": 173.0,
+        "color": "SWIR",
+        "mp": 3.0,
+        "url": "https://www.bopixel.com/product-speed-model/1450.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX259",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SC; BC-SM",
+    "camera_models": "博视像元:BC-SC5M6X1; 博视像元:BC-SM5M6X1",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SC5M6X1",
+        "series": "BC-SC",
+        "interface": "CXP-6",
+        "fps": 117.63,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.bopixel.com/product-speed-model/1399.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM5M6X1",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 117.63,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.bopixel.com/product-speed-model/387.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX422",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 4.5,
+    "res_w": 1632,
+    "res_h": 1248,
+    "res_text": "1632x1248",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS2M10X1H; 博视像元:BC-SMS2M10X1H",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS2M10X1H",
+        "series": "BC-SCS",
+        "interface": "CXP",
+        "fps": 357.3,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.bopixel.com/product-speed-model/1389.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS2M10X1H",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 357.3,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.bopixel.com/product-speed-model/469.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX426",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 9.0,
+    "res_w": 816,
+    "res_h": 624,
+    "res_text": "816x624",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.5",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS05M10X1H; 博视像元:BC-SMS05M10X1H",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS05M10X1H",
+        "series": "BC-SCS",
+        "interface": "CXP",
+        "fps": 1119.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": "https://www.bopixel.com/product-speed-model/1388.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS05M10X1H",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 1119.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": "https://www.bopixel.com/product-speed-model/468.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX430",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 4.5,
+    "res_w": 1632,
+    "res_h": 1648,
+    "res_text": "1632x1648",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS2M6X1N; 博视像元:BC-SMS2M6X1N",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS2M6X1N",
+        "series": "BC-SCS",
+        "interface": "CXP-6",
+        "fps": 131.8,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.bopixel.com/product-speed-model/1379.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS2M6X1N",
+        "series": "BC-SM",
+        "interface": "CXP-6",
+        "fps": 131.8,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.bopixel.com/product-speed-model/413.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX433",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 9.0,
+    "res_w": 816,
+    "res_h": 624,
+    "res_text": "816x624",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.5",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS05M3X1N; 博视像元:BC-SMS05M3X1N",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS05M3X1N",
+        "series": "BC-SCS",
+        "interface": "CXP-3",
+        "fps": 242.3,
+        "color": "Color",
+        "mp": 0.5,
+        "url": "https://www.bopixel.com/product-speed-model/1378.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS05M3X1N",
+        "series": "BC-SM",
+        "interface": "CXP-3",
+        "fps": 242.3,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": "https://www.bopixel.com/product-speed-model/321.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX535",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4096,
+    "res_h": 3008,
+    "res_text": "4096x3008",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.4",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS12M12X1H; 博视像元:BC-SMS12M12X1H",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS12M12X1H",
+        "series": "BC-SCS",
+        "interface": "CXP-12",
+        "fps": 90.8,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.bopixel.com/product-speed-model/1392.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS12M12X1H",
+        "series": "BC-SM",
+        "interface": "CXP-12",
+        "fps": 90.8,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.bopixel.com/product-speed-model/472.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX536",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.74,
+    "res_w": 2848,
+    "res_h": 2848,
+    "res_text": "2848x2848",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.1",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS8M12X1H; 博视像元:BC-SMS8M12X1H",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS8M12X1H",
+        "series": "BC-SCS",
+        "interface": "CXP-12",
+        "fps": 133.2,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.bopixel.com/product-speed-model/1391.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS8M12X1H",
+        "series": "BC-SM",
+        "interface": "CXP-12",
+        "fps": 133.2,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.bopixel.com/product-speed-model/471.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX537",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2464,
+    "res_h": 2064,
+    "res_text": "2464x2064",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.1",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS5M12X1H; 博视像元:BC-SMS5M12X1H",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS5M12X1H",
+        "series": "BC-SCS",
+        "interface": "CXP-12",
+        "fps": 207.5,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.bopixel.com/product-speed-model/1390.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS5M12X1H",
+        "series": "BC-SM",
+        "interface": "CXP-12",
+        "fps": 207.5,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.bopixel.com/product-speed-model/470.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2",
+    "pixel_um": 2.74,
+    "res_w": 5312,
+    "res_h": 4608,
+    "res_text": "5312x4608",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.6",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS24M10X1N; 博视像元:BC-SMS24M10X1N",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS24M10X1N",
+        "series": "BC-SCS",
+        "interface": "CXP",
+        "fps": 34.6,
+        "color": "Color",
+        "mp": 24.6,
+        "url": "https://www.bopixel.com/product-speed-model/1386.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS24M10X1N",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 34.6,
+        "color": "Mono",
+        "mp": 24.6,
+        "url": "https://www.bopixel.com/product-speed-model/452.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX541",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1",
+    "pixel_um": 2.74,
+    "res_w": 4512,
+    "res_h": 4512,
+    "res_text": "4512x4512",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.4",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS20M10X1N; 博视像元:BC-SMS20M10X1N",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS20M10X1N",
+        "series": "BC-SCS",
+        "interface": "CXP",
+        "fps": 42.1,
+        "color": "Color",
+        "mp": 20.4,
+        "url": "https://www.bopixel.com/product-speed-model/1385.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS20M10X1N",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 42.1,
+        "color": "Mono",
+        "mp": 20.4,
+        "url": "https://www.bopixel.com/product-speed-model/448.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX542",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1",
+    "pixel_um": 2.74,
+    "res_w": 5312,
+    "res_h": 3040,
+    "res_text": "5312x3040",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.2",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS16M10X1N; 博视像元:BC-SMS16M10X1N",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS16M10X1N",
+        "series": "BC-SCS",
+        "interface": "CXP",
+        "fps": 51.5,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://www.bopixel.com/product-speed-model/1383.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS16M10X1N",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 51.5,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://www.bopixel.com/product-speed-model/447.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX545",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4096,
+    "res_h": 3008,
+    "res_text": "4096x3008",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.4",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS12M10X1N; 博视像元:BC-SMS12M10X1N",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS12M10X1N",
+        "series": "BC-SCS",
+        "interface": "CXP",
+        "fps": 66.5,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.bopixel.com/product-speed-model/1382.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS12M10X1N",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 66.5,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.bopixel.com/product-speed-model/444.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX546",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.74,
+    "res_w": 2848,
+    "res_h": 2848,
+    "res_text": "2848x2848",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.1",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS8M10X1N; 博视像元:BC-SMS8M10X1N",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS8M10X1N",
+        "series": "BC-SCS",
+        "interface": "CXP",
+        "fps": 87.8,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.bopixel.com/product-speed-model/1381.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS8M10X1N",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 87.8,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.bopixel.com/product-speed-model/427.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX547",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2464,
+    "res_h": 2064,
+    "res_text": "2464x2064",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.1",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SCS; BC-SM",
+    "camera_models": "博视像元:BC-SCS5M10X1N; 博视像元:BC-SMS5M10X1N",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SCS5M10X1N",
+        "series": "BC-SCS",
+        "interface": "CXP",
+        "fps": 116.8,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.bopixel.com/product-speed-model/1380.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SMS5M10X1N",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 116.8,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.bopixel.com/product-speed-model/418.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX927",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "39.7 mm diag",
+    "pixel_um": null,
+    "res_w": 10248,
+    "res_h": 10248,
+    "res_text": "10248x10248",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "105.0",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SC; BC-SM",
+    "camera_models": "博视像元:BC-SC105M100X1; 博视像元:BC-SM105M100X1",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SC105M100X1",
+        "series": "BC-SC",
+        "interface": "CXP",
+        "fps": 112.1,
+        "color": "Color",
+        "mp": 105.0,
+        "url": "https://www.bopixel.com/product-speed-model/1456.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SM105M100X1",
+        "series": "BC-SM",
+        "interface": "CXP",
+        "fps": 112.1,
+        "color": "Mono",
+        "mp": 105.0,
+        "url": "https://www.bopixel.com/product-speed-model/1455.html"
+      }
+    ]
+  },
+  {
+    "sensor": "SONY IMX990",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 5.0,
+    "res_w": null,
+    "res_h": null,
+    "res_text": "1280 (H) x 1024(V)",
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "1.31",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SSW",
+    "camera_models": "博视像元:BC-SSW1M12X1; 博视像元:BC-SSW1M12X1-TEC2",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SSW1M12X1",
+        "series": "BC-SSW",
+        "interface": "CXP-12",
+        "fps": 134.0,
+        "color": "SWIR",
+        "mp": 1.31,
+        "url": "https://www.bopixel.com/product-speed-model/1297.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SSW1M12X1-TEC2",
+        "series": "BC-SSW",
+        "interface": "CXP-12",
+        "fps": 134.0,
+        "color": "SWIR",
+        "mp": 1.31,
+        "url": "https://www.bopixel.com/product-speed-model/1451.html"
+      }
+    ]
+  },
+  {
+    "sensor": "SONY IMX991",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 5.0,
+    "res_w": 640,
+    "res_h": 512,
+    "res_text": "640x512",
+    "shutter_variants": "",
+    "color_variants": "SWIR",
+    "mp_variants": "0.33",
+    "camera_count": 2,
+    "brands": "博视像元",
+    "series": "BC-SSW",
+    "camera_models": "博视像元:BC-SSW03M12X1; 博视像元:BC-SSW03M12X1-TEC2",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SSW03M12X1",
+        "series": "BC-SSW",
+        "interface": "CXP-12",
+        "fps": 258.0,
+        "color": "SWIR",
+        "mp": 0.33,
+        "url": "https://www.bopixel.com/product-speed-model/1298.html"
+      },
+      {
+        "brand": "博视像元",
+        "model": "BC-SSW03M12X1-TEC2",
+        "series": "BC-SSW",
+        "interface": "CXP-12",
+        "fps": 258.0,
+        "color": "SWIR",
+        "mp": 0.33,
+        "url": "https://www.bopixel.com/product-speed-model/1452.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "11",
+    "pixel_um": 2.5,
+    "res_w": null,
+    "res_h": null,
+    "res_text": "5120(H) x 5120(V)",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "25.0",
+    "camera_count": 1,
+    "brands": "博视像元",
+    "series": "BC-GM",
+    "camera_models": "博视像元:BC-GM25M12X1",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-GM25M12X1",
+        "series": "BC-GM",
+        "interface": "CXP-12",
+        "fps": 45.2,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.bopixel.com/product-speed-model/1458.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX487",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.74,
+    "res_w": 2848,
+    "res_h": 2848,
+    "res_text": "2848x2848",
+    "shutter_variants": "",
+    "color_variants": "UV",
+    "mp_variants": "8.1",
+    "camera_count": 1,
+    "brands": "博视像元",
+    "series": "BC-SUS",
+    "camera_models": "博视像元:BC-SUS8M12X1H",
+    "sources": "bopixel.com/product-high-speed.html JSON",
+    "cameras": [
+      {
+        "brand": "博视像元",
+        "model": "BC-SUS8M12X1H",
+        "series": "BC-SUS",
+        "interface": "CXP-12",
+        "fps": 133.2,
+        "color": "UV",
+        "mp": 8.1,
+        "url": "https://www.bopixel.com/product-speed-model/1031.html"
+      }
+    ]
+  }
+]

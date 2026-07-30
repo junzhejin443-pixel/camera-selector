@@ -1,0 +1,285 @@
+[
+  {
+    "sensor": "GSENSE400BSI",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "13.3 x 13.3 mm",
+    "pixel_um": 11.0,
+    "res_w": 1209,
+    "res_h": 1209,
+    "res_text": "1209x1209",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "1.4; 1.9; 2.5",
+    "camera_count": 4,
+    "brands": "Photometrics",
+    "series": "Prime 95B",
+    "camera_models": "Photometrics:Prime 95B; Photometrics:Prime 95B (Plus Features); Photometrics:Prime 95B 22mm; Photometrics:Prime 95B 25mm",
+    "sources": "teledynevisionsolutions.com/products/prime-95b",
+    "cameras": [
+      {
+        "brand": "Photometrics",
+        "model": "Prime 95B",
+        "series": "Prime 95B",
+        "interface": "USB3",
+        "fps": 80.0,
+        "color": "Mono",
+        "mp": 1.4,
+        "url": "https://www.teledynevisionsolutions.com/products/prime-95b/"
+      },
+      {
+        "brand": "Photometrics",
+        "model": "Prime 95B (Plus Features)",
+        "series": "Prime 95B",
+        "interface": "PCIe / USB3",
+        "fps": 80.0,
+        "color": "Mono",
+        "mp": 1.4,
+        "url": "https://www.teledynevisionsolutions.com/products/prime-95b/"
+      },
+      {
+        "brand": "Photometrics",
+        "model": "Prime 95B 22mm",
+        "series": "Prime 95B",
+        "interface": "USB3",
+        "fps": 68.0,
+        "color": "Mono",
+        "mp": 1.9,
+        "url": "https://www.teledynevisionsolutions.com/products/prime-95b/"
+      },
+      {
+        "brand": "Photometrics",
+        "model": "Prime 95B 25mm",
+        "series": "Prime 95B",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.5,
+        "url": "https://www.teledynevisionsolutions.com/products/prime-95b/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSENSE5130",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "21.5.6 x 12.6 mm",
+    "pixel_um": 4.25,
+    "res_w": 1318,
+    "res_h": 2965,
+    "res_text": "1318x2965",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "8.7; 14.9",
+    "camera_count": 4,
+    "brands": "Photometrics",
+    "series": "Iris 15; Iris 9",
+    "camera_models": "Photometrics:Iris 15 (PCIe); Photometrics:Iris 15 (USB 3.0); Photometrics:Iris 9 (PCIe); Photometrics:Iris 9 (USB 3.0)",
+    "sources": "teledynevisionsolutions.com/products/iris",
+    "cameras": [
+      {
+        "brand": "Photometrics",
+        "model": "Iris 15 (PCIe)",
+        "series": "Iris 15",
+        "interface": "PCIe",
+        "fps": null,
+        "color": "Mono",
+        "mp": 14.9,
+        "url": "https://www.teledynevisionsolutions.com/products/iris/"
+      },
+      {
+        "brand": "Photometrics",
+        "model": "Iris 15 (USB 3.0)",
+        "series": "Iris 15",
+        "interface": "USB3",
+        "fps": null,
+        "color": "Mono",
+        "mp": 14.9,
+        "url": "https://www.teledynevisionsolutions.com/products/iris/"
+      },
+      {
+        "brand": "Photometrics",
+        "model": "Iris 9 (PCIe)",
+        "series": "Iris 9",
+        "interface": "PCIe",
+        "fps": null,
+        "color": "Mono",
+        "mp": 8.7,
+        "url": "https://www.teledynevisionsolutions.com/products/iris/"
+      },
+      {
+        "brand": "Photometrics",
+        "model": "Iris 9 (USB 3.0)",
+        "series": "Iris 9",
+        "interface": "USB3",
+        "fps": null,
+        "color": "Mono",
+        "mp": 8.7,
+        "url": "https://www.teledynevisionsolutions.com/products/iris/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSENSE2020BSI",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "13.3 x 13.3 mm",
+    "pixel_um": 6.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Rolling",
+    "color_variants": "Mono",
+    "mp_variants": "4.1",
+    "camera_count": 3,
+    "brands": "Photometrics",
+    "series": "Prime BSI; Prime BSI Express",
+    "camera_models": "Photometrics:Prime BSI (PCIe); Photometrics:Prime BSI (USB 3.0); Photometrics:Prime BSI Express",
+    "sources": "teledynevisionsolutions.com/products/prime-bsi; teledynevisionsolutions.com/products/prime-bsi-express",
+    "cameras": [
+      {
+        "brand": "Photometrics",
+        "model": "Prime BSI (PCIe)",
+        "series": "Prime BSI",
+        "interface": "PCIe",
+        "fps": 63.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": "https://www.teledynevisionsolutions.com/products/prime-bsi/"
+      },
+      {
+        "brand": "Photometrics",
+        "model": "Prime BSI (USB 3.0)",
+        "series": "Prime BSI",
+        "interface": "USB3",
+        "fps": 63.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": "https://www.teledynevisionsolutions.com/products/prime-bsi/"
+      },
+      {
+        "brand": "Photometrics",
+        "model": "Prime BSI Express",
+        "series": "Prime BSI Express",
+        "interface": "USB3.2",
+        "fps": 95.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": "https://www.teledynevisionsolutions.com/products/prime-bsi-express/"
+      }
+    ]
+  },
+  {
+    "sensor": "CCD201",
+    "chip_vendor_guess": "Unknown CCD",
+    "optical_format": "13.3 x 13.3 mm",
+    "pixel_um": 13.0,
+    "res_w": 1023,
+    "res_h": 1023,
+    "res_text": "1023x1023",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "1.0",
+    "camera_count": 1,
+    "brands": "Photometrics",
+    "series": "Evolve",
+    "camera_models": "Photometrics:Evolve 13",
+    "sources": "teledynevisionsolutions.com/products/evolve",
+    "cameras": [
+      {
+        "brand": "Photometrics",
+        "model": "Evolve 13",
+        "series": "Evolve",
+        "interface": "GigE",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 1.0,
+        "url": "https://www.teledynevisionsolutions.com/products/evolve/"
+      }
+    ]
+  },
+  {
+    "sensor": "CCD351",
+    "chip_vendor_guess": "Unknown CCD",
+    "optical_format": "10.2 x 10.2 mm",
+    "pixel_um": 10.0,
+    "res_w": 1020,
+    "res_h": 1020,
+    "res_text": "1020x1020",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "1.0",
+    "camera_count": 1,
+    "brands": "Photometrics",
+    "series": "Evolve",
+    "camera_models": "Photometrics:Evolve 10",
+    "sources": "teledynevisionsolutions.com/products/evolve",
+    "cameras": [
+      {
+        "brand": "Photometrics",
+        "model": "Evolve 10",
+        "series": "Evolve",
+        "interface": "GigE",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.0,
+        "url": "https://www.teledynevisionsolutions.com/products/evolve/"
+      }
+    ]
+  },
+  {
+    "sensor": "CCD97",
+    "chip_vendor_guess": "Unknown CCD",
+    "optical_format": "8.2 x 8.2 mm",
+    "pixel_um": 16.0,
+    "res_w": 512,
+    "res_h": 512,
+    "res_text": "512x512",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "0.2",
+    "camera_count": 1,
+    "brands": "Photometrics",
+    "series": "Evolve",
+    "camera_models": "Photometrics:Evolve 16",
+    "sources": "teledynevisionsolutions.com/products/evolve",
+    "cameras": [
+      {
+        "brand": "Photometrics",
+        "model": "Evolve 16",
+        "series": "Evolve",
+        "interface": "GigE",
+        "fps": 61.0,
+        "color": "Mono",
+        "mp": 0.2,
+        "url": "https://www.teledynevisionsolutions.com/products/evolve/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX533",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "11.3 x 11.3 mm",
+    "pixel_um": 3.76,
+    "res_w": 3005,
+    "res_h": 3005,
+    "res_text": "3005x3005",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "9.0",
+    "camera_count": 1,
+    "brands": "Photometrics",
+    "series": "Retiga E",
+    "camera_models": "Photometrics:Retiga E9",
+    "sources": "teledynevisionsolutions.com/products/retiga-e",
+    "cameras": [
+      {
+        "brand": "Photometrics",
+        "model": "Retiga E9",
+        "series": "Retiga E",
+        "interface": "USB3.2",
+        "fps": 26.9,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://www.teledynevisionsolutions.com/products/retiga-e/"
+      }
+    ]
+  }
+]

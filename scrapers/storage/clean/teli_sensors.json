@@ -1,0 +1,1998 @@
+[
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.5; 1.6",
+    "camera_count": 11,
+    "brands": "TELI",
+    "series": "BC; BG; BU",
+    "camera_models": "TELI:BC160M; TELI:BC160MC; TELI:BG160M; TELI:BG160MC; TELI:BG160MCF; TELI:BG160MCG; TELI:BU160M; TELI:BU160MC; TELI:BU160MCF; TELI:BU160MCG; TELI:BU160MG",
+    "sources": "offline_0531; toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BC160M",
+        "series": "BC",
+        "interface": "CL",
+        "fps": 148.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/cameralink-bc160m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BC160MC",
+        "series": "BC",
+        "interface": "CL",
+        "fps": 148.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/cameralink-bc160m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG160M",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 72.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg160m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG160MC",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 72.0,
+        "color": "Color",
+        "mp": 1.5,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG160MCF",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 72.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg160m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG160MCG",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 72.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg160m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU160M",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 240.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu160m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU160MC",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 227.0,
+        "color": "Color",
+        "mp": 1.5,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU160MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 240.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu160m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU160MCG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 240.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu160m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU160MG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 240.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu160m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX287",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 6.9,
+    "res_w": 720,
+    "res_h": 540,
+    "res_text": "720x540",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.4",
+    "camera_count": 11,
+    "brands": "TELI",
+    "series": "BC; BG; BU",
+    "camera_models": "TELI:BC040M; TELI:BC040MC; TELI:BG040M; TELI:BG040MC; TELI:BG040MCF; TELI:BG040MCG; TELI:BU040M; TELI:BU040MC; TELI:BU040MCF; TELI:BU040MCG; TELI:BU040MG",
+    "sources": "offline_0531; toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BC040M",
+        "series": "BC",
+        "interface": "CL",
+        "fps": 523.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/cameralink-bc040m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BC040MC",
+        "series": "BC",
+        "interface": "CL",
+        "fps": 436.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/cameralink-bc040m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG040M",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 291.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg040m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG040MC",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 291.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG040MCF",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 291.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg040m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG040MCG",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 291.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg040m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU040M",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 523.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu040m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU040MC",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 436.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU040MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 523.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu040m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU040MCG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 523.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu040m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU040MG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 523.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu040m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.3",
+    "camera_count": 9,
+    "brands": "TELI",
+    "series": "BU; DDU; DU",
+    "camera_models": "TELI:BU1207MCF; TELI:BU1207MCG; TELI:BU1207MG; TELI:DDU1207MCF; TELI:DDU1207MCG; TELI:DDU1207MG; TELI:DU1207MCF; TELI:DU1207MCG; TELI:DU1207MG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU1207MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu1207m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU1207MCG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu1207m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU1207MG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu1207m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "DDU1207MCF",
+        "series": "DDU",
+        "interface": "Dual-USB3",
+        "fps": 62.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-ddu1207m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "DDU1207MCG",
+        "series": "DDU",
+        "interface": "Dual-USB3",
+        "fps": 62.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-ddu1207m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "DDU1207MG",
+        "series": "DDU",
+        "interface": "Dual-USB3",
+        "fps": 62.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-ddu1207m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "DU1207MCF",
+        "series": "DU",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-du1207m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "DU1207MCG",
+        "series": "DU",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-du1207m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "DU1207MG",
+        "series": "DU",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-du1207m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX424",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3\"",
+    "pixel_um": 7.4,
+    "res_w": 656,
+    "res_h": 494,
+    "res_text": "656x494",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.3",
+    "camera_count": 7,
+    "brands": "TELI",
+    "series": "BG; BU; CSC",
+    "camera_models": "TELI:BG031; TELI:BG031C; TELI:BU030; TELI:BU030C; TELI:CSCV125BC3; TELI:CSCV125CC3; TELI:CSCV90BC3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BG031",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 125.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG031C",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 125.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU030",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 125.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU030C",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 125.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "CSCV125BC3",
+        "series": "CSC",
+        "interface": "CL",
+        "fps": 125.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "CSCV125CC3",
+        "series": "CSC",
+        "interface": "CL",
+        "fps": 125.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "CSCV90BC3",
+        "series": "CSC",
+        "interface": "CL",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 6,
+    "brands": "TELI",
+    "series": "BC; BG",
+    "camera_models": "TELI:BC505LMCF; TELI:BC505LMCG; TELI:BC505LMG; TELI:BG505LMCF; TELI:BG505LMCG; TELI:BG505LMG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BC505LMCF",
+        "series": "BC",
+        "interface": "CL",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/cameralink-bc505lm.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BC505LMCG",
+        "series": "BC",
+        "interface": "CL",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/cameralink-bc505lm.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BC505LMG",
+        "series": "BC",
+        "interface": "CL",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/cameralink-bc505lm.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG505LMCF",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg505lm.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG505LMCG",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg505lm.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG505LMG",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg505lm.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX274",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 4.4,
+    "res_w": 1624,
+    "res_h": 1234,
+    "res_text": "1624x1234",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 4,
+    "brands": "TELI",
+    "series": "BG; CSC",
+    "camera_models": "TELI:BG202; TELI:BG202C; TELI:CSCU15BC18; TELI:CSCU30BC18",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BG202",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG202C",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "CSCU15BC18",
+        "series": "CSC",
+        "interface": "CL",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "CSCU30BC18",
+        "series": "CSC",
+        "interface": "CL",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX414",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 9.9,
+    "res_w": 656,
+    "res_h": 492,
+    "res_text": "656x492",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.3",
+    "camera_count": 4,
+    "brands": "TELI",
+    "series": "BG; BU",
+    "camera_models": "TELI:BG030; TELI:BG030C; TELI:BU031; TELI:BU031C",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BG030",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 125.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG030C",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 125.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU031",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 125.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU031C",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 125.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX445",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3\"",
+    "pixel_um": 3.75,
+    "res_w": 1292,
+    "res_h": 964,
+    "res_text": "1292x964",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 4,
+    "brands": "TELI",
+    "series": "BG; BU",
+    "camera_models": "TELI:BG130; TELI:BG130C; TELI:BU130; TELI:BU130C",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BG130",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG130C",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU130",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU130C",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.1",
+    "camera_count": 4,
+    "brands": "TELI",
+    "series": "BC; BG",
+    "camera_models": "TELI:BC302LMG; TELI:BG302LMCF; TELI:BG302LMCG; TELI:BG302LMG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BC302LMG",
+        "series": "BC",
+        "interface": "CL",
+        "fps": 56.13,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/cameralink-bc302lm.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG302LMCF",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg302lm.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG302LMCG",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg302lm.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG302LMG",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg302lm.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "TELI Original",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1.1\"",
+    "pixel_um": 5.0,
+    "res_w": 2560,
+    "res_h": 2560,
+    "res_text": "2560x2560",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.5",
+    "camera_count": 4,
+    "brands": "TELI",
+    "series": "CSC; DU",
+    "camera_models": "TELI:CSC6M100BMP11; TELI:CSC6M100CMP11; TELI:DU657M; TELI:DU657MC",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "CSC6M100BMP11",
+        "series": "CSC",
+        "interface": "CL",
+        "fps": 99.0,
+        "color": "Mono",
+        "mp": 6.5,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/cameralink-csc-csc6m100.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "CSC6M100CMP11",
+        "series": "CSC",
+        "interface": "CL",
+        "fps": 99.0,
+        "color": "Color",
+        "mp": 6.5,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/cameralink-csc-csc6m100.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "DU657M",
+        "series": "DU",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Mono",
+        "mp": 6.5,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-du657m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "DU657MC",
+        "series": "DU",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 6.5,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-du657m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "26.2",
+    "camera_count": 3,
+    "brands": "TELI",
+    "series": "DDU",
+    "camera_models": "TELI:DDU2607MCF; TELI:DDU2607MCG; TELI:DDU2607MG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "DDU2607MCF",
+        "series": "DDU",
+        "interface": "Dual-USB3",
+        "fps": 28.4,
+        "color": "Color",
+        "mp": 26.2,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-ddu2607m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "DDU2607MCG",
+        "series": "DDU",
+        "interface": "Dual-USB3",
+        "fps": 28.4,
+        "color": "Color",
+        "mp": 26.2,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-ddu2607m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "DDU2607MG",
+        "series": "DDU",
+        "interface": "Dual-USB3",
+        "fps": 28.4,
+        "color": "Mono",
+        "mp": 26.2,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-ddu2607m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 3,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU505MCF; TELI:BU505MCG; TELI:BU505MG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU505MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu505m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU505MCG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu505m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU505MG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu505m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.1",
+    "camera_count": 3,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU302MCF; TELI:BU302MCG; TELI:BU302MG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU302MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu302m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU302MCG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu302m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU302MG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu302m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 4608,
+    "res_text": "5328x4608",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.5",
+    "camera_count": 3,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU2409MCF; TELI:BU2409MCG; TELI:BU2409MG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU2409MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu2409m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU2409MCG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu2409m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU2409MG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu2409m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX900AQR",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3\"",
+    "pixel_um": 2.25,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "3.1",
+    "camera_count": 3,
+    "brands": "TELI",
+    "series": "BG; BU",
+    "camera_models": "TELI:BG300MCF; TELI:BG300MCG; TELI:BU300MCF",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BG300MCF",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg300m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BG300MCG",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg300m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU300MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 64.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu300m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS16000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.2,
+    "res_w": 4000,
+    "res_h": 4000,
+    "res_text": "4000x4000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.0",
+    "camera_count": 3,
+    "brands": "TELI",
+    "series": "DDU",
+    "camera_models": "TELI:DDU1607MCF; TELI:DDU1607MCG; TELI:DDU1607MG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "DDU1607MCF",
+        "series": "DDU",
+        "interface": "Dual-USB3",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 16.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-ddu1607m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "DDU1607MCG",
+        "series": "DDU",
+        "interface": "Dual-USB3",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 16.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-ddu1607m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "DDU1607MG",
+        "series": "DDU",
+        "interface": "Dual-USB3",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 16.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-ddu1607m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000-3E5C",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1.1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "4.2",
+    "camera_count": 2,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU406MC; TELI:BU406MCF",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU406MC",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 4.2,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu406m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU406MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 4.2,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu406m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174LQJ",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "2.3",
+    "camera_count": 2,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU238MC; TELI:BU238MCF",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU238MC",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 165.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu238m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU238MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 165.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu238m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2",
+    "pixel_um": 2.4,
+    "res_w": 3088,
+    "res_h": 2064,
+    "res_text": "3088x2064",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.0",
+    "camera_count": 2,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU602MCG; TELI:BU602MG",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU602MCG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 6.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU602MG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 6.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178LQJ",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.4,
+    "res_w": 3072,
+    "res_h": 2048,
+    "res_text": "3072x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "6.2",
+    "camera_count": 2,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU602MC; TELI:BU602MCF",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU602MC",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 6.2,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu602m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU602MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 6.2,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu602m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226CQJ",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 1.85,
+    "res_w": 4000,
+    "res_h": 3000,
+    "res_text": "4000x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU1203MC; TELI:BU1203MCF",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU1203MC",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu1203m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU1203MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu1203m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX900AMR",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3\"",
+    "pixel_um": 2.25,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "3.1",
+    "camera_count": 2,
+    "brands": "TELI",
+    "series": "BG; BU",
+    "camera_models": "TELI:BG300MG; TELI:BU300MG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BG300MG",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/gige-camera-bg300m.htm"
+      },
+      {
+        "brand": "TELI",
+        "model": "BU300MG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 64.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu300m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV2000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "2/3\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 1088,
+    "res_text": "2048x1088",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "2.0",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BG",
+    "camera_models": "TELI:BG205M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BG205M",
+        "series": "BG",
+        "interface": "GigE",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV2000-3E5M",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "2/3\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 1088,
+    "res_text": "2048x1088",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "2.2",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU205M",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU205M",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 170.0,
+        "color": "Mono",
+        "mp": 2.2,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu205m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000-3E12M",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1/1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "NIR",
+    "mp_variants": "4.2",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU406MN",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU406MN",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "NIR",
+        "mp": 4.2,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu406m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000-3E5M",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1/1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "4.2",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU406M",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU406M",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 4.2,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu406m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "EV2S36MB",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "4/3\"",
+    "pixel_um": 2.5,
+    "res_w": 6144,
+    "res_h": 6144,
+    "res_text": "6144x6144",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "37.7",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "EX",
+    "camera_models": "TELI:EX370BMG-X",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "EX370BMG-X",
+        "series": "EX",
+        "interface": "CXP",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 37.7,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/coaxpress-camera-ex-ex370.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "EV2S67MB",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1.8 type (APS-C)",
+    "pixel_um": 2.5,
+    "res_w": 8192,
+    "res_h": 8192,
+    "res_text": "8192x8192",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "67.0",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "EX",
+    "camera_models": "TELI:EX670AMG-X",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "EX670AMG-X",
+        "series": "EX",
+        "interface": "CXP",
+        "fps": 64.5,
+        "color": "Mono",
+        "mp": 67.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/coaxpress-camera-ex-ex670.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "EV2S67MC",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1.8 type (APS-C)",
+    "pixel_um": 2.5,
+    "res_w": 8192,
+    "res_h": 8192,
+    "res_text": "8192x8192",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "67.0",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "EX",
+    "camera_models": "TELI:EX670AMCG-X",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "EX670AMCG-X",
+        "series": "EX",
+        "interface": "CXP",
+        "fps": 64.5,
+        "color": "Color",
+        "mp": 67.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/coaxpress-camera-ex-ex670.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C560",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 5.3,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "1.3",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU132M",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU132M",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 61.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu132m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C560ABT",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 5.3,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "1.3",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "CSC",
+    "camera_models": "TELI:CSCS60BM18",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "CSCS60BM18",
+        "series": "CSC",
+        "interface": "CL",
+        "fps": 61.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/cameralink-csc-cscs60.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX204",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3\"",
+    "pixel_um": 4.65,
+    "res_w": 1032,
+    "res_h": 778,
+    "res_text": "1032x778",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "0.8",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "CSC",
+    "camera_models": "TELI:CSCX30BC3",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "CSCX30BC3",
+        "series": "CSC",
+        "interface": "CL",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 0.8,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 4.65,
+    "res_w": 1392,
+    "res_h": 1040,
+    "res_text": "1392x1040",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "1.4",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "CSC",
+    "camera_models": "TELI:CSCS20BC2",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "CSCS20BC2",
+        "series": "CSC",
+        "interface": "CL",
+        "fps": 20.0,
+        "color": "Mono",
+        "mp": 1.4,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "ICX625",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2452,
+    "res_h": 2056,
+    "res_text": "2452x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "5.0",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "CSC",
+    "camera_models": "TELI:CSCQS15BC23",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "CSCQS15BC23",
+        "series": "CSC",
+        "interface": "CL",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/index.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174LLJ",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "2.3",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU238M",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU238M",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 165.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu238m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178LLJ",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.4,
+    "res_w": 3072,
+    "res_h": 2048,
+    "res_text": "3072x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "6.2",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU602M",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU602M",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 6.2,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu602m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183CLK",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.0\"",
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "20.0",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU2006MG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU2006MG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu2006m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183CQJ",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.0\"",
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "20.0",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU2006MCF",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU2006MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu2006m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX545AAM",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4096,
+    "res_h": 3008,
+    "res_text": "4096x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "12.3",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU1208MG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU1208MG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 30.7,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu1208m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX545AAQ",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4096,
+    "res_h": 3008,
+    "res_text": "4096x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "12.3",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU1208MCF",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU1208MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 30.7,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu1208m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX546AAM",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.74,
+    "res_w": 2848,
+    "res_h": 2848,
+    "res_text": "2848x2848",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "8.1",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU805MG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU805MG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 46.7,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu805m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX546AAQ",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.74,
+    "res_w": 2848,
+    "res_h": 2848,
+    "res_text": "2848x2848",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "8.1",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU805MCF",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU805MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 46.7,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu805m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX547AAM",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "5.0",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU502MG",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU502MG",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 75.6,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu502m.htm"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX547AAQ",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "5.0",
+    "camera_count": 1,
+    "brands": "TELI",
+    "series": "BU",
+    "camera_models": "TELI:BU502MCF",
+    "sources": "toshiba-teli.co.jp/detail",
+    "cameras": [
+      {
+        "brand": "TELI",
+        "model": "BU502MCF",
+        "series": "BU",
+        "interface": "USB3",
+        "fps": 75.6,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.toshiba-teli.co.jp/en/products/industrial-camera/usb-camera-bu502m.htm"
+      }
+    ]
+  }
+]

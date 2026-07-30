@@ -1,0 +1,60 @@
+[
+  {
+    "sensor": "GSENSE2020BSI",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "13.3 mm x 13.3 mm (18.8 mm diagonal)",
+    "pixel_um": 6.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "4.19",
+    "camera_count": 1,
+    "brands": "Andor",
+    "series": "Sona",
+    "camera_models": "Andor:Sona-6",
+    "sources": "andor.oxinst.com (sona-scmos)",
+    "cameras": [
+      {
+        "brand": "Andor",
+        "model": "Sona-6",
+        "series": "Sona",
+        "interface": null,
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 4.19,
+        "url": "https://andor.oxinst.com/products/scmos-camera-series/sona-scmos/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSENSE400BSI",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "Sona-11 (32 mm) 22.5 mm x 22.5 mm (32mm diagonal) Sona-11 (2",
+    "pixel_um": 11.0,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "4.19",
+    "camera_count": 1,
+    "brands": "Andor",
+    "series": "Sona",
+    "camera_models": "Andor:Sona-11",
+    "sources": "andor.oxinst.com (sona-scmos)",
+    "cameras": [
+      {
+        "brand": "Andor",
+        "model": "Sona-11",
+        "series": "Sona",
+        "interface": null,
+        "fps": 48.0,
+        "color": "Mono",
+        "mp": 4.19,
+        "url": "https://andor.oxinst.com/products/scmos-camera-series/sona-scmos/"
+      }
+    ]
+  }
+]

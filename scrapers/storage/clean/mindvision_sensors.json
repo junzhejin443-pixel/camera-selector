@@ -1,0 +1,1009 @@
+[
+  {
+    "sensor": "GMAX3405",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.4,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 8,
+    "brands": "迈德威视",
+    "series": "GE; SUS; XGC",
+    "camera_models": "迈德威视:MV-GE507GC; 迈德威视:MV-GE507GC-90; 迈德威视:MV-GE507GM; 迈德威视:MV-GE507GM-90; 迈德威视:MV-SUS507GC; 迈德威视:MV-SUS507GM; 迈德威视:MV-XGC507GC; 迈德威视:MV-XGC507GM",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-GE507GC",
+        "series": "GE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.mindvision.com.cn/archives/12591"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-GE507GC-90",
+        "series": "GE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.mindvision.com.cn/archives/12755"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-GE507GM",
+        "series": "GE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.mindvision.com.cn/archives/12602"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-GE507GM-90",
+        "series": "GE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.mindvision.com.cn/archives/12763"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUS507GC",
+        "series": "SUS",
+        "interface": "USB3",
+        "fps": 75.25,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.mindvision.com.cn/archives/11165"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUS507GM",
+        "series": "SUS",
+        "interface": "USB3",
+        "fps": 75.25,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.mindvision.com.cn/archives/9283"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC507GC",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 163.75,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.mindvision.com.cn/archives/10793"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC507GM",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 163.75,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.mindvision.com.cn/archives/10799"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS12000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1",
+    "pixel_um": 3.2,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.58",
+    "camera_count": 6,
+    "brands": "迈德威视",
+    "series": "SUF; XGC",
+    "camera_models": "迈德威视:MV-SUF1205GC; 迈德威视:MV-SUF1205GC-90; 迈德威视:MV-SUF1205GM; 迈德威视:MV-SUF1205GM-90; 迈德威视:MV-XGC1205GC; 迈德威视:MV-XGC1205GM",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUF1205GC",
+        "series": "SUF",
+        "interface": "USB3",
+        "fps": 28.5,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://www.mindvision.com.cn/archives/1664"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUF1205GC-90",
+        "series": "SUF",
+        "interface": "USB3",
+        "fps": 28.5,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://www.mindvision.com.cn/archives/2015"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUF1205GM",
+        "series": "SUF",
+        "interface": "USB3",
+        "fps": 28.5,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.mindvision.com.cn/archives/1670"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUF1205GM-90",
+        "series": "SUF",
+        "interface": "USB3",
+        "fps": 28.5,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.mindvision.com.cn/archives/2016"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC1205GC",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 90.5,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://www.mindvision.com.cn/archives/9354"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC1205GM",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 90.5,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.mindvision.com.cn/archives/9360"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "8.85",
+    "camera_count": 3,
+    "brands": "迈德威视",
+    "series": "GEF; MindVision; SUF",
+    "camera_models": "迈德威视:IMX267; 迈德威视:MV-GEF890GM; 迈德威视:MV-SUF890GC",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "IMX267",
+        "series": "MindVision",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": null,
+        "mp": 8.85,
+        "url": "https://www.mindvision.com.cn/archives/2012"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-GEF890GM",
+        "series": "GEF",
+        "interface": "C/CS接口,提供转接环",
+        "fps": 13.5,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.mindvision.com.cn/archives/1844"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUF890GC",
+        "series": "SUF",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.mindvision.com.cn/archives/1640"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX678",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 2.0,
+    "res_w": 3840,
+    "res_h": 2160,
+    "res_text": "3840x2160",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.29",
+    "camera_count": 3,
+    "brands": "迈德威视",
+    "series": "SUS; UH",
+    "camera_models": "迈德威视:MV-SUS840C; 迈德威视:MV-SUS840M; 迈德威视:MV-UH840C",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUS840C",
+        "series": "SUS",
+        "interface": "USB3",
+        "fps": 45.75,
+        "color": "Color",
+        "mp": 8.29,
+        "url": "https://www.mindvision.com.cn/archives/12409"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUS840M",
+        "series": "SUS",
+        "interface": "USB3",
+        "fps": 45.75,
+        "color": "Mono",
+        "mp": 8.29,
+        "url": "https://www.mindvision.com.cn/archives/12416"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-UH840C",
+        "series": "UH",
+        "interface": "USB2",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 8.29,
+        "url": "https://www.mindvision.com.cn/archives/13638"
+      }
+    ]
+  },
+  {
+    "sensor": "RJ5DY1BA0LT",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1",
+    "pixel_um": 3.1,
+    "res_w": 4080,
+    "res_h": 3072,
+    "res_text": "4080x3072",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.53",
+    "camera_count": 3,
+    "brands": "迈德威视",
+    "series": "MindVision; SUF",
+    "camera_models": "迈德威视:MV-SUF1200C; 迈德威视:MV-SUF1200M; 迈德威视:RJ5DY1BA0LT",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUF1200C",
+        "series": "SUF",
+        "interface": "USB3",
+        "fps": 30.75,
+        "color": "Color",
+        "mp": 12.53,
+        "url": "https://www.mindvision.com.cn/archives/1646"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUF1200M",
+        "series": "SUF",
+        "interface": "USB3",
+        "fps": 30.75,
+        "color": "Mono",
+        "mp": 12.53,
+        "url": "https://www.mindvision.com.cn/archives/1650"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "RJ5DY1BA0LT",
+        "series": "MindVision",
+        "interface": "USB3",
+        "fps": 30.75,
+        "color": null,
+        "mp": 12.53,
+        "url": "https://www.mindvision.com.cn/archives/2014"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0130",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": 3.75,
+    "res_w": 1280,
+    "res_h": 960,
+    "res_text": "1280x960",
+    "shutter_variants": "",
+    "color_variants": "Color",
+    "mp_variants": "1.23",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "UB; UBS",
+    "camera_models": "迈德威视:MV-UB130RC; 迈德威视:MV-UBS130RC",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-UB130RC",
+        "series": "UB",
+        "interface": "USB2",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 1.23,
+        "url": "https://www.mindvision.com.cn/archives/3814"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-UBS130RC",
+        "series": "UBS",
+        "interface": "USB2",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 1.23,
+        "url": "https://www.mindvision.com.cn/archives/2400"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0522",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.04",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "UBS",
+    "camera_models": "迈德威视:MV-UBS502C; 迈德威视:MV-UBS502M",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-UBS502C",
+        "series": "UBS",
+        "interface": "USB2",
+        "fps": 8.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.mindvision.com.cn/archives/2413"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-UBS502M",
+        "series": "UBS",
+        "interface": "USB2",
+        "fps": 8.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.mindvision.com.cn/archives/2415"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "26.21",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "XGC",
+    "camera_models": "迈德威视:MV-XGC2500GC; 迈德威视:MV-XGC2500GM",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC2500GC",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 41.75,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.mindvision.com.cn/archives/9315"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC2500GM",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 41.75,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.mindvision.com.cn/archives/9325"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1/2\"",
+    "pixel_um": 2.5,
+    "res_w": 2592,
+    "res_h": 2160,
+    "res_text": "2592x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.6",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "XGC",
+    "camera_models": "迈德威视:MV-XGC503GC; 迈德威视:MV-XGC503GM",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC503GC",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 120.75,
+        "color": "Color",
+        "mp": 5.6,
+        "url": "https://www.mindvision.com.cn/archives/10156"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC503GM",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 120.75,
+        "color": "Mono",
+        "mp": 5.6,
+        "url": "https://www.mindvision.com.cn/archives/9334"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2509",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.5,
+    "res_w": 4208,
+    "res_h": 2160,
+    "res_text": "4208x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "9.09",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "XGC",
+    "camera_models": "迈德威视:MV-XGC903GC; 迈德威视:MV-XGC903GM",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC903GC",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 120.75,
+        "color": "Color",
+        "mp": 9.09,
+        "url": "https://www.mindvision.com.cn/archives/9336"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC903GM",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 120.75,
+        "color": "Mono",
+        "mp": 9.09,
+        "url": "https://www.mindvision.com.cn/archives/9344"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2518",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1\"",
+    "pixel_um": 2.5,
+    "res_w": 4512,
+    "res_h": 4096,
+    "res_text": "4512x4096",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "18.48",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "XGC",
+    "camera_models": "迈德威视:MV-XGC1803GC; 迈德威视:MV-XGC1803GM",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC1803GC",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 63.5,
+        "color": "Color",
+        "mp": 18.48,
+        "url": "https://www.mindvision.com.cn/archives/9346"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC1803GM",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 63.5,
+        "color": "Mono",
+        "mp": 18.48,
+        "url": "https://www.mindvision.com.cn/archives/9352"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "29.9mm x 22.4mm",
+    "pixel_um": 3.2,
+    "res_w": 9344,
+    "res_h": 7000,
+    "res_text": "9344x7000",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "65.41",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "XGC",
+    "camera_models": "迈德威视:MV-XGC6500GC; 迈德威视:MV-XGC6500GM",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC6500GC",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 15.75,
+        "color": "Color",
+        "mp": 65.41,
+        "url": "https://www.mindvision.com.cn/archives/10162"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC6500GM",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 15.75,
+        "color": "Mono",
+        "mp": 65.41,
+        "url": "https://www.mindvision.com.cn/archives/9926"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.29",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "SUF",
+    "camera_models": "迈德威视:MV-SUF1200GC; 迈德威视:MV-SUF1200GM",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUF1200GC",
+        "series": "SUF",
+        "interface": "USB3",
+        "fps": 23.5,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.mindvision.com.cn/archives/1676"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-SUF1200GM",
+        "series": "SUF",
+        "interface": "USB3",
+        "fps": 23.5,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.mindvision.com.cn/archives/1654"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX421",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.5,
+    "res_w": 1936,
+    "res_h": 1464,
+    "res_text": "1936x1464",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.83",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "XGC",
+    "camera_models": "迈德威视:MV-XGC280GC; 迈德威视:MV-XGC280GM",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC280GC",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 410.0,
+        "color": "Color",
+        "mp": 2.83,
+        "url": "https://www.mindvision.com.cn/archives/10760"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC280GM",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 410.0,
+        "color": "Mono",
+        "mp": 2.83,
+        "url": "https://www.mindvision.com.cn/archives/10766"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX425",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 9.0,
+    "res_w": 1600,
+    "res_h": 1100,
+    "res_text": "1600x1100",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.76",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "XGC",
+    "camera_models": "迈德威视:MV-XGC170GC; 迈德威视:MV-XGC170GM",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC170GC",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 665.75,
+        "color": "Color",
+        "mp": 1.76,
+        "url": "https://www.mindvision.com.cn/archives/10782"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC170GM",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 665.75,
+        "color": "Mono",
+        "mp": 1.76,
+        "url": "https://www.mindvision.com.cn/archives/10789"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX426",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 9.0,
+    "res_w": 816,
+    "res_h": 624,
+    "res_text": "816x624",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.51",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "XGC",
+    "camera_models": "迈德威视:MV-XGC51GC; 迈德威视:MV-XGC51GM",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC51GC",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 1594.75,
+        "color": "Color",
+        "mp": 0.51,
+        "url": "https://www.mindvision.com.cn/archives/10771"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-XGC51GM",
+        "series": "XGC",
+        "interface": "10GigE",
+        "fps": 1594.75,
+        "color": "Mono",
+        "mp": 0.51,
+        "url": "https://www.mindvision.com.cn/archives/10780"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9J003",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.3\"",
+    "pixel_um": 1.67,
+    "res_w": 3664,
+    "res_h": 2748,
+    "res_text": "3664x2748",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "10.07",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "UB; UBS",
+    "camera_models": "迈德威视:MV-UB1000C; 迈德威视:MV-UBS1000C",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-UB1000C",
+        "series": "UB",
+        "interface": "USB2",
+        "fps": 5.0,
+        "color": "Color",
+        "mp": 10.07,
+        "url": "https://www.mindvision.com.cn/archives/2388"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-UBS1000C",
+        "series": "UBS",
+        "interface": "USB2",
+        "fps": 5.0,
+        "color": "Color",
+        "mp": 10.07,
+        "url": "https://www.mindvision.com.cn/archives/2417"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9M001",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": 5.2,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "1.31",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "UB; UBS",
+    "camera_models": "迈德威视:MV-UB130M; 迈德威视:MV-UBS130M",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-UB130M",
+        "series": "UB",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.mindvision.com.cn/archives/2367"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-UBS130M",
+        "series": "UBS",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.mindvision.com.cn/archives/2398"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9P006",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "5.04",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "UB; UBS",
+    "camera_models": "迈德威视:MV-UB500C; 迈德威视:MV-UBS500C",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-UB500C",
+        "series": "UB",
+        "interface": "USB2",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.mindvision.com.cn/archives/2380"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-UBS500C",
+        "series": "UBS",
+        "interface": "USB2",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.mindvision.com.cn/archives/2408"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9P031",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "5.04",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "UB; UBS",
+    "camera_models": "迈德威视:MV-UB500M; 迈德威视:MV-UBS500M",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-UB500M",
+        "series": "UB",
+        "interface": "USB2",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.mindvision.com.cn/archives/2386"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-UBS500M",
+        "series": "UBS",
+        "interface": "USB2",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.mindvision.com.cn/archives/2410"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9V024",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": 6.0,
+    "res_w": 752,
+    "res_h": 480,
+    "res_text": "752x480",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.36",
+    "camera_count": 2,
+    "brands": "迈德威视",
+    "series": "UB; UBS",
+    "camera_models": "迈德威视:MV-UB31GC-M; 迈德威视:MV-UBS31GC",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-UB31GC-M",
+        "series": "UB",
+        "interface": "USB2",
+        "fps": 108.0,
+        "color": "Mono",
+        "mp": 0.36,
+        "url": "https://www.mindvision.com.cn/archives/2375"
+      },
+      {
+        "brand": "迈德威视",
+        "model": "MV-UBS31GC",
+        "series": "UBS",
+        "interface": "USB2",
+        "fps": 108.0,
+        "color": "Color",
+        "mp": 0.36,
+        "url": "https://www.mindvision.com.cn/archives/2392"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0134",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": 3.75,
+    "res_w": 1280,
+    "res_h": 960,
+    "res_text": "1280x960",
+    "shutter_variants": "",
+    "color_variants": "Color",
+    "mp_variants": "1.23",
+    "camera_count": 1,
+    "brands": "迈德威视",
+    "series": "UBS",
+    "camera_models": "迈德威视:MV-UBS131GC",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-UBS131GC",
+        "series": "UBS",
+        "interface": "USB2",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 1.23,
+        "url": "https://www.mindvision.com.cn/archives/2402"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0135",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": 3.75,
+    "res_w": 1280,
+    "res_h": 960,
+    "res_text": "1280x960",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "1.23",
+    "camera_count": 1,
+    "brands": "迈德威视",
+    "series": "UBS",
+    "camera_models": "迈德威视:MV-UBS130GM",
+    "sources": "mindvision.com.cn/wp-json+html",
+    "cameras": [
+      {
+        "brand": "迈德威视",
+        "model": "MV-UBS130GM",
+        "series": "UBS",
+        "interface": "USB2",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 1.23,
+        "url": "https://www.mindvision.com.cn/archives/2396"
+      }
+    ]
+  }
+]

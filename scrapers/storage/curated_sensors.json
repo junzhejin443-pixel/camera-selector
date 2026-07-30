@@ -1,0 +1,3157 @@
+{
+  "andor": {
+    "Marana 4.2B-11": {
+      "sensor": "KAI-4022",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KAI-4022 4MP 11um CCD"
+    }
+  },
+  "artray": {
+    "ARTCAM-032MWIR": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "ARTCAM-131TNIR": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "ARTCAM-131TNIR-TEC": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    }
+  },
+  "bluevision": {
+    "BVC3220LM": {
+      "sensor": "KLI-10203",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KLI-10203 1K 12.5um"
+    },
+    "BVC3320LM": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "BVC3340LM": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "BV-C5400CXP": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "BVC5204LM": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "BVC5210LM": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "BVC5404LM": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "BVC5410LM": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "BVC6100LM": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "BVC6200LM": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "BV-C3110": {
+      "sensor": "KLI-10203",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KLI-10203 1K 12.5um"
+    },
+    "BVC3112GM": {
+      "sensor": "KLI-4104",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KLI-4104 2K 12.5um"
+    }
+  },
+  "dahua": {
+    "HR-SL2460MR-A1": {
+      "sensor": "IMX252",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX252 6.3MP 3.45um"
+    },
+    "HR-SL2460MR-A2": {
+      "sensor": "IMX252",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX252 6.3MP 3.45um"
+    },
+    "L5162MK170": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um"
+    },
+    "L5167CT270": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um dual"
+    },
+    "L5167MT270": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um dual"
+    },
+    "L5167MX270": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um dual"
+    },
+    "L5022MG141": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "L5027MG140": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "L5042MG141": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "L5047CG140": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K dual-line variant"
+    },
+    "L5047CK141": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K dual-line variant"
+    },
+    "L5047MG140": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K dual-line variant"
+    },
+    "L5047MK140": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K dual-line variant"
+    },
+    "L5047MK141": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K dual-line variant"
+    },
+    "L5082MG170": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K line scan"
+    },
+    "L5082MK170": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K line scan"
+    },
+    "L5086MT270": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K dual-line variant"
+    },
+    "L5087MT270": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K dual-line variant"
+    },
+    "MV-L167MQ-T": {
+      "sensor": "GLT5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GLT5016 16K TDI 5um"
+    },
+    "MV-L167UQ-T": {
+      "sensor": "GLT5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GLT5016 16K TDI 5um"
+    },
+    "L5047CG440": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K trilinear variant"
+    },
+    "L5047CK440": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K trilinear variant"
+    },
+    "L5047MG440": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K quad-line variant"
+    },
+    "L5087CT370": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K trilinear variant"
+    },
+    "L5087MK471": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K quad-line variant"
+    },
+    "L5087MX470": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K quad-line variant"
+    },
+    "MV-L087MQ-T": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GLT5009 8K TDI 5um"
+    },
+    "MV-L087UQ-T": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GLT5009 8K TDI 5um"
+    }
+  },
+  "dalsa": {
+    "LA-CM-16K05A": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um"
+    },
+    "HL-FM-04k30H-00-R": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 4K 5um"
+    },
+    "HL-FM-08k30H-00-R": {
+      "sensor": "GL5008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5008 8K 5um"
+    },
+    "HL-FM-16K15A-00-R": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "HL-HC-16K10T-00-R": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "HL-HF-16K13T-00-R": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "HL-HM-08K40H-00-R": {
+      "sensor": "GL5008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5008 8K 5um"
+    },
+    "HL-HM-08k30H-00-R": {
+      "sensor": "GL5008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5008 8K 5um"
+    },
+    "HL-HM-16K20H-00-B": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "HL-HM-16K30H-00-R": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "HL-HM-16K40H": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "HL-HM-16k40H-00-B": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "HM-08K100H-00-B": {
+      "sensor": "GL5008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5008 8K 5um"
+    },
+    "HM-16K100H-00-B": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "GC-02K02B-00-A": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "GC-04K01B-00-A": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "GM-02K05B-00-A": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "GM-04K02B-00-A": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "ML-FC-08K10T": {
+      "sensor": "GL5008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5008 8K 5um"
+    },
+    "ML-FC-08k07N": {
+      "sensor": "GL5008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5008 8K 5um"
+    },
+    "ML-FC-16K02T": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "ML-FC-16K04T": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "ML-FM-08K30H-00-R": {
+      "sensor": "GL5008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5008 8K 5um"
+    },
+    "ML-FM-16K15A": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "ML-FM-16k07A-00-R": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "ML-HC-08k10T-00-R": {
+      "sensor": "GL5008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5008 8K 5um"
+    },
+    "ML-HC-16K10T": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "ML-HM-08k30H-00-R": {
+      "sensor": "GL5008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5008 8K 5um"
+    },
+    "ML-HM-16k30H-00-R": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "SL-GA-01K04A-00-R": {
+      "sensor": "KLI-10203",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KLI-10203 1K 12.5um"
+    },
+    "GC-04K03N-00": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "GC-04k04T-00": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "TL-GC-02K05T-00": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "TL-GC-04K02T-00": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "TL-GC-04k04T-00": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "TL-GM-02K15B-00": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "TL-GM-04K07B-00": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "TL-GM-04k16B-00": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "LT-C1900B": {
+      "sensor": "IMX290",
+      "chip_vendor": "SONY",
+      "source": "Sensor.xlsx#SONY 2.9um"
+    },
+    "LT-C1900": {
+      "sensor": "IMX290",
+      "chip_vendor": "SONY",
+      "source": "Sensor.xlsx#SONY 2.9um"
+    },
+    "KL-GS-12H03H-00-L25": {
+      "sensor": "LUPA1300-2",
+      "chip_vendor": "安森美",
+      "source": "Sensor.xlsx#安森美 14.0um"
+    },
+    "LA-CC-04K05B": {
+      "sensor": "AM41",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 7.0um"
+    },
+    "LA-CC-08K05B": {
+      "sensor": "AM41",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 7.0um"
+    },
+    "LA-CM-02K08A": {
+      "sensor": "AM41",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 7.0um"
+    },
+    "LA-CM-04K08A": {
+      "sensor": "AM41",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 7.0um"
+    },
+    "LA-CM-08K08A": {
+      "sensor": "AM41",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 7.0um"
+    },
+    "LA-GC-02K05B": {
+      "sensor": "AM41",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 7.0um"
+    },
+    "LA-GC-04K05B": {
+      "sensor": "AM41",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 7.0um"
+    },
+    "LA-GM-02K08A": {
+      "sensor": "AM41",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 7.0um"
+    },
+    "LA-GM-04K08A": {
+      "sensor": "AM41",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 7.0um"
+    },
+    "LA-GM-08K08A": {
+      "sensor": "AM41",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 7.0um"
+    },
+    "LA-HM-16K07A": {
+      "sensor": "IMX273",
+      "chip_vendor": "SONY",
+      "source": "Sensor.xlsx#SONY 3.5um"
+    },
+    "HL-FM-13K18H-00-R": {
+      "sensor": "Lince5M",
+      "chip_vendor": "E2V",
+      "source": "Sensor.xlsx#E2V 5.0um"
+    },
+    "HL-HM-09k40H-00-B": {
+      "sensor": "Lince5M",
+      "chip_vendor": "E2V",
+      "source": "Sensor.xlsx#E2V 5.0um"
+    },
+    "HL-HM-13K30H-00-R": {
+      "sensor": "Lince5M",
+      "chip_vendor": "E2V",
+      "source": "Sensor.xlsx#E2V 5.0um"
+    },
+    "HL-HM-32k40S-00-R": {
+      "sensor": "Lince5M",
+      "chip_vendor": "E2V",
+      "source": "Sensor.xlsx#E2V 5.0um"
+    },
+    "EV71YO1": {
+      "sensor": "LUX19HS",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 10.0um"
+    },
+    "P4-CC-08k050": {
+      "sensor": "AM41",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 7.0um"
+    },
+    "P4-CM-08k070": {
+      "sensor": "AM41",
+      "chip_vendor": "ALEXIMA",
+      "source": "Sensor.xlsx#ALEXIMA 7.0um"
+    }
+  },
+  "do3think": {
+    "MGS630M-H2": {
+      "sensor": "IMX252",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX252 6.3MP 3.45um"
+    },
+    "MGS230M-H2": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MGS230-H2": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "M3ST630M-H-O2C": {
+      "sensor": "IMX252",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX252 6.3MP 3.45um"
+    },
+    "M3ST630-H-O2C": {
+      "sensor": "IMX252",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX252 6.3MP 3.45um"
+    },
+    "DSG4KE01": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K quad-line variant"
+    },
+    "DSG4KM01": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K quad-line variant"
+    },
+    "DSR4KC": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K trilinear variant"
+    },
+    "DSR8KC": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K trilinear variant"
+    },
+    "DSR8KM": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K line scan"
+    },
+    "DSX16KM": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um"
+    },
+    "DSX8KM": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K quad-line variant"
+    }
+  },
+  "e2v": {
+    "EV71YC4CCP1605-BA0": {
+      "sensor": "EV2S16K4",
+      "chip_vendor": "Teledyne e2v",
+      "source": "Teledyne e2v EV2S16K4 16K 5um"
+    },
+    "EV71YC4MCL1605-BA1": {
+      "sensor": "EV2S16K4",
+      "chip_vendor": "Teledyne e2v",
+      "source": "Teledyne e2v EV2S16K4 16K 5um"
+    },
+    "EV71YC4MCL1605-BH1": {
+      "sensor": "EV2S16K4",
+      "chip_vendor": "Teledyne e2v",
+      "source": "Teledyne e2v EV2S16K4 16K 5um"
+    },
+    "EV71YC4MCP1605-BA0": {
+      "sensor": "EV2S16K4",
+      "chip_vendor": "Teledyne e2v",
+      "source": "Teledyne e2v EV2S16K4 16K 5um"
+    },
+    "EV71YC4MCP1605-BA2": {
+      "sensor": "EV2S16K4",
+      "chip_vendor": "Teledyne e2v",
+      "source": "Teledyne e2v EV2S16K4 16K 5um"
+    },
+    "EV71YC4MCP1605-BH0": {
+      "sensor": "EV2S16K4",
+      "chip_vendor": "Teledyne e2v",
+      "source": "Teledyne e2v EV2S16K4 16K 5um"
+    },
+    "EV71YC4MCP1605-BH2": {
+      "sensor": "EV2S16K4",
+      "chip_vendor": "Teledyne e2v",
+      "source": "Teledyne e2v EV2S16K4 16K 5um"
+    },
+    "EV71YC1CCL4005-BA0": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 4K 5um"
+    },
+    "EV71YC1CCL4005-BA1": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 4K 5um"
+    },
+    "EV71YC1CNT4005-BA0": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 4K 5um"
+    },
+    "EV71YC1MCL1605-BA2": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "EV71YC1MCL4005-BA0": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 4K 5um"
+    },
+    "EV71YC1MCL4005-BA1": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 4K 5um"
+    },
+    "EV71YC1MNT2010-BA0": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 4K 5um"
+    },
+    "EV71YC1MNT4005-BA0": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 4K 5um"
+    }
+  },
+  "hikrobot": {
+    "MV-CI010-GS-NN": {
+      "sensor": "KLI-10203",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KLI-10203 1K 12.5um"
+    },
+    "HIK-XS4K-042C": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "HIK-XS8K-083C V2.0": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-8KF2C-CR": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-8KF2M-CR": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL022-91GM": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "MV-CL042-91CC": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL042-91CM": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL042-91CM-V2": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL042-91FC": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL042-91FM": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL042-91GC": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL042-91GC-PL": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL042-91GC-V2": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL042-91GM": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL042-91GM-PL": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL042-91GM-V2": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL043-A1GC": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL043-A1GM-V2": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL044-91NC": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL044-91NM": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL081-41CM": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL082-91F1M(V2.0)": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL082-91F2M": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL082-91F2M(V2.0)": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL082-92CM(V2.0)": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL082-92GM(V2.0)": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL083-91F2C(V2.0)": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL083-92CC(V2.0)": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL083-92GC(V2.0)": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL084-90F1M(V2.0)": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL084-91F2M(V2.0)": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL084-91Y2M(V2.0)": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL084-B1NC": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL084-B1NM": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL161-41CM": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 16K@3.5→GL3516",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL161-B1Y4M": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "MV-CL162-91CM": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 16K@3.5→GL3516",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL162-91CM(V2.0)": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 16K@3.5→GL3516",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL162-91F1M (V2.0)": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 16K@3.5→GL3516",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CL162-91F2M (V2.0)": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 16K@3.5→GL3516",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "MV-CLD82-9ZF2M": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 8K@7→GL7008",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    },
+    "XAL024-4KGM": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "默认长光辰芯；海外规格书仅写CMOS。同规格候选: SmartSens LA / 南北微部分型号，后期有信息再判。 4K@7→GL7004",
+      "confidence": "medium",
+      "alternatives": "SmartSens LA / RGBIC(南北微) possible; re-judge later"
+    }
+  },
+  "inovance": {
+    "IC0200GC": {
+      "sensor": "PYTHON2000",
+      "chip_vendor": "onsemi",
+      "source": "onsemi PYTHON2000 1920x1200 4.8um"
+    },
+    "IC0200GM": {
+      "sensor": "PYTHON2000",
+      "chip_vendor": "onsemi",
+      "source": "onsemi PYTHON2000 1920x1200 4.8um"
+    },
+    "IC0600GC": {
+      "sensor": "IMX252",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX252 6.3MP 3.45um"
+    },
+    "IC0600GM": {
+      "sensor": "IMX252",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX252 6.3MP 3.45um"
+    }
+  },
+  "itek": {
+    "UA2M3AEGV-42M/C": {
+      "sensor": "IMX249",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA2M3AEGV-42M-940LP": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "UA2M3AFU30-164M/C": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA6M3ARGV-29M/C": {
+      "sensor": "IMX178",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA6M3ARU30-60M/C": {
+      "sensor": "IMX178",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "PA16KCL-40KM": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PA16KCXP-80KM": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PA16KXGV-75KM": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PG16KXGV-75KM": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PH16KCXP12-250KT": {
+      "sensor": "GLT5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5016"
+    },
+    "PH16KCXP12-250KU": {
+      "sensor": "GLT5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5016"
+    },
+    "PH16KPCXP12-500KT256": {
+      "sensor": "GLT5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5016"
+    },
+    "PN16K2CL-51KM": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PN16KCL-50KT": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PN16KCL-51KM": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PN16KCXP10-50KT": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PN16KCXP10-79KM": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PN16KXGV-36KB": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PN16KXGV-48KT": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PN16KXGV-75KM": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PN16KXGV2-120KM": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3516 16K 3.5um single/dual"
+    },
+    "PR16KCL-51KT4": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KCXP10-200KM": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KCXP10-50KT4": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "TPH16KCXP12-250KT": {
+      "sensor": "GLT5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5016"
+    },
+    "TPH16KCXP12-250KU": {
+      "sensor": "GLT5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5016"
+    },
+    "PN2KGV-60KM": {
+      "sensor": "KLI2113",
+      "chip_vendor": "onsemi",
+      "source": "legacy CCD/SWIR KLI"
+    },
+    "PN2KU30-180KM": {
+      "sensor": "KLI2113",
+      "chip_vendor": "onsemi",
+      "source": "legacy CCD/SWIR KLI"
+    },
+    "PN2KU30-180KN": {
+      "sensor": "KLI2113",
+      "chip_vendor": "onsemi",
+      "source": "legacy CCD/SWIR KLI"
+    },
+    "PL4KCL-200KT": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7004 4K 7um multi-line"
+    },
+    "PL4KGV-30KC": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7004 4K 7um multi-line"
+    },
+    "PN4K2G5V-25KC": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7004 4K 7um multi-line"
+    },
+    "PN4K2G5V-75KM": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7004 4K 7um multi-line"
+    },
+    "PN4KCL-180KM": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7004 4K 7um multi-line"
+    },
+    "PN4KCL-30KN4": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7004 4K 7um multi-line"
+    },
+    "PN4KCL-46KC": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7004 4K 7um multi-line"
+    },
+    "PN4KGV-10KC": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7004 4K 7um multi-line"
+    },
+    "PN4KGV-30KN4": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7004 4K 7um multi-line"
+    },
+    "PA8KCL-80KM": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PA8KGV-45KM": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PA8KXGV-80KM": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PH8KCXP-250KT": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009"
+    },
+    "PH8KPCXP12-1MT256": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009"
+    },
+    "PH8KPCXP12-1MU256": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009"
+    },
+    "PH8KPCXP12-500KT256": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009"
+    },
+    "PH8KPCXP12-500KU256": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009"
+    },
+    "PL4KCL-68KC": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7004 4K 7um multi-line"
+    },
+    "PL4KGV-68KT": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7004 4K 7um multi-line"
+    },
+    "PN8K2CL-100KM": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KCL-100KM": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KCL-33KC": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KCL-50KT4": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KCL-80KT": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KCXP10-220KM": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KCXP10-50KT4": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KCXP10-62KC": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KCXP10-80KT": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KXGV-150KM": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KXGV-50KC": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KXGV-50KT4": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KXGV-80KT": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KXGV2-240KM": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PR8KXGV-150KM": {
+      "sensor": "GL5008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5008 8K 5um mono"
+    },
+    "TPH8KCXP-250KT": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009"
+    },
+    "TPH8KPCXP12-1MT256": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009"
+    },
+    "TPH8KPCXP12-1MU256": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009"
+    },
+    "TPH8KPCXP12-500KT256": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009"
+    },
+    "TPH8KPCXP12-500KU256": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009"
+    },
+    "TPL1KCL-30KS": {
+      "sensor": "KLI10203",
+      "chip_vendor": "onsemi",
+      "source": "legacy CCD/SWIR KLI"
+    },
+    "TPL1KCL-40KS": {
+      "sensor": "KLI10203",
+      "chip_vendor": "onsemi",
+      "source": "legacy CCD/SWIR KLI"
+    },
+    "TPL1KGV-30KS": {
+      "sensor": "KLI10203",
+      "chip_vendor": "onsemi",
+      "source": "legacy CCD/SWIR KLI"
+    },
+    "TPL2KCL-40KS2": {
+      "sensor": "KLI4104",
+      "chip_vendor": "onsemi",
+      "source": "legacy CCD/SWIR KLI"
+    },
+    "TPL2KGV-40KS2": {
+      "sensor": "KLI4104",
+      "chip_vendor": "onsemi",
+      "source": "legacy CCD/SWIR KLI"
+    },
+    "PA2KGV-80KM": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 2K/4K dual-array 7um mode"
+    },
+    "PN2KCL-400KM": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 2K/4K dual-array 7um mode"
+    },
+    "PN2KGV-140KM": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 2K/4K dual-array 7um mode"
+    },
+    "PN2KCL-113KC": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 2K/4K dual-array 7um mode"
+    },
+    "PN2KGV-48KC": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 2K/4K dual-array 7um mode"
+    },
+    "PN2KCL-92KT4": {
+      "sensor": "GL3504",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL3504 2K/4K dual-array 7um mode"
+    },
+    "PN8KCL-33KC2": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PN8KCXP10-37KC2": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL7008 8K 7um"
+    },
+    "PR8KXGV-37KC2": {
+      "sensor": "GL0816",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL0816 multi-line ~8K 5um"
+    },
+    "PR8KXGV-50KT4": {
+      "sensor": "GL0816",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL0816 multi-line ~8K 5um"
+    },
+    "PR8KXGV-80KT": {
+      "sensor": "GL0816",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL0816 multi-line ~8K 5um"
+    },
+    "PR8KCL-33KC4": {
+      "sensor": "GL0816",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL0816 multi-line ~8K 5um"
+    },
+    "PR8KXGV2-95KC4": {
+      "sensor": "GL0816",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL0816 multi-line ~8K 5um"
+    },
+    "PR16KCL-17KC": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KCL-17KC2": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KCL-17KF": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KCL-51KT": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KCXP-25KC2": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KCXP-40KC": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KCXP10-40KC": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KCXP10-40KCN2": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KCXP10-70KC": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KCXP10-80KT": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KSFP-30KF": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KSFP-40KC2": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PR16KSFP-40KF": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um (single/multi-line)"
+    },
+    "PH4KCL-200KT": {
+      "sensor": "EV2S4K",
+      "chip_vendor": "Teledyne e2v",
+      "source": "4K high-stage TDI (no public Gpixel GLT4K)"
+    },
+    "PH4KCL-200KU": {
+      "sensor": "EV2S4K",
+      "chip_vendor": "Teledyne e2v",
+      "source": "4K high-stage TDI (no public Gpixel GLT4K)"
+    },
+    "PH4KCXP-250KN256": {
+      "sensor": "EV2S4K",
+      "chip_vendor": "Teledyne e2v",
+      "source": "4K high-stage TDI (no public Gpixel GLT4K)"
+    },
+    "PH4KCXP-250KT256": {
+      "sensor": "EV2S4K",
+      "chip_vendor": "Teledyne e2v",
+      "source": "4K high-stage TDI (no public Gpixel GLT4K)"
+    },
+    "PH4KCXP-250KU256": {
+      "sensor": "EV2S4K",
+      "chip_vendor": "Teledyne e2v",
+      "source": "4K high-stage TDI (no public Gpixel GLT4K)"
+    },
+    "PH9KCXP12-530KT256": {
+      "sensor": "GLT5009BSI",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009BSI"
+    },
+    "PH9KCXP12-530KU256": {
+      "sensor": "GLT5009BSI",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009BSI"
+    },
+    "PL8KCL-100KT": {
+      "sensor": "GLT5008BSI",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5008BSI"
+    },
+    "PL8KCL-30KC": {
+      "sensor": "GLT5008BSI",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5008BSI"
+    },
+    "PL8KCL-30KF": {
+      "sensor": "GLT5008BSI",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5008BSI"
+    },
+    "PL8KCL-33KC": {
+      "sensor": "GLT5008BSI",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5008BSI"
+    },
+    "PL8KCL-50KX": {
+      "sensor": "GLT5008BSI",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5008BSI"
+    },
+    "PL8KCXP-43KC": {
+      "sensor": "GLT5008BSI",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5008BSI"
+    },
+    "PL8KSFP-40KC": {
+      "sensor": "GLT5008BSI",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5008BSI"
+    },
+    "TPH9KCXP12-530KT256": {
+      "sensor": "GLT5009BSI",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009BSI"
+    },
+    "TPH9KCXP12-530KU256": {
+      "sensor": "GLT5009BSI",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel TDI GLT5009BSI"
+    },
+    "TPL512CL-30KS2": {
+      "sensor": "InGaAs",
+      "chip_vendor": "Unknown",
+      "source": "埃科官网: 全局快门 InGaAs 短波红外 512x2 25um 950-1700nm",
+      "confidence": "high"
+    },
+    "TPL512GV-30KS2": {
+      "sensor": "InGaAs",
+      "chip_vendor": "Unknown",
+      "source": "埃科官网: 全局快门 InGaAs 短波红外 512x2 25um 950-1700nm",
+      "confidence": "high"
+    },
+    "UB1M3ERU30-130N": {
+      "sensor": "SCD Cardinal 1280",
+      "chip_vendor": "SCD",
+      "source": "SCD Cardinal 1280（SWIR/InGaAs）",
+      "confidence": "medium"
+    },
+    "UA2M3CAGV-79M": {
+      "sensor": "IMX136",
+      "chip_vendor": "Sony",
+      "source": "⚠️待确认 IMX136",
+      "confidence": "medium"
+    },
+    "UB2M4NACXP12-480M": {
+      "sensor": "CMV2000",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "⚠️需厂家确认 CMV2000",
+      "confidence": "medium"
+    },
+    "TS2M8SCL-268M/C": {
+      "sensor": "IMX421",
+      "chip_vendor": "Sony",
+      "source": "⚠️待最终确认 IMX421",
+      "confidence": "medium"
+    },
+    "TS2M8SXGV-409M/C": {
+      "sensor": "IMX421",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA8M3ASGV-21M/C": {
+      "sensor": "IMX585",
+      "chip_vendor": "Sony",
+      "source": "✅高概率 IMX585",
+      "confidence": "medium_high"
+    },
+    "TS8M9SGV-21M/C": {
+      "sensor": "IMX267",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UB8M9AA2G5V-33M/C": {
+      "sensor": "IMX255",
+      "chip_vendor": "Sony",
+      "source": "✅高概率 IMX255（同 8M 9um 系）",
+      "confidence": "medium_high"
+    },
+    "TS10MSFP-366M": {
+      "sensor": "GSPRINT4510",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GSPRINT4510 4608x2176 4.5um 366fps; prior confirmed",
+      "confidence": "high"
+    },
+    "TTS15M2CL-37M/C": {
+      "sensor": "KAI-16070",
+      "chip_vendor": "onsemi",
+      "source": "✅确认 KAI-16070",
+      "confidence": "high"
+    },
+    "UB16MAG2G5V-19M/C": {
+      "sensor": "IMX542",
+      "chip_vendor": "Sony",
+      "source": "✅确认 Sony IMX542",
+      "confidence": "high"
+    },
+    "UB20MAG2G5V-15M/C": {
+      "sensor": "IMX541",
+      "chip_vendor": "Sony",
+      "source": "✅确认 Sony IMX541",
+      "confidence": "high"
+    },
+    "UB24MAG2G5V-12M/C": {
+      "sensor": "IMX530",
+      "chip_vendor": "Sony",
+      "source": "✅确认 Sony IMX530",
+      "confidence": "high"
+    },
+    "UB24MAGU30-16M/C": {
+      "sensor": "IMX530",
+      "chip_vendor": "Sony",
+      "source": "✅确认 Sony IMX530",
+      "confidence": "high"
+    },
+    "UB24MAG5GV-25M/C": {
+      "sensor": "IMX530",
+      "chip_vendor": "Sony",
+      "source": "✅确认 Sony IMX530",
+      "confidence": "high"
+    },
+    "TTS120MCL-7M/C": {
+      "sensor": "120MXS",
+      "chip_vendor": "Canon",
+      "source": "Canon 120MXS 120MP 2.2um (13280x9184 class); prior confirmed",
+      "confidence": "high"
+    },
+    "TTS246MNCXP10-5M/C": {
+      "sensor": "LI8020SA",
+      "chip_vendor": "Canon",
+      "source": "Canon LI8020SA 250MP 1.5um (19568x12588 class); res/pitch match",
+      "confidence": "high"
+    },
+    "TS1M7SXGV-207M/C": {
+      "sensor": "IMX425",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA3M2AAGV-54M/C": {
+      "sensor": "IMX265",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA3M2AAU30-117M/C": {
+      "sensor": "IMX265",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA5MAAGV-36M/C": {
+      "sensor": "IMX264",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA5MEAGV-50M/C": {
+      "sensor": "GMAX3405",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA5MAAU30-75M/C": {
+      "sensor": "IMX264",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA5MEAU30-75M/C": {
+      "sensor": "GMAX3405",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA5MAGCXP-111M/C": {
+      "sensor": "IMX547",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UB5MABCL-160M/C": {
+      "sensor": "IMX250",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TS7MSXGV-171M/C": {
+      "sensor": "IMX420",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TS9MCXP12-260M/C": {
+      "sensor": "GMAX2509",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA12MARGV-15M/C": {
+      "sensor": "IMX226",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA12MARU30-30M/C": {
+      "sensor": "IMX226",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UB12MABCL-66M/C": {
+      "sensor": "IMX253",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA12M3AGGV-14M/C": {
+      "sensor": "IMX545",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA12M3AGU30-31M/C": {
+      "sensor": "IMX545",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UB12M3AAU30-30M/C": {
+      "sensor": "IMX304",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA20MARGV-9M/C": {
+      "sensor": "IMX183",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA20MARU30-19M/C": {
+      "sensor": "IMX183",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UB25MEBU30-15M/C": {
+      "sensor": "GMAX0505",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TS25MCXP10-146M/C": {
+      "sensor": "GMAX0505",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TS25MCXP12-150M/C": {
+      "sensor": "GMAX0505",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TTS26MCL-31M/C": {
+      "sensor": "IMX571",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TTS26MCXP-36M/C": {
+      "sensor": "IMX571",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TS31MSGV-6M/C": {
+      "sensor": "IMX342",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TS31MSCXP-35M/C": {
+      "sensor": "IMX342",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TTS46MGV-5M": {
+      "sensor": "IMX492",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TS65MU30-5M/C": {
+      "sensor": "GMAX3265",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TTS65MU30-5M/C": {
+      "sensor": "GMAX3265",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TS65MCL-12M/C": {
+      "sensor": "GMAX3265",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TS65MPXGV-19M/C": {
+      "sensor": "GMAX3265",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "HS65MCXP-31M/C": {
+      "sensor": "GMAX3265",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TS65MCXP-31M/C": {
+      "sensor": "GMAX3265",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TTS65MCXP-31M/C": {
+      "sensor": "GMAX3265",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "HS65MCXP12-71M/C": {
+      "sensor": "GMAX3265",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TTS101M2CL-8M/C": {
+      "sensor": "IMX461",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TTS103MCXP10-24M/C": {
+      "sensor": "GMAX32103",
+      "chip_vendor": "Gpixel",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TTS127MSCXP10-22M/C": {
+      "sensor": "IMX661",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TTS151M2CL-5M/C": {
+      "sensor": "IMX411",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TTS151M2CXP-6M/C": {
+      "sensor": "IMX411",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "TTS604MCXP-6M/C": {
+      "sensor": "IMX411",
+      "chip_vendor": "Sony",
+      "source": "Vital Vision SG https://vitalvisiontechnology.com/i-tek-cameras/",
+      "confidence": "high"
+    },
+    "UA1M5ABGV-107M/C": {
+      "sensor": "IMX273",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX273 1440x1080 3.45um GS; peer UA1M5ABU30-249 = IMX273",
+      "confidence": "high"
+    },
+    "UA2M2ARGV-9M-940LP": {
+      "sensor": "IMX183",
+      "chip_vendor": "Sony",
+      "source": "官方卷帘 1832x1224@7.2um = IMX183 3x3 bin (5496x3672@2.4); 光学尺寸 15.98mm 吻合",
+      "confidence": "medium_high"
+    },
+    "TS5MCL-156M": {
+      "sensor": "Lince5M",
+      "chip_vendor": "Teledyne e2v",
+      "source": "e2v Lince5M 2560x2048 5.0um exact library match",
+      "confidence": "high"
+    },
+    "TS5M3CXP-105M/C": {
+      "sensor": "PYTHON5000",
+      "chip_vendor": "onsemi",
+      "source": "onsemi PYTHON5000 2592x2048 4.8um exact",
+      "confidence": "high"
+    },
+    "TS12MCL-65M/C": {
+      "sensor": "CMV12000",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams CMV12000 4096x3072 5.5um exact",
+      "confidence": "high"
+    },
+    "TS12MCXP-190M/C": {
+      "sensor": "CMV12000",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams CMV12000 4096x3072 5.5um; peer TS12MCXP10-305 already CMV12000",
+      "confidence": "high"
+    },
+    "HS12MCXP-190M": {
+      "sensor": "CMV12000",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "埃科官网 4096x3080 5.6um GS ≈ CMV12000 类; 同步修正 pixel_um=5.6; pixel_um 2.74 -> 5.6",
+      "confidence": "high"
+    },
+    "HS12MCXP12-376M": {
+      "sensor": "CMV12000",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "埃科官网 4096x3080 5.6um GS ≈ CMV12000 类; 同步修正 pixel_um=5.6; pixel_um 2.74 -> 5.6",
+      "confidence": "high"
+    },
+    "UB12M3EAU30-30M/C": {
+      "sensor": "GMAX3412",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GMAX3412 4096x3072 3.4um; peer UB12M3ED already GMAX3412",
+      "confidence": "high"
+    },
+    "TS21MCXP12-230M/C": {
+      "sensor": "GSPRINT4521",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GSPRINT4521 21MP 5120x4096 4.5um exact",
+      "confidence": "high"
+    },
+    "HS21MCXP12-230M/C": {
+      "sensor": "GSPRINT4521",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GSPRINT4521 21MP 5120x4096 4.5um exact (HS 高速同芯)",
+      "confidence": "high"
+    },
+    "TS25MCXP-85M": {
+      "sensor": "PYTHON25K",
+      "chip_vendor": "onsemi",
+      "source": "onsemi PYTHON 25K / VITA-25K 5120x5120 4.5um APS-H exact",
+      "confidence": "high"
+    },
+    "TTS152MPCXP10-16M/C": {
+      "sensor": "GMAX32152",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GMAX32152 152MP 3.2um 16544x9200 exact",
+      "confidence": "high"
+    },
+    "TTS245MSCXP12-12M/C": {
+      "sensor": "IMX811",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX811 245.7MP 2.81um 19200x12800 exact library match",
+      "confidence": "high"
+    },
+    "UA1MCAGV-113M": {
+      "sensor": "IMX568",
+      "chip_vendor": "Sony",
+      "source": "user confirm table UA1MCAGV-113M Sony IMX568 1272x798",
+      "confidence": "high"
+    }
+  },
+  "jai": {
+    "LQ-201-CL": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "LT-200-CL": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "SW-2001Q-CL": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "SW-2001T-CL": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "LQ-401-CL": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "LT-400-CL": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "WAL-2001-GE": {
+      "sensor": "KLI-4104",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KLI-4104 2K 12.5um"
+    }
+  },
+  "luster": {
+    "CB1000-GE1K-15S": {
+      "sensor": "KLI-10203",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KLI-10203 1K 12.5um"
+    },
+    "CB1000-GE1K-80S": {
+      "sensor": "KLI-10203",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KLI-10203 1K 12.5um"
+    },
+    "CB1000-GE2K-40S": {
+      "sensor": "KLI-4104",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KLI-4104 2K 12.5um"
+    },
+    "CB2000-CG640-1000NS-20": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "CB2000-GE640-100ST-00": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    }
+  },
+  "microview": {
+    "CDD-A300-U3C721": {
+      "sensor": "AR0135",
+      "chip_vendor": "onsemi",
+      "source": "onsemi AR0135 VGA 4.0um"
+    },
+    "CDD-A300-U3M721": {
+      "sensor": "AR0135",
+      "chip_vendor": "onsemi",
+      "source": "onsemi AR0135 VGA 4.0um"
+    },
+    "CDD-A301-GC350": {
+      "sensor": "AR0135",
+      "chip_vendor": "onsemi",
+      "source": "onsemi AR0135 VGA 4.0um"
+    },
+    "CDD-A301-GM350": {
+      "sensor": "AR0135",
+      "chip_vendor": "onsemi",
+      "source": "onsemi AR0135 VGA 4.0um"
+    }
+  },
+  "mindvision": {
+    "MV-SUA2000M-90": {
+      "sensor": "IMX183",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX183 20MP BSI 2.4um"
+    },
+    "MV-SUA2000C-90": {
+      "sensor": "IMX183",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX183 20MP BSI 2.4um"
+    },
+    "MV-SUA1600M-90": {
+      "sensor": "IMX206",
+      "chip_vendor": "Sony",
+      "source": "16MP 1/2.3 1.34um → IMX206 (was IMX571)",
+      "confidence": "medium_high"
+    },
+    "MV-SUA1600C-90": {
+      "sensor": "IMX206",
+      "chip_vendor": "Sony",
+      "source": "16MP 1/2.3 1.34um → IMX206 (was IMX571)",
+      "confidence": "medium_high"
+    },
+    "MV-SUA1000M-90": {
+      "sensor": "IMX415",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX415 10MP 1.45um"
+    },
+    "MV-SUA1000C-90": {
+      "sensor": "IMX415",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX415 10MP 1.45um"
+    },
+    "MV-SUA231GM-90": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MV-SUA231GC-90": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MV-SUA230GM-90": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MV-SUA230GC-90": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MV-SUA202GM-90": {
+      "sensor": "PYTHON2000",
+      "chip_vendor": "onsemi",
+      "source": "onsemi PYTHON2000 1920x1200@4.8 (datasheet; library was wrong)",
+      "confidence": "medium_high"
+    },
+    "MV-SUA202GC-90": {
+      "sensor": "PYTHON2000",
+      "chip_vendor": "onsemi",
+      "source": "onsemi PYTHON2000 1920x1200@4.8 (datasheet; library was wrong)",
+      "confidence": "medium_high"
+    },
+    "MV-SUA33GM-90": {
+      "sensor": "AR0135",
+      "chip_vendor": "onsemi",
+      "source": "onsemi AR0135 VGA 4.0um"
+    },
+    "MV-SUA33GC-90": {
+      "sensor": "AR0135",
+      "chip_vendor": "onsemi",
+      "source": "onsemi AR0135 VGA 4.0um"
+    },
+    "MV-GE2000M-90": {
+      "sensor": "IMX183",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX183 20MP BSI 2.4um"
+    },
+    "MV-GE2000C-90": {
+      "sensor": "IMX183",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX183 20MP BSI 2.4um"
+    },
+    "MV-GE1600M-90": {
+      "sensor": "IMX206",
+      "chip_vendor": "Sony",
+      "source": "16MP 1/2.3 1.34um → IMX206 (was IMX571)",
+      "confidence": "medium_high"
+    },
+    "MV-GE1600C-90": {
+      "sensor": "IMX206",
+      "chip_vendor": "Sony",
+      "source": "16MP 1/2.3 1.34um → IMX206 (was IMX571)",
+      "confidence": "medium_high"
+    },
+    "MV-GE1000M-90": {
+      "sensor": "IMX415",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX415 10MP 1.45um"
+    },
+    "MV-GE1000C-90": {
+      "sensor": "IMX415",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX415 10MP 1.45um"
+    },
+    "MV-GE231GM-90": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MV-GE231GC-90": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MV-GE202GM-90": {
+      "sensor": "PYTHON2000",
+      "chip_vendor": "onsemi",
+      "source": "onsemi PYTHON2000 1920x1200@4.8 (datasheet; library was wrong)",
+      "confidence": "medium_high"
+    },
+    "MV-GE202GC-90": {
+      "sensor": "PYTHON2000",
+      "chip_vendor": "onsemi",
+      "source": "onsemi PYTHON2000 1920x1200@4.8 (datasheet; library was wrong)",
+      "confidence": "medium_high"
+    },
+    "MV-SUA2000M": {
+      "sensor": "IMX183",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX183 20MP BSI 2.4um"
+    },
+    "MV-SUA2000C": {
+      "sensor": "IMX183",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX183 20MP BSI 2.4um"
+    },
+    "MV-SUA1600M": {
+      "sensor": "IMX206",
+      "chip_vendor": "Sony",
+      "source": "16MP 1/2.3 1.34um → IMX206 (was IMX571)",
+      "confidence": "medium_high"
+    },
+    "MV-SUA1600C": {
+      "sensor": "IMX206",
+      "chip_vendor": "Sony",
+      "source": "16MP 1/2.3 1.34um → IMX206 (was IMX571)",
+      "confidence": "medium_high"
+    },
+    "MV-SUA1000M": {
+      "sensor": "IMX415",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX415 10MP 1.45um"
+    },
+    "MV-SUA1000C": {
+      "sensor": "IMX415",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX415 10MP 1.45um"
+    },
+    "MV-SUA231GM": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MV-SUA231GC": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MV-SUA230GM": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MV-SUA230GC": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MV-SUA202GM": {
+      "sensor": "PYTHON2000",
+      "chip_vendor": "onsemi",
+      "source": "onsemi PYTHON2000 1920x1200@4.8 (datasheet; library was wrong)",
+      "confidence": "medium_high"
+    },
+    "MV-SUA202GC": {
+      "sensor": "PYTHON2000",
+      "chip_vendor": "onsemi",
+      "source": "onsemi PYTHON2000 1920x1200@4.8 (datasheet; library was wrong)",
+      "confidence": "medium_high"
+    },
+    "MV-SUA33GM": {
+      "sensor": "AR0135",
+      "chip_vendor": "onsemi",
+      "source": "onsemi AR0135 VGA 4.0um"
+    },
+    "MV-SUA33GC": {
+      "sensor": "AR0135",
+      "chip_vendor": "onsemi",
+      "source": "onsemi AR0135 VGA 4.0um"
+    },
+    "MV-GE2002C": {
+      "sensor": "IMX183",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX183 20MP BSI 2.4um"
+    },
+    "MV-GE2000M": {
+      "sensor": "IMX183",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX183 20MP BSI 2.4um"
+    },
+    "MV-GE2000C": {
+      "sensor": "IMX183",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX183 20MP BSI 2.4um"
+    },
+    "MV-GE1600M": {
+      "sensor": "IMX206",
+      "chip_vendor": "Sony",
+      "source": "16MP 1/2.3 1.34um → IMX206 (was IMX571)",
+      "confidence": "medium_high"
+    },
+    "MV-GE1600C": {
+      "sensor": "IMX206",
+      "chip_vendor": "Sony",
+      "source": "16MP 1/2.3 1.34um → IMX206 (was IMX571)",
+      "confidence": "medium_high"
+    },
+    "MV-GE1000M": {
+      "sensor": "IMX415",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX415 10MP 1.45um"
+    },
+    "MV-GE1000C": {
+      "sensor": "IMX415",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX415 10MP 1.45um"
+    },
+    "MV-GE231GM": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MV-GE231GC": {
+      "sensor": "IMX174",
+      "chip_vendor": "Sony",
+      "source": "Sony IMX174/IMX249 1920x1200 5.86um"
+    },
+    "MV-GE202GM": {
+      "sensor": "PYTHON2000",
+      "chip_vendor": "onsemi",
+      "source": "onsemi PYTHON2000 1920x1200@4.8 (datasheet; library was wrong)",
+      "confidence": "medium_high"
+    },
+    "MV-GE202GC": {
+      "sensor": "PYTHON2000",
+      "chip_vendor": "onsemi",
+      "source": "onsemi PYTHON2000 1920x1200@4.8 (datasheet; library was wrong)",
+      "confidence": "medium_high"
+    },
+    "MV-GEL10I": {
+      "sensor": "KLI-10203",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KLI-10203 1K 12.5um"
+    },
+    "MV-GEL20I": {
+      "sensor": "KLI-4104",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KLI-4104 2K 12.5um"
+    },
+    "MV-GEL41M": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "4K 7um → GL7004",
+      "confidence": "medium"
+    },
+    "MV-GEL83BM": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "8K 7um → GL7008",
+      "confidence": "medium"
+    },
+    "MV-GELM41M": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "4K 7um → GL7004",
+      "confidence": "medium"
+    },
+    "MV-PEL83DM": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "8K 7um → GL7008",
+      "confidence": "medium"
+    },
+    "MV-PXL164BM": {
+      "sensor": "EV2S16K4",
+      "chip_vendor": "Teledyne e2v",
+      "source": "Teledyne e2v EV2S16K4 16K 5um"
+    },
+    "MV-PXL164M": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "MV-XGL162M": {
+      "sensor": "GLT5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GLT5016 16K TDI 5um"
+    },
+    "MV-XGL163C": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "16K 3.5um → GL3516",
+      "confidence": "medium"
+    },
+    "MV-XGL163M": {
+      "sensor": "GL3516",
+      "chip_vendor": "Gpixel",
+      "source": "16K 3.5um → GL3516",
+      "confidence": "medium"
+    },
+    "MV-XGL164M": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "MV-XGL82M": {
+      "sensor": "GLT5009",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GLT5009 8K TDI 5um"
+    },
+    "MV-XGL83C": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "8K 7um → GL7008",
+      "confidence": "medium"
+    },
+    "MV-XGL83M": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "8K 7um → GL7008",
+      "confidence": "medium"
+    },
+    "MV-XGLC83C-T4-90": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "8K 7um → GL7008",
+      "confidence": "medium"
+    },
+    "MV-XGLC83DM-T4-90": {
+      "sensor": "GL7008",
+      "chip_vendor": "Gpixel",
+      "source": "8K 7um → GL7008",
+      "confidence": "medium"
+    },
+    "MV-SUA34GM": {
+      "sensor": "PYTHON300",
+      "chip_vendor": "onsemi",
+      "source": "VGA 4.8um → PYTHON300 (was AR0135)",
+      "confidence": "medium_high"
+    },
+    "MV-SUA34GC": {
+      "sensor": "PYTHON300",
+      "chip_vendor": "onsemi",
+      "source": "VGA 4.8um → PYTHON300 (was AR0135)",
+      "confidence": "medium_high"
+    },
+    "MV-GE34GM": {
+      "sensor": "PYTHON300",
+      "chip_vendor": "onsemi",
+      "source": "VGA 4.8um → PYTHON300 (was AR0135)",
+      "confidence": "medium_high"
+    },
+    "MV-GE34GC": {
+      "sensor": "PYTHON300",
+      "chip_vendor": "onsemi",
+      "source": "VGA 4.8um → PYTHON300 (was AR0135)",
+      "confidence": "medium_high"
+    },
+    "MV-GE33GM": {
+      "sensor": "KAI-0340",
+      "chip_vendor": "onsemi",
+      "source": "VGA ~7.4–8um → KAI-0340 class (was AR0135)",
+      "confidence": "medium_high"
+    },
+    "MV-GE33GC": {
+      "sensor": "KAI-0340",
+      "chip_vendor": "onsemi",
+      "source": "VGA ~7.4–8um → KAI-0340 class (was AR0135)",
+      "confidence": "medium_high"
+    },
+    "MV-GELM44C": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "4K 7um → GL7004",
+      "confidence": "medium"
+    },
+    "MV-GELM44C-T2R": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "4K 7um → GL7004",
+      "confidence": "medium"
+    },
+    "MV-GELM44M": {
+      "sensor": "GL7004",
+      "chip_vendor": "Gpixel",
+      "source": "4K 7um → GL7004",
+      "confidence": "medium"
+    },
+    "MV-XGL42M": {
+      "sensor": "GLT5008BSI",
+      "chip_vendor": "Gpixel",
+      "source": "4K-class TDI 5um → GLT5008BSI family",
+      "confidence": "medium"
+    },
+    "MV-SUA135GM": {
+      "sensor": "Mira130",
+      "chip_vendor": "ams",
+      "source": "英文站 mindvision.ltd + EN datasheet MV-QR-CP-19-0308 A1: Sensor=1/4in CMOS (无PN), Pixel=2.7um, 1.3MP, Resolution=1280x1080@120.5FPS, Global, Mono, USB3. 不写 AR0135。onsemi AR0135 为 1/3in 1280x960@3.75um，与 EN 规格书不符。规格更接近 ams Mira130 (1280x1080 / 2.7um / 1/4in / GS)。",
+      "confidence": "medium_high"
+    }
+  },
+  "ned": {
+    "RMSL16K76CP": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um"
+    }
+  },
+  "opt": {
+    "OPT-CL1-M2-G3-01": {
+      "sensor": "KLI-2113",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi/Kodak KLI-2113 2K 14um"
+    },
+    "OPT-CL1-M4-G3-01": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "OPT-CL1-M4-G3-03": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "OPT-CL1-C4-G3-03": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K trilinear variant"
+    },
+    "OPT-CL1-M4-L3-03": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "OPT-CL1-M4-L3-04": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "OPT-CL1-C4-L3-01": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K trilinear variant"
+    },
+    "OPT-CL1-M4-XG3-01": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "OPT-CL1-M4-XG3-02": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "OPT-CL1-M4-XG3-03": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "OPT-CL1-M4-XG3-05": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K line scan"
+    },
+    "OPT-CL1-C4-XG3-01": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K trilinear variant"
+    },
+    "OPT-CL1-C4-XG3-02": {
+      "sensor": "DR-4K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 4K trilinear variant"
+    },
+    "OPT-CL1-M8-L3-01": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K line scan"
+    },
+    "OPT-CL1-M8-L3-02": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K line scan"
+    },
+    "OPT-CL1-C8-L3-01": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K trilinear variant"
+    },
+    "OPT-CL1-M8-XG3-01": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K line scan"
+    },
+    "OPT-CL1-M8-XG3-02": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K line scan"
+    },
+    "OPT-CL1-C8-XG3-01": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K trilinear variant"
+    },
+    "OPT-CL1-C8-XG3-02": {
+      "sensor": "DR-8K-7",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 8K trilinear variant"
+    },
+    "OPT-CL1-M16-L-01": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um"
+    },
+    "OPT-CL1-M16-L3-01": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um"
+    },
+    "OPT-CL1-C16-L3-01": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um dual"
+    },
+    "OPT-CL1-M16-XG3-01": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um"
+    },
+    "OPT-CL1-M16-XG3-02": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um"
+    },
+    "OPT-CL1-M16-XG3-05": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um"
+    },
+    "OPT-CL1-C16-XG3-01": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um dual"
+    },
+    "OPT-CL1-C16-XG3-02": {
+      "sensor": "DR-16K-3.5",
+      "chip_vendor": "ams/CMOSIS",
+      "source": "ams Dragster 16K 3.5um dual"
+    }
+  },
+  "princeton": {
+    "KURO 2048B KURO 2048B": {
+      "sensor": "KAI-4022",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KAI-4022 4MP 11um CCD"
+    }
+  },
+  "touptek": {
+    "SWIR334KMB-U110": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR335KMB-U200": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR335KMB-UMV": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR336KMB-UMV": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR333KMB-E1019-U240": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR333KMB-E1222-U270": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR339KMB-E0417-CL700": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR339KMB-E0417-U700": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMA-CL1000": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMA-CL500": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMA-CL700": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMB-10G": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMB-CL1000": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMB-CL500": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMB-CL700": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMB-G125": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMB-G125-C0": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMB-G350": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMB-G700": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMB-GMV": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMB-U700": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMB-U700-C0": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR331KMB-UMV": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR339KMB-CL700": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR339KMB-CL700-H": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "SWIR2048L3A-CL80K": {
+      "sensor": "KLI-4104",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KLI-4104 2K 12.5um"
+    },
+    "sNIRII640A-U3-10G (即将推出)": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    },
+    "sNIRII640B-U3": {
+      "sensor": "Gobi-640",
+      "chip_vendor": "Unknown",
+      "source": "SWIR InGaAs 640x512 15um"
+    }
+  },
+  "tucsen": {
+    "Dhyana 401A-G": {
+      "sensor": "KAI-4022",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KAI-4022 4MP 11um CCD"
+    },
+    "Dhyana 95 V2": {
+      "sensor": "KAI-4022",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KAI-4022 4MP 11um CCD"
+    },
+    "Dhyana XF95": {
+      "sensor": "KAI-4022",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KAI-4022 4MP 11um CCD"
+    },
+    "Dhyana XV95": {
+      "sensor": "KAI-4022",
+      "chip_vendor": "onsemi/KAI",
+      "source": "onsemi KAI-4022 4MP 11um CCD"
+    }
+  },
+  "vieworks": {
+    "VT-16K5X2-E300": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    },
+    "VT-16K5X2-H300": {
+      "sensor": "GL5016",
+      "chip_vendor": "Gpixel",
+      "source": "Gpixel GL5016 16K 5um"
+    }
+  },
+  "sszn": {
+    "Solis B0465": [
+      "GSENSE2020BSI",
+      "Gpixel",
+      "2048x2048 6.5um sCMOS"
+    ],
+    "Solis B0555": [
+      "GSPRINT5514BSI",
+      "Gpixel",
+      "2560x2048 5.5um BSI global shutter"
+    ],
+    "Solis B0555 PRO": [
+      "GSPRINT5514BSI",
+      "Gpixel",
+      "2560x2048 5.5um BSI global shutter"
+    ],
+    "Solis B518": [
+      "GSENSE_18um_BSI",
+      "Gpixel",
+      "800x600 18um custom BSI sCMOS"
+    ],
+    "SH6-2101": [
+      "GSPRINT4521",
+      "Gpixel",
+      "5120x4096 4.5um 1000fps"
+    ],
+    "SH6-802": [
+      "GSPRINT4521",
+      "Gpixel",
+      "4096x2048 4.5um (ROI of 4521)"
+    ],
+    "SH6-201": [
+      "GSPRINT4510",
+      "Gpixel",
+      "2048x1024 9.0um (binned 4510)"
+    ],
+    "SH6-204": [
+      "GSPRINT4510",
+      "Gpixel",
+      "2048x1024 9.0um (binned 4510)"
+    ],
+    "SH6-207": [
+      "GSPRINT4510",
+      "Gpixel",
+      "2048x1024 9.0um (binned 4510)"
+    ],
+    "SH6-502S": [
+      "GSPRINT4521",
+      "Gpixel",
+      "2560x1920 (ROI of 4521)"
+    ],
+    "SH6-503S": [
+      "GSPRINT4521",
+      "Gpixel",
+      "2560x1920 (ROI of 4521)"
+    ],
+    "SH6-504": [
+      "GSPRINT4521",
+      "Gpixel",
+      "2560x2016 (ROI of 4521)"
+    ],
+    "SH6-505": [
+      "GSPRINT4521",
+      "Gpixel",
+      "2560x2016 (ROI of 4521)"
+    ],
+    "SH3-101": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 14.6um"
+    ],
+    "SH3-103": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 3000fps"
+    ],
+    "SH3-105": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 5000fps"
+    ],
+    "SH3-108": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 8000fps"
+    ],
+    "SH3-502": [
+      "GSPRINT4521",
+      "Gpixel",
+      "2560x1920 2000fps (ROI of 4521)"
+    ],
+    "SH6-109": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 14.6um 9500fps"
+    ],
+    "SH6-113": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 14.6um 13800fps"
+    ],
+    "SH6-116": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 15800fps"
+    ],
+    "SH2-201": [
+      "GSPRINT4510",
+      "Gpixel",
+      "1920x1080 1200fps"
+    ],
+    "SH2-202": [
+      "GSPRINT4510",
+      "Gpixel",
+      "1920x1080 2200fps"
+    ],
+    "SH2-203": [
+      "GSPRINT4510",
+      "Gpixel",
+      "1920x1080 3200fps"
+    ],
+    "SH8-120": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 20000fps"
+    ],
+    "SH8-125": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 25000fps"
+    ],
+    "SH8-130": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x800 36000fps"
+    ],
+    "SHS-101": [
+      "GSENSE2020BSI",
+      "Gpixel",
+      "1280x864 10um 1800fps"
+    ],
+    "SHS-103": [
+      "GSENSE2020BSI",
+      "Gpixel",
+      "1280x864 3600fps"
+    ],
+    "SHS-201": [
+      "GSPRINT4510",
+      "Gpixel",
+      "1920x1080 1100fps"
+    ],
+    "SHS-202": [
+      "GSPRINT4510",
+      "Gpixel",
+      "920x1080 2250fps"
+    ],
+    "AIR-501": [
+      "GSPRINT5514BSI",
+      "Gpixel",
+      "2560x2048 5.5um 1000fps"
+    ]
+  },
+  "revealer": {
+    "G2110M/C_Pro": [
+      "GSPRINT4521",
+      "Gpixel",
+      "5120x4096 1000fps"
+    ],
+    "G2110M_Pro": [
+      "GSPRINT4521",
+      "Gpixel",
+      "5120x4096 1000fps"
+    ],
+    "G2110C_Pro": [
+      "GSPRINT4521",
+      "Gpixel",
+      "5120x4096 1000fps"
+    ],
+    "G536M/C_Pro": [
+      "GSPRINT4521",
+      "Gpixel",
+      "2560x2016 3600fps ROI"
+    ],
+    "G536M_Pro": [
+      "GSPRINT4521",
+      "Gpixel",
+      "2560x2016 3600fps ROI"
+    ],
+    "G536C_Pro": [
+      "GSPRINT4521",
+      "Gpixel",
+      "2560x2016 3600fps ROI"
+    ],
+    "G820M/C_Pro": [
+      "GSPRINT4521",
+      "Gpixel",
+      "4096x2048 2000fps ROI"
+    ],
+    "G820M_Pro": [
+      "GSPRINT4521",
+      "Gpixel",
+      "4096x2048 2000fps ROI"
+    ],
+    "G820C_Pro": [
+      "GSPRINT4521",
+      "Gpixel",
+      "4096x2048 2000fps ROI"
+    ],
+    "GR210M": [
+      "GSPRINT4510",
+      "Gpixel",
+      "1920x1088 9um 1000fps"
+    ],
+    "GR220M": [
+      "GSPRINT4510",
+      "Gpixel",
+      "1920x1088 9um 2200fps"
+    ],
+    "M220M/CPro": [
+      "GSPRINT4510",
+      "Gpixel",
+      "1920x1080 2200fps"
+    ],
+    "M230M/CPro": [
+      "GSPRINT4510",
+      "Gpixel",
+      "1920x1080 3200fps"
+    ],
+    "NEO16M/C": [
+      "GSPRINT2001BSI",
+      "Gpixel",
+      "1280x1024 20um 16000fps"
+    ],
+    "NEO20M/C": [
+      "GSPRINT2001BSI",
+      "Gpixel",
+      "1280x1024 20um 20000fps"
+    ],
+    "NEO25M/C": [
+      "GSPRINT2001BSI",
+      "Gpixel",
+      "1280x1024 20um 25000fps"
+    ],
+    "NEO Mini 06 M/C": [
+      "GSPRINT2001BSI",
+      "Gpixel",
+      "1280x1024 6000fps"
+    ],
+    "NEO Mini09M/C": [
+      "GSPRINT2001BSI",
+      "Gpixel",
+      "1280x1024 9000fps"
+    ],
+    "NEO Mini12M/C": [
+      "GSPRINT2001BSI",
+      "Gpixel",
+      "1280x1024 12500fps"
+    ],
+    "ACE40M/C": [
+      "GSPRINT_CUSTOM_28um",
+      "Gpixel",
+      "1280x1024 28um 40000fps"
+    ],
+    "ACE50M/C": [
+      "GSPRINT_CUSTOM_28um",
+      "Gpixel",
+      "1280x800 28um 50000fps"
+    ],
+    "ACE65M/C": [
+      "GSPRINT_CUSTOM_28um",
+      "Gpixel",
+      "1280x1024 28um 65000fps"
+    ],
+    "S1305M/C": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 5000fps"
+    ],
+    "S1307M/C": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 7000fps"
+    ],
+    "S1310M/C": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 10000fps"
+    ],
+    "S1315M/C": [
+      "GSPRINT4501",
+      "Gpixel",
+      "1280x1024 15000fps"
+    ],
+    "Qbit 4610": [
+      "GSPRINT5514BSI",
+      "Gpixel",
+      "4096x2304 4.6um 120fps sCMOS"
+    ]
+  }
+}

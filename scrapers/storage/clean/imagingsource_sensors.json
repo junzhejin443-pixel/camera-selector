@@ -1,0 +1,3609 @@
+[
+  {
+    "sensor": "AR0521",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5",
+    "pixel_um": 2.2,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 32,
+    "brands": "Imaging Source",
+    "series": "32U; 33G; 33U; 37U; Board-32U; Board-37U; Board-47G; Visus; Visus-IP67",
+    "camera_models": "Imaging Source:DFK 32AUR0521; Imaging Source:DFK 32BUR0521; Imaging Source:DFK 33GR0521; Imaging Source:DFK 33UR0521; Imaging Source:DFK 37AUR0521; Imaging Source:DFK 37BUR0521; Imaging Source:DFM 32UR0521-ML; Imaging Source:DFM 32UR0521-MLA; Imaging Source:DFM 32UR0521-MLPB; Imaging Source:DFM 37UR0521-ML; Imaging Source:DFM 47GR0521; Imaging Source:DFM 47GR0521-ML; Imaging Source:DFM 47GR0521-MLP; Imaging Source:DFM 47GR0521-P; Imaging Source:DMK 32AUR0521; Imaging Source:DMK 32BUR0521; Imaging Source:DMK 33GR0521; Imaging Source:DMK 33UR0521; Imaging Source:DMK 37AUR0521; Imaging Source:DMK 37BUR0521; Imaging Source:DMM 32UR0521-ML; Imaging Source:DMM 32UR0521-MLA; Imaging Source:DMM 32UR0521-MLPB; Imaging Source:DMM 37UR0521-ML; Imaging Source:DMM 47GR0521; Imaging Source:DMM 47GR0521-ML; Imaging Source:DMM 47GR0521-MLP; Imaging Source:DMM 47GR0521-P; Imaging Source:ViC 43GR0521; Imaging Source:ViC 47GR0521-I67; Imaging Source:ViM 43GR0521; Imaging Source:ViM 47GR0521-I67",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 32AUR0521",
+        "series": "32U",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/32u/dfk32aur0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 32BUR0521",
+        "series": "32U",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/32u/dfk32bur0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GR0521",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gr0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UR0521",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ur0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUR0521",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aur0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUR0521",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bur0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 32UR0521-ML",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dfm32ur0521ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 32UR0521-MLA",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dfm32ur0521mla/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 32UR0521-MLPB",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dfm32ur0521mlpb/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UR0521-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ur0521ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GR0521",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gr0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GR0521-ML",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gr0521ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GR0521-MLP",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gr0521mlp/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GR0521-P",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gr0521p/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 32AUR0521",
+        "series": "32U",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/32u/dmk32aur0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 32BUR0521",
+        "series": "32U",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/32u/dmk32bur0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GR0521",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gr0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UR0521",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ur0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUR0521",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aur0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUR0521",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bur0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 32UR0521-ML",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dmm32ur0521ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 32UR0521-MLA",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dmm32ur0521mla/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 32UR0521-MLPB",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dmm32ur0521mlpb/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UR0521-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ur0521ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GR0521",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gr0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GR0521-ML",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gr0521ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GR0521-MLP",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gr0521mlp/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GR0521-P",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gr0521p/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViC 43GR0521",
+        "series": "Visus",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus/vic43gr0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViC 47GR0521-I67",
+        "series": "Visus-IP67",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus-ip67/vic47gr0521i67/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViM 43GR0521",
+        "series": "Visus",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus/vim43gr0521/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViM 47GR0521-I67",
+        "series": "Visus-IP67",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus-ip67/vim47gr0521i67/"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0234",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.6",
+    "pixel_um": 3.0,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.4; 2.3",
+    "camera_count": 30,
+    "brands": "Imaging Source",
+    "series": "32U; 33G; 33U; 37U; Board-32U; Board-37U",
+    "camera_models": "Imaging Source:DFK 32AUR0234; Imaging Source:DFK 32AUVR024; Imaging Source:DFK 32BUR0234; Imaging Source:DFK 32BUVR024; Imaging Source:DFK 33GR0234; Imaging Source:DFK 33UR0234; Imaging Source:DFK 37AUR0234; Imaging Source:DFK 37BUR0234; Imaging Source:DFM 32UR0234-ML; Imaging Source:DFM 32UR0234-MLA; Imaging Source:DFM 32UR0234-MLPB; Imaging Source:DFM 32UVR024-ML; Imaging Source:DFM 32UVR024-MLA; Imaging Source:DFM 32UVR024-MLPB; Imaging Source:DFM 37UR0234-ML; Imaging Source:DMK 32AUR0234; Imaging Source:DMK 32AUVR024; Imaging Source:DMK 32BUR0234; Imaging Source:DMK 32BUVR024; Imaging Source:DMK 33GR0234; Imaging Source:DMK 33UR0234; Imaging Source:DMK 37AUR0234; Imaging Source:DMK 37BUR0234; Imaging Source:DMM 32UR0234-ML; Imaging Source:DMM 32UR0234-MLA; Imaging Source:DMM 32UR0234-MLPB; Imaging Source:DMM 32UVR024-ML; Imaging Source:DMM 32UVR024-MLA; Imaging Source:DMM 32UVR024-MLPB; Imaging Source:DMM 37UR0234-ML",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 32AUR0234",
+        "series": "32U",
+        "interface": "USB3",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/32u/dfk32aur0234/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 32AUVR024",
+        "series": "32U",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/32u/dfk32auvr024/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 32BUR0234",
+        "series": "32U",
+        "interface": "USB3",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/32u/dfk32bur0234/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 32BUVR024",
+        "series": "32U",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/32u/dfk32buvr024/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GR0234",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gr0234/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UR0234",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 100.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ur0234/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUR0234",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 100.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aur0234/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUR0234",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 100.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bur0234/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 32UR0234-ML",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dfm32ur0234ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 32UR0234-MLA",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dfm32ur0234mla/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 32UR0234-MLPB",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dfm32ur0234mlpb/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 32UVR024-ML",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dfm32uvr024ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 32UVR024-MLA",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dfm32uvr024mla/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 32UVR024-MLPB",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dfm32uvr024mlpb/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UR0234-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 100.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ur0234ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 32AUR0234",
+        "series": "32U",
+        "interface": "USB3",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/32u/dmk32aur0234/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 32AUVR024",
+        "series": "32U",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/32u/dmk32auvr024/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 32BUR0234",
+        "series": "32U",
+        "interface": "USB3",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/32u/dmk32bur0234/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 32BUVR024",
+        "series": "32U",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/32u/dmk32buvr024/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GR0234",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gr0234/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UR0234",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 100.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ur0234/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUR0234",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 100.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aur0234/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUR0234",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 100.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bur0234/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 32UR0234-ML",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dmm32ur0234ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 32UR0234-MLA",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dmm32ur0234mla/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 32UR0234-MLPB",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dmm32ur0234mlpb/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 32UVR024-ML",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dmm32uvr024ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 32UVR024-MLA",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dmm32uvr024mla/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 32UVR024-MLPB",
+        "series": "Board-32U",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/board/32u/dmm32uvr024mlpb/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UR0234-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 100.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ur0234ml/"
+      }
+    ]
+  },
+  {
+    "sensor": "AR2020",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/1.8",
+    "pixel_um": 1.4,
+    "res_w": 5120,
+    "res_h": 3840,
+    "res_text": "5120x3840",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "19.7",
+    "camera_count": 18,
+    "brands": "Imaging Source",
+    "series": "37U; Board-37U; Board-47G; Visus; Visus-IP67",
+    "camera_models": "Imaging Source:DFK 37AUR2020; Imaging Source:DFK 37BUR2020; Imaging Source:DFM 37UR2020-ML; Imaging Source:DFM 47GR2020; Imaging Source:DFM 47GR2020-ML; Imaging Source:DFM 47GR2020-MLP; Imaging Source:DFM 47GR2020-P; Imaging Source:DMK 37AUR2020; Imaging Source:DMK 37BUR2020; Imaging Source:DMM 37UR2020-ML; Imaging Source:DMM 47GR2020; Imaging Source:DMM 47GR2020-ML; Imaging Source:DMM 47GR2020-MLP; Imaging Source:DMM 47GR2020-P; Imaging Source:ViC 43GR2020; Imaging Source:ViC 47GR2020-I67; Imaging Source:ViM 43GR2020; Imaging Source:ViM 47GR2020-I67",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUR2020",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aur2020/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUR2020",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bur2020/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UR2020-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ur2020ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GR2020",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gr2020/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GR2020-ML",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gr2020ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GR2020-MLP",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gr2020mlp/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GR2020-P",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gr2020p/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUR2020",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aur2020/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUR2020",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bur2020/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UR2020-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ur2020ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GR2020",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gr2020/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GR2020-ML",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gr2020ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GR2020-MLP",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gr2020mlp/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GR2020-P",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gr2020p/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViC 43GR2020",
+        "series": "Visus",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus/vic43gr2020/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViC 47GR2020-I67",
+        "series": "Visus-IP67",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus-ip67/vic47gr2020i67/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViM 43GR2020",
+        "series": "Visus",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus/vim43gr2020/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViM 47GR2020-I67",
+        "series": "Visus-IP67",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 19.7,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus-ip67/vim47gr2020i67/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX568",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 2.74,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 18,
+    "brands": "Imaging Source",
+    "series": "37U; Board-37U; Board-47G; Visus; Visus-IP67",
+    "camera_models": "Imaging Source:DFK 37AUX568; Imaging Source:DFK 37BUX568; Imaging Source:DFM 37UX568-ML; Imaging Source:DFM 47GX568; Imaging Source:DFM 47GX568-ML; Imaging Source:DFM 47GX568-MLP; Imaging Source:DFM 47GX568-P; Imaging Source:DMK 37AUX568; Imaging Source:DMK 37BUX568; Imaging Source:DMM 37UX568-ML; Imaging Source:DMM 47GX568; Imaging Source:DMM 47GX568-ML; Imaging Source:DMM 47GX568-MLP; Imaging Source:DMM 47GX568-P; Imaging Source:ViC 43GX568; Imaging Source:ViC 47GX568-I67; Imaging Source:ViM 43GX568; Imaging Source:ViM 47GX568-I67",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUX568",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aux568/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUX568",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bux568/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UX568-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ux568ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GX568",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gx568/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GX568-ML",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gx568ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GX568-MLP",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gx568mlp/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GX568-P",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gx568p/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUX568",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aux568/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUX568",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bux568/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UX568-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ux568ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GX568",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gx568/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GX568-ML",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gx568ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GX568-MLP",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gx568mlp/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GX568-P",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gx568p/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViC 43GX568",
+        "series": "Visus",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus/vic43gx568/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViC 47GX568-I67",
+        "series": "Visus-IP67",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus-ip67/vic47gx568i67/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViM 43GX568",
+        "series": "Visus",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus/vim43gx568/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViM 47GX568-I67",
+        "series": "Visus-IP67",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus-ip67/vim47gx568i67/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 2.4,
+    "res_w": 3072,
+    "res_h": 2048,
+    "res_text": "3072x2048",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.3",
+    "camera_count": 12,
+    "brands": "Imaging Source",
+    "series": "33G; 33U; 37U; Board-37U",
+    "camera_models": "Imaging Source:DFK 33GX178; Imaging Source:DFK 33GX178e; Imaging Source:DFK 33UX178; Imaging Source:DFK 37AUX178; Imaging Source:DFK 37BUX178; Imaging Source:DFM 37UX178-ML; Imaging Source:DMK 33GX178; Imaging Source:DMK 33GX178e; Imaging Source:DMK 33UX178; Imaging Source:DMK 37AUX178; Imaging Source:DMK 37BUX178; Imaging Source:DMM 37UX178-ML",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX178",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx178/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX178e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx178e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX178",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux178/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUX178",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aux178/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUX178",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bux178/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UX178-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ux178ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX178",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx178/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX178e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx178e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX178",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux178/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUX178",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aux178/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUX178",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bux178/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UX178-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ux178ml/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono; Polarization",
+    "mp_variants": "5.0",
+    "camera_count": 12,
+    "brands": "Imaging Source",
+    "series": "33G-Polarsens; 33U; 33U-Polarsens; 37U; Board-37U",
+    "camera_models": "Imaging Source:DFK 33UX250; Imaging Source:DFK 37AUX250; Imaging Source:DFK 37BUX250; Imaging Source:DFM 37UX250-ML; Imaging Source:DMK 33UX250; Imaging Source:DMK 37AUX250; Imaging Source:DMK 37BUX250; Imaging Source:DMM 37UX250-ML; Imaging Source:DYK 33GX250; Imaging Source:DYK 33UX250; Imaging Source:DZK 33GX250; Imaging Source:DZK 33UX250",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX250",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux250/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUX250",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aux250/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUX250",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bux250/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UX250-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ux250ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX250",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux250/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUX250",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aux250/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUX250",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bux250/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UX250-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ux250ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DYK 33GX250",
+        "series": "33G-Polarsens",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/unique/33g-polarsens/dyk33gx250/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DYK 33UX250",
+        "series": "33U-Polarsens",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/unique/33u-polarsens/dyk33ux250/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DZK 33GX250",
+        "series": "33G-Polarsens",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/unique/33g-polarsens/dzk33gx250/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DZK 33UX250",
+        "series": "33U-Polarsens",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/unique/33u-polarsens/dzk33ux250/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 12,
+    "brands": "Imaging Source",
+    "series": "33G; 33U; 37U; Board-37U",
+    "camera_models": "Imaging Source:DFK 33GX264; Imaging Source:DFK 33GX264e; Imaging Source:DFK 33UX264; Imaging Source:DFK 37AUX264; Imaging Source:DFK 37BUX264; Imaging Source:DFM 37UX264-ML; Imaging Source:DMK 33GX264; Imaging Source:DMK 33GX264e; Imaging Source:DMK 33UX264; Imaging Source:DMK 37AUX264; Imaging Source:DMK 37BUX264; Imaging Source:DMM 37UX264-ML",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX264",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx264/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX264e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx264e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX264",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux264/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUX264",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aux264/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUX264",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bux264/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UX264-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ux264ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX264",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx264/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX264e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx264e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX264",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux264/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUX264",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aux264/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUX264",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bux264/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UX264-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ux264ml/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.1",
+    "camera_count": 12,
+    "brands": "Imaging Source",
+    "series": "33G; 33U; 37U; Board-37U",
+    "camera_models": "Imaging Source:DFK 33GX265; Imaging Source:DFK 33GX265e; Imaging Source:DFK 33UX265; Imaging Source:DFK 37AUX265; Imaging Source:DFK 37BUX265; Imaging Source:DFM 37UX265-ML; Imaging Source:DMK 33GX265; Imaging Source:DMK 33GX265e; Imaging Source:DMK 33UX265; Imaging Source:DMK 37AUX265; Imaging Source:DMK 37BUX265; Imaging Source:DMM 37UX265-ML",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX265",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx265/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX265e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx265e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX265",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux265/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUX265",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aux265/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUX265",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bux265/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UX265-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ux265ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX265",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx265/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX265e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx265e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX265",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux265/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUX265",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aux265/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUX265",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bux265/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UX265-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ux265ml/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX290",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.8",
+    "pixel_um": 2.9,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.1",
+    "camera_count": 12,
+    "brands": "Imaging Source",
+    "series": "33G; 33U; 37U; Board-37U",
+    "camera_models": "Imaging Source:DFK 33GX290; Imaging Source:DFK 33GX290e; Imaging Source:DFK 33UX290; Imaging Source:DFK 37AUX290; Imaging Source:DFK 37BUX290; Imaging Source:DFM 37UX290-ML; Imaging Source:DMK 33GX290; Imaging Source:DMK 33GX290e; Imaging Source:DMK 33UX290; Imaging Source:DMK 37AUX290; Imaging Source:DMK 37BUX290; Imaging Source:DMM 37UX290-ML",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX290",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 56.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx290/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX290e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 56.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx290e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX290",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 143.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux290/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUX290",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 143.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aux290/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUX290",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 143.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bux290/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UX290-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 143.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ux290ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX290",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 56.0,
+        "color": "Mono",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx290/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX290e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 56.0,
+        "color": "Mono",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx290e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX290",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 143.0,
+        "color": "Mono",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux290/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUX290",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 143.0,
+        "color": "Mono",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aux290/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUX290",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 143.0,
+        "color": "Mono",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bux290/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UX290-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 143.0,
+        "color": "Mono",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ux290ml/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX676",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.6",
+    "pixel_um": 2.0,
+    "res_w": 3536,
+    "res_h": 3536,
+    "res_text": "3536x3536",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.5",
+    "camera_count": 12,
+    "brands": "Imaging Source",
+    "series": "Board-47G; Visus; Visus-IP67",
+    "camera_models": "Imaging Source:DFM 47GX676; Imaging Source:DFM 47GX676-ML; Imaging Source:DFM 47GX676-MLP; Imaging Source:DFM 47GX676-P; Imaging Source:DMM 47GX676; Imaging Source:DMM 47GX676-ML; Imaging Source:DMM 47GX676-MLP; Imaging Source:DMM 47GX676-P; Imaging Source:ViC 43GX676; Imaging Source:ViC 47GX676-I67; Imaging Source:ViM 43GX676; Imaging Source:ViM 47GX676-I67",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GX676",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.5,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gx676/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GX676-ML",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.5,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gx676ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GX676-MLP",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.5,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gx676mlp/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GX676-P",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.5,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gx676p/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GX676",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.5,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gx676/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GX676-ML",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.5,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gx676ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GX676-MLP",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.5,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gx676mlp/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GX676-P",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.5,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gx676p/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViC 43GX676",
+        "series": "Visus",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.5,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus/vic43gx676/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViC 47GX676-I67",
+        "series": "Visus-IP67",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.5,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus-ip67/vic47gx676i67/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViM 43GX676",
+        "series": "Visus",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.5,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus/vim43gx676/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViM 47GX676-I67",
+        "series": "Visus-IP67",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.5,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus-ip67/vim47gx676i67/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX900",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3.1",
+    "pixel_um": 2.25,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.1",
+    "camera_count": 12,
+    "brands": "Imaging Source",
+    "series": "Board-47G; Visus; Visus-IP67",
+    "camera_models": "Imaging Source:DFM 47GX900; Imaging Source:DFM 47GX900-ML; Imaging Source:DFM 47GX900-MLP; Imaging Source:DFM 47GX900-P; Imaging Source:DMM 47GX900; Imaging Source:DMM 47GX900-ML; Imaging Source:DMM 47GX900-MLP; Imaging Source:DMM 47GX900-P; Imaging Source:ViC 43GX900; Imaging Source:ViC 47GX900-I67; Imaging Source:ViM 43GX900; Imaging Source:ViM 47GX900-I67",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GX900",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gx900/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GX900-ML",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gx900ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GX900-MLP",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gx900mlp/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 47GX900-P",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dfm47gx900p/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GX900",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gx900/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GX900-ML",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gx900ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GX900-MLP",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gx900mlp/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 47GX900-P",
+        "series": "Board-47G",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/47g/dmm47gx900p/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViC 43GX900",
+        "series": "Visus",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus/vic43gx900/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViC 47GX900-I67",
+        "series": "Visus-IP67",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus-ip67/vic47gx900i67/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViM 43GX900",
+        "series": "Visus",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus/vim43gx900/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "ViM 47GX900-I67",
+        "series": "Visus-IP67",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/visus-ip67/vim47gx900i67/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7",
+    "pixel_um": 1.85,
+    "res_w": 4000,
+    "res_h": 3000,
+    "res_text": "4000x3000",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 10,
+    "brands": "Imaging Source",
+    "series": "33G; 33U; 37U; Board-37U",
+    "camera_models": "Imaging Source:DFK 33GX226; Imaging Source:DFK 33UX226; Imaging Source:DFK 37AUX226; Imaging Source:DFK 37BUX226; Imaging Source:DFM 37UX226-ML; Imaging Source:DMK 33GX226; Imaging Source:DMK 33UX226; Imaging Source:DMK 37AUX226; Imaging Source:DMK 37BUX226; Imaging Source:DMM 37UX226-ML",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX226",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx226/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX226",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux226/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUX226",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aux226/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUX226",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bux226/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UX226-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ux226ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX226",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx226/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX226",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux226/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUX226",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aux226/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUX226",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bux226/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UX226-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ux226ml/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.6",
+    "camera_count": 10,
+    "brands": "Imaging Source",
+    "series": "33G; 33U; 37U; Board-37U",
+    "camera_models": "Imaging Source:DFK 33GX273; Imaging Source:DFK 33UX273; Imaging Source:DFK 37AUX273; Imaging Source:DFK 37BUX273; Imaging Source:DFM 37UX273-ML; Imaging Source:DMK 33GX273; Imaging Source:DMK 33UX273; Imaging Source:DMK 37AUX273; Imaging Source:DMK 37BUX273; Imaging Source:DMM 37UX273-ML",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX273",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx273/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX273",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 238.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux273/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUX273",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 238.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aux273/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUX273",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 238.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bux273/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UX273-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 238.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ux273ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX273",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx273/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX273",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 238.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux273/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUX273",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 238.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aux273/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUX273",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 238.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bux273/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UX273-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 238.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ux273ml/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX287",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9",
+    "pixel_um": 6.9,
+    "res_w": 720,
+    "res_h": 540,
+    "res_text": "720x540",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.4",
+    "camera_count": 10,
+    "brands": "Imaging Source",
+    "series": "33G; 33U; 37U; Board-37U",
+    "camera_models": "Imaging Source:DFK 33GX287; Imaging Source:DFK 33UX287; Imaging Source:DFK 37AUX287; Imaging Source:DFK 37BUX287; Imaging Source:DFM 37UX287-ML; Imaging Source:DMK 33GX287; Imaging Source:DMK 33UX287; Imaging Source:DMK 37AUX287; Imaging Source:DMK 37BUX287; Imaging Source:DMM 37UX287-ML",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX287",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 300.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx287/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX287",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 539.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux287/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUX287",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 539.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aux287/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUX287",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 539.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bux287/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UX287-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 539.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ux287ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX287",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 300.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx287/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX287",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 539.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux287/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUX287",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 539.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aux287/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUX287",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 539.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bux287/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UX287-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 539.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ux287ml/"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0134",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3",
+    "pixel_um": 3.75,
+    "res_w": 1280,
+    "res_h": 960,
+    "res_text": "1280x960",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.2",
+    "camera_count": 8,
+    "brands": "Imaging Source",
+    "series": "2U; 33G; Board-2U",
+    "camera_models": "Imaging Source:DFK 33GR0134; Imaging Source:DFK 42AUC03; Imaging Source:DFK 42BUC03; Imaging Source:DFM 42BUC03-ML; Imaging Source:DMK 33GR0134; Imaging Source:DMK 42AUC03; Imaging Source:DMK 42BUC03; Imaging Source:DMM 42BUC03-ML",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GR0134",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 70.0,
+        "color": "Color",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gr0134/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 42AUC03",
+        "series": "2U",
+        "interface": "USB3",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/2u/dfk42auc03/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 42BUC03",
+        "series": "2U",
+        "interface": "USB3",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/2u/dfk42buc03/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 42BUC03-ML",
+        "series": "Board-2U",
+        "interface": "USB3",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/board/2u/dfm42buc03ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GR0134",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 70.0,
+        "color": "Mono",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gr0134/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 42AUC03",
+        "series": "2U",
+        "interface": "USB3",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/2u/dmk42auc03/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 42BUC03",
+        "series": "2U",
+        "interface": "USB3",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/2u/dmk42buc03/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 42BUC03-ML",
+        "series": "Board-2U",
+        "interface": "USB3",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/board/2u/dmm42buc03ml/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.1",
+    "camera_count": 8,
+    "brands": "Imaging Source",
+    "series": "33U; 37U; Board-37U",
+    "camera_models": "Imaging Source:DFK 33UX252; Imaging Source:DFK 37AUX252; Imaging Source:DFK 37BUX252; Imaging Source:DFM 37UX252-ML; Imaging Source:DMK 33UX252; Imaging Source:DMK 37AUX252; Imaging Source:DMK 37BUX252; Imaging Source:DMM 37UX252-ML",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX252",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux252/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUX252",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 119.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aux252/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUX252",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 119.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bux252/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UX252-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 119.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ux252ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX252",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux252/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37AUX252",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 119.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37aux252/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 37BUX252",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 119.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dmk37bux252/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 37UX252-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 119.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dmm37ux252ml/"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0135",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3",
+    "pixel_um": 3.75,
+    "res_w": 1280,
+    "res_h": 960,
+    "res_text": "1280x960",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.2",
+    "camera_count": 6,
+    "brands": "Imaging Source",
+    "series": "27U; Board-27U",
+    "camera_models": "Imaging Source:DFK 27AUR0135; Imaging Source:DFK 27BUR0135; Imaging Source:DFM 27UR0135-ML; Imaging Source:DMK 27AUR0135; Imaging Source:DMK 27BUR0135; Imaging Source:DMM 27UR0135-ML",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 27AUR0135",
+        "series": "27U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/27u/dfk27aur0135/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 27BUR0135",
+        "series": "27U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/27u/dfk27bur0135/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 27UR0135-ML",
+        "series": "Board-27U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/board/27u/dfm27ur0135ml/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 27AUR0135",
+        "series": "27U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/27u/dmk27aur0135/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 27BUR0135",
+        "series": "27U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/27u/dmk27bur0135/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMM 27UR0135-ML",
+        "series": "Board-27U",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.2,
+        "url": "https://www.theimagingsource.com/en-us/product/board/27u/dmm27ur0135ml/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 6,
+    "brands": "Imaging Source",
+    "series": "33G; 33U",
+    "camera_models": "Imaging Source:DFK 33GX174; Imaging Source:DFK 33GX174e; Imaging Source:DFK 33UX174; Imaging Source:DMK 33GX174; Imaging Source:DMK 33GX174e; Imaging Source:DMK 33UX174",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX174",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx174/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX174e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx174e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX174",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 162.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux174/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX174",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx174/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX174e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx174e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX174",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 162.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux174/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 6,
+    "brands": "Imaging Source",
+    "series": "33G; 33U",
+    "camera_models": "Imaging Source:DFK 33GX249; Imaging Source:DFK 33GX249e; Imaging Source:DFK 33UX249; Imaging Source:DMK 33GX249; Imaging Source:DMK 33GX249e; Imaging Source:DMK 33UX249",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX249",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx249/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX249e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx249e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX249",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 48.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux249/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX249",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx249/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX249e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx249e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX249",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 48.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux249/"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON1300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2",
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 6,
+    "brands": "Imaging Source",
+    "series": "33G; 33U",
+    "camera_models": "Imaging Source:DFK 33GP1300; Imaging Source:DFK 33GP1300e; Imaging Source:DFK 33UP1300; Imaging Source:DMK 33GP1300; Imaging Source:DMK 33GP1300e; Imaging Source:DMK 33UP1300",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GP1300",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gp1300/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GP1300e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gp1300e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UP1300",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 210.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33up1300/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GP1300",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gp1300/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GP1300e",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gp1300e/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UP1300",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 210.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33up1300/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX462",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.8",
+    "pixel_um": 2.9,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "2.1",
+    "camera_count": 5,
+    "brands": "Imaging Source",
+    "series": "33G; 33U; 37U; Board-37U",
+    "camera_models": "Imaging Source:DFK 33GX462; Imaging Source:DFK 33UX462; Imaging Source:DFK 37AUX462; Imaging Source:DFK 37BUX462; Imaging Source:DFM 37UX462-ML",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX462",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 56.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx462/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX462",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 143.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux462/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37AUX462",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 143.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37aux462/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 37BUX462",
+        "series": "37U",
+        "interface": "USB3",
+        "fps": 143.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/37u/dfk37bux462/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFM 37UX462-ML",
+        "series": "Board-37U",
+        "interface": "USB3",
+        "fps": 143.0,
+        "color": "Color",
+        "mp": 2.1,
+        "url": "https://www.theimagingsource.com/en-us/product/board/37u/dfm37ux462ml/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.0",
+    "camera_count": 4,
+    "brands": "Imaging Source",
+    "series": "33G; 33U",
+    "camera_models": "Imaging Source:DFK 33GX183; Imaging Source:DFK 33UX183; Imaging Source:DMK 33GX183; Imaging Source:DMK 33UX183",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX183",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx183/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX183",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux183/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX183",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx183/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX183",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux183/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.8",
+    "camera_count": 4,
+    "brands": "Imaging Source",
+    "series": "38G; 38U",
+    "camera_models": "Imaging Source:DFK 38GX267-a; Imaging Source:DFK 38UX267; Imaging Source:DMK 38GX267-a; Imaging Source:DMK 38UX267",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 38GX267-a",
+        "series": "38G",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 8.8,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38g/dfk38gx267a/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 38UX267",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 8.8,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dfk38ux267/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 38GX267-a",
+        "series": "38G",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 8.8,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38g/dmk38gx267a/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 38UX267",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 8.8,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dmk38ux267/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.3",
+    "camera_count": 4,
+    "brands": "Imaging Source",
+    "series": "38G; 38U",
+    "camera_models": "Imaging Source:DFK 38GX304-a; Imaging Source:DFK 38UX304; Imaging Source:DMK 38GX304-a; Imaging Source:DMK 38UX304",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 38GX304-a",
+        "series": "38G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38g/dfk38gx304a/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 38UX304",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 26.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dfk38ux304/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 38GX304-a",
+        "series": "38G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38g/dmk38gx304a/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 38UX304",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 26.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dmk38ux304/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5320,
+    "res_h": 4600,
+    "res_text": "5320x4600",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.5",
+    "camera_count": 4,
+    "brands": "Imaging Source",
+    "series": "38G; 38U",
+    "camera_models": "Imaging Source:DFK 38GX540-a; Imaging Source:DFK 38UX540; Imaging Source:DMK 38GX540-a; Imaging Source:DMK 38UX540",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 38GX540-a",
+        "series": "38G",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38g/dfk38gx540a/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 38UX540",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dfk38ux540/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 38GX540-a",
+        "series": "38G",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38g/dmk38gx540a/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 38UX540",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dmk38ux540/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX541",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4504,
+    "res_h": 4504,
+    "res_text": "4504x4504",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.3",
+    "camera_count": 4,
+    "brands": "Imaging Source",
+    "series": "38G; 38U",
+    "camera_models": "Imaging Source:DFK 38GX541-a; Imaging Source:DFK 38UX541; Imaging Source:DMK 38GX541-a; Imaging Source:DMK 38UX541",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 38GX541-a",
+        "series": "38G",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": "Color",
+        "mp": 20.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38g/dfk38gx541a/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 38UX541",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 20.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dfk38ux541/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 38GX541-a",
+        "series": "38G",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": "Mono",
+        "mp": 20.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38g/dmk38gx541a/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 38UX541",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 20.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dmk38ux541/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX542",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 5320,
+    "res_h": 3032,
+    "res_text": "5320x3032",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.1",
+    "camera_count": 4,
+    "brands": "Imaging Source",
+    "series": "38G; 38U",
+    "camera_models": "Imaging Source:DFK 38GX542-a; Imaging Source:DFK 38UX542; Imaging Source:DMK 38GX542-a; Imaging Source:DMK 38UX542",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 38GX542-a",
+        "series": "38G",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": "Color",
+        "mp": 16.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38g/dfk38gx542a/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 38UX542",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 16.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dfk38ux542/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 38GX542-a",
+        "series": "38G",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": "Mono",
+        "mp": 16.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38g/dmk38gx542a/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 38UX542",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 16.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dmk38ux542/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX545",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1",
+    "pixel_um": 2.74,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.3",
+    "camera_count": 4,
+    "brands": "Imaging Source",
+    "series": "33G; 33U",
+    "camera_models": "Imaging Source:DFK 33GX545; Imaging Source:DFK 33UX545; Imaging Source:DMK 33GX545; Imaging Source:DMK 33UX545",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX545",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx545/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX545",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux545/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX545",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx545/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX545",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux545/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX546",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3",
+    "pixel_um": 2.74,
+    "res_w": 2840,
+    "res_h": 2840,
+    "res_text": "2840x2840",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.1",
+    "camera_count": 4,
+    "brands": "Imaging Source",
+    "series": "33G; 33U",
+    "camera_models": "Imaging Source:DFK 33GX546; Imaging Source:DFK 33UX546; Imaging Source:DMK 33GX546; Imaging Source:DMK 33UX546",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX546",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx546/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX546",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux546/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX546",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx546/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX546",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux546/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX547",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 2.74,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 4,
+    "brands": "Imaging Source",
+    "series": "33G; 33U",
+    "camera_models": "Imaging Source:DFK 33GX547; Imaging Source:DFK 33UX547; Imaging Source:DMK 33GX547; Imaging Source:DMK 33UX547",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33GX547",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dfk33gx547/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 33UX547",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dfk33ux547/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX547",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx547/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33UX547",
+        "series": "33U",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33u/dmk33ux547/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.3",
+    "camera_count": 2,
+    "brands": "Imaging Source",
+    "series": "38U",
+    "camera_models": "Imaging Source:DFK 38UX253; Imaging Source:DMK 38UX253",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 38UX253",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dfk38ux253/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 38UX253",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dmk38ux253/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX255",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.8",
+    "camera_count": 2,
+    "brands": "Imaging Source",
+    "series": "38U",
+    "camera_models": "Imaging Source:DFK 38UX255; Imaging Source:DMK 38UX255",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DFK 38UX255",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 42.0,
+        "color": "Color",
+        "mp": 8.8,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dfk38ux255/"
+      },
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 38UX255",
+        "series": "38U",
+        "interface": "USB3",
+        "fps": 42.0,
+        "color": "Mono",
+        "mp": 8.8,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/38u/dmk38ux255/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX236",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.8",
+    "pixel_um": 2.8,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Rolling",
+    "color_variants": "Mono",
+    "mp_variants": "2.3",
+    "camera_count": 1,
+    "brands": "Imaging Source",
+    "series": "33G",
+    "camera_models": "Imaging Source:DMK 33GX236",
+    "sources": "theimagingsource.com",
+    "cameras": [
+      {
+        "brand": "Imaging Source",
+        "model": "DMK 33GX236",
+        "series": "33G",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.theimagingsource.com/en-us/product/industrial/33g/dmk33gx236/"
+      }
+    ]
+  }
+]

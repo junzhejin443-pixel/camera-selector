@@ -1,0 +1,4593 @@
+[
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "26.21",
+    "camera_count": 12,
+    "brands": "大恒图像",
+    "series": "MARS; ME2P",
+    "camera_models": "大恒图像:MARS-2625-150X2C-NF; 大恒图像:MARS-2625-150X2M-NF; 大恒图像:ME2P-2621-15U3C; 大恒图像:ME2P-2621-15U3M; 大恒图像:ME2P-2621-15U3M NIR; 大恒图像:ME2P-2621-4GC-P; 大恒图像:ME2P-2621-4GC-P-HF8; 大恒图像:ME2P-2621-4GC-P-VF8; 大恒图像:ME2P-2621-4GM-P; 大恒图像:ME2P-2621-4GM-P NIR; 大恒图像:ME2P-2621-4GM-P-HF8; 大恒图像:ME2P-2621-4GM-P-VF8",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2625-150X2C-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 150.1,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://en.daheng-imaging.com/show-949-3224-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2625-150X2M-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 150.1,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://en.daheng-imaging.com/show-949-3225-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-2621-15U3C",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 15.1,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://en.daheng-imaging.com/show-109-3050-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-2621-15U3M",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 15.1,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://en.daheng-imaging.com/show-109-3051-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-2621-15U3M NIR",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 15.1,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://en.daheng-imaging.com/show-109-3071-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-2621-4GC-P",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 4.5,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://en.daheng-imaging.com/show-108-2070-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-2621-4GC-P-HF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 4.5,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://en.daheng-imaging.com/show-108-2087-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-2621-4GC-P-VF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 4.5,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://en.daheng-imaging.com/show-108-2088-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-2621-4GM-P",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 4.5,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://en.daheng-imaging.com/show-108-2071-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-2621-4GM-P NIR",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 4.5,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://en.daheng-imaging.com/show-108-3048-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-2621-4GM-P-HF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 4.5,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://en.daheng-imaging.com/show-108-2085-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-2621-4GM-P-VF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 4.5,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://en.daheng-imaging.com/show-108-2089-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2509",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.5,
+    "res_w": 4200,
+    "res_h": 2160,
+    "res_text": "4200x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "9.05; 9.07",
+    "camera_count": 12,
+    "brands": "大恒图像",
+    "series": "MARS; ME2P",
+    "camera_models": "大恒图像:MARS-900-120GTC; 大恒图像:MARS-900-120GTC-NF; 大恒图像:MARS-900-120GTM; 大恒图像:MARS-900-120GTM-NF; 大恒图像:ME2P-900-13GC-P; 大恒图像:ME2P-900-13GC-P-HF8; 大恒图像:ME2P-900-13GC-P-VF8; 大恒图像:ME2P-900-13GM-P; 大恒图像:ME2P-900-13GM-P-HF8; 大恒图像:ME2P-900-13GM-P-VF8; 大恒图像:ME2P-900-43U3C; 大恒图像:ME2P-900-43U3M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-900-120GTC",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 120.36,
+        "color": "Color",
+        "mp": 9.05,
+        "url": "https://en.daheng-imaging.com/show-939-3137-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-900-120GTC-NF",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 120.36,
+        "color": "Color",
+        "mp": 9.05,
+        "url": "https://en.daheng-imaging.com/show-939-3345-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-900-120GTM",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 120.36,
+        "color": "Mono",
+        "mp": 9.05,
+        "url": "https://en.daheng-imaging.com/show-939-3138-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-900-120GTM-NF",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 120.36,
+        "color": "Mono",
+        "mp": 9.05,
+        "url": "https://en.daheng-imaging.com/show-939-3344-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-900-13GC-P",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 9.07,
+        "url": "https://en.daheng-imaging.com/show-108-2060-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-900-13GC-P-HF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 9.07,
+        "url": "https://en.daheng-imaging.com/show-108-2073-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-900-13GC-P-VF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 9.07,
+        "url": "https://en.daheng-imaging.com/show-108-2074-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-900-13GM-P",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 9.07,
+        "url": "https://en.daheng-imaging.com/show-108-2061-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-900-13GM-P-HF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 9.07,
+        "url": "https://en.daheng-imaging.com/show-108-2072-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-900-13GM-P-VF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 9.07,
+        "url": "https://en.daheng-imaging.com/show-108-2076-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-900-43U3C",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 43.5,
+        "color": "Color",
+        "mp": 9.07,
+        "url": "https://en.daheng-imaging.com/show-109-3089-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-900-43U3M",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 43.5,
+        "color": "Mono",
+        "mp": 9.07,
+        "url": "https://en.daheng-imaging.com/show-109-3090-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2518",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1\"",
+    "pixel_um": 2.5,
+    "res_w": 4508,
+    "res_h": 4096,
+    "res_text": "4508x4096",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "18.42; 18.45; 18.46",
+    "camera_count": 12,
+    "brands": "大恒图像",
+    "series": "MARS; ME2P",
+    "camera_models": "大恒图像:MARS-1840-63GTC; 大恒图像:MARS-1840-63GTC-NF; 大恒图像:MARS-1840-63GTM; 大恒图像:MARS-1840-63GTM-NF; 大恒图像:ME2P-1840-21U3C; 大恒图像:ME2P-1840-21U3M; 大恒图像:ME2P-1840-6GC-P; 大恒图像:ME2P-1840-6GC-P-HF8; 大恒图像:ME2P-1840-6GC-P-VF8; 大恒图像:ME2P-1840-6GM-P; 大恒图像:ME2P-1840-6GM-P-HF8; 大恒图像:ME2P-1840-6GM-P-VF8",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1840-63GTC",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 63.78,
+        "color": "Color",
+        "mp": 18.42,
+        "url": "https://en.daheng-imaging.com/show-939-3140-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1840-63GTC-NF",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 63.78,
+        "color": "Color",
+        "mp": 18.42,
+        "url": "https://en.daheng-imaging.com/show-939-3349-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1840-63GTM",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 63.78,
+        "color": "Mono",
+        "mp": 18.42,
+        "url": "https://en.daheng-imaging.com/show-939-3139-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1840-63GTM-NF",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 63.78,
+        "color": "Mono",
+        "mp": 18.42,
+        "url": "https://en.daheng-imaging.com/show-939-3348-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1840-21U3C",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 21.4,
+        "color": "Color",
+        "mp": 18.45,
+        "url": "https://en.daheng-imaging.com/show-109-3091-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1840-21U3M",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 21.4,
+        "color": "Mono",
+        "mp": 18.45,
+        "url": "https://en.daheng-imaging.com/show-109-3056-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1840-6GC-P",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 6.4,
+        "color": "Color",
+        "mp": 18.46,
+        "url": "https://en.daheng-imaging.com/show-108-2066-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1840-6GC-P-HF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 6.4,
+        "color": "Color",
+        "mp": 18.46,
+        "url": "https://en.daheng-imaging.com/show-108-2082-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1840-6GC-P-VF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 6.4,
+        "color": "Color",
+        "mp": 18.46,
+        "url": "https://en.daheng-imaging.com/show-108-2083-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1840-6GM-P",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 6.4,
+        "color": "Mono",
+        "mp": 18.46,
+        "url": "https://en.daheng-imaging.com/show-108-2067-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1840-6GM-P-HF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 6.4,
+        "color": "Mono",
+        "mp": 18.46,
+        "url": "https://en.daheng-imaging.com/show-108-2081-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1840-6GM-P-VF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 6.4,
+        "color": "Mono",
+        "mp": 18.46,
+        "url": "https://en.daheng-imaging.com/show-108-2084-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 1.85,
+    "res_w": 4024,
+    "res_h": 3036,
+    "res_text": "4024x3036",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.22",
+    "camera_count": 12,
+    "brands": "大恒图像",
+    "series": "MER2; MER3; VEN",
+    "camera_models": "大恒图像:MER2-1220-32U3C-L; 大恒图像:MER2-1220-32U3M-L; 大恒图像:MER2-1220-9GC; 大恒图像:MER2-1220-9GC-P; 大恒图像:MER2-1220-9GC-W90-S90; 大恒图像:MER2-1220-9GM; 大恒图像:MER2-1220-9GM-P; 大恒图像:MER2-1220-9GM-W90-S90; 大恒图像:MER3-1220-24G3C-P; 大恒图像:MER3-1220-24G3M-P; 大恒图像:VEN-1220-32U3C-FPC; 大恒图像:VEN-1220-32U3M-FPC",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-1220-32U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 32.3,
+        "color": "Color",
+        "mp": 12.22,
+        "url": "https://en.daheng-imaging.com/show-107-2048-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-1220-32U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 32.3,
+        "color": "Mono",
+        "mp": 12.22,
+        "url": "https://en.daheng-imaging.com/show-107-2049-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-1220-9GC",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 9.63,
+        "color": "Color",
+        "mp": 12.22,
+        "url": "https://en.daheng-imaging.com/show-104-1912-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-1220-9GC-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 9.63,
+        "color": "Color",
+        "mp": 12.22,
+        "url": "https://en.daheng-imaging.com/show-92-1957-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-1220-9GC-W90-S90",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 9.63,
+        "color": "Color",
+        "mp": 12.22,
+        "url": "https://en.daheng-imaging.com/show-104-3281-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-1220-9GM",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 9.63,
+        "color": "Mono",
+        "mp": 12.22,
+        "url": "https://en.daheng-imaging.com/show-104-1910-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-1220-9GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 9.63,
+        "color": "Mono",
+        "mp": 12.22,
+        "url": "https://en.daheng-imaging.com/show-92-1958-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-1220-9GM-W90-S90",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 9.63,
+        "color": "Mono",
+        "mp": 12.22,
+        "url": "https://en.daheng-imaging.com/show-104-3282-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1220-24G3C-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 12.22,
+        "url": "https://en.daheng-imaging.com/show-957-3239-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1220-24G3M-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 12.22,
+        "url": "https://en.daheng-imaging.com/show-957-3240-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "VEN-1220-32U3C-FPC",
+        "series": "VEN",
+        "interface": "FPC",
+        "fps": 32.3,
+        "color": "Color",
+        "mp": 12.22,
+        "url": "https://en.daheng-imaging.com/show-93-3208-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "VEN-1220-32U3M-FPC",
+        "series": "VEN",
+        "interface": "FPC",
+        "fps": 32.3,
+        "color": "Mono",
+        "mp": 12.22,
+        "url": "https://en.daheng-imaging.com/show-93-3207-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.56",
+    "camera_count": 12,
+    "brands": "大恒图像",
+    "series": "MER2; VEN",
+    "camera_models": "大恒图像:MER2-160-227U3C; 大恒图像:MER2-160-227U3C-L; 大恒图像:MER2-160-227U3M; 大恒图像:MER2-160-227U3M-L; 大恒图像:MER2-160-249U3C-HS; 大恒图像:MER2-160-249U3M-HS; 大恒图像:MER2-160-75GC; 大恒图像:MER2-160-75GC-P; 大恒图像:MER2-160-75GM; 大恒图像:MER2-160-75GM-P; 大恒图像:VEN-160-227U3C-FPC; 大恒图像:VEN-160-227U3M-FPC",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-160-227U3C",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 227.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-106-1969-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-160-227U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 227.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-107-2031-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-160-227U3M",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 227.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-106-1968-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-160-227U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 227.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-107-2030-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-160-249U3C-HS",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 249.2,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-106-3194-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-160-249U3M-HS",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 249.2,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-106-3193-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-160-75GC",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 75.6,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-104-1894-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-160-75GC-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 75.6,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-92-1933-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-160-75GM",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 75.6,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-104-1893-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-160-75GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 75.6,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-92-1932-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "VEN-160-227U3C-FPC",
+        "series": "VEN",
+        "interface": "FPC",
+        "fps": 227.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-93-3206-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "VEN-160-227U3M-FPC",
+        "series": "VEN",
+        "interface": "FPC",
+        "fps": 227.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-93-3205-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON1300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono; NIR",
+    "mp_variants": "1.31",
+    "camera_count": 11,
+    "brands": "大恒图像",
+    "series": "MER; MER2",
+    "camera_models": "大恒图像:MER-131-210U3C; 大恒图像:MER-131-210U3C-L; 大恒图像:MER-131-210U3M; 大恒图像:MER-131-210U3M-L; 大恒图像:MER-131-75GM-P NIR; 大恒图像:MER-134-93U3C; 大恒图像:MER-134-93U3M; 大恒图像:MER2-134-90GC; 大恒图像:MER2-134-90GC-P; 大恒图像:MER2-134-90GM; 大恒图像:MER2-134-90GM-P",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER-131-210U3C",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 210.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-111-2559-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-131-210U3C-L",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 210.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-94-2637-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-131-210U3M",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 210.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-111-2556-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-131-210U3M-L",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 210.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-94-2638-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-131-75GM-P NIR",
+        "series": "MER",
+        "interface": "GigE",
+        "fps": 75.0,
+        "color": "NIR",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-105-2464-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-134-93U3C",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 93.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-111-2565-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-134-93U3M",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 93.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-111-2566-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-134-90GC",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-104-3064-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-134-90GC-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-92-3068-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-134-90GM",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-104-3065-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-134-90GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-92-3069-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 10,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-231-41GC; 大恒图像:MER2-231-41GC-P; 大恒图像:MER2-231-41GM; 大恒图像:MER2-231-41GM-P; 大恒图像:MER2-231-41U3C; 大恒图像:MER2-231-41U3C-L; 大恒图像:MER2-231-41U3C-W90; 大恒图像:MER2-231-41U3M; 大恒图像:MER2-231-41U3M-L; 大恒图像:MER2-231-41U3M-W90",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-231-41GC",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-104-1900-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-231-41GC-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-92-1938-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-231-41GM",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-104-1901-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-231-41GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-92-1940-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-231-41U3C",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-106-1978-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-231-41U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-107-2037-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-231-41U3C-W90",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-106-3285-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-231-41U3M",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-106-1975-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-231-41U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-107-2036-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-231-41U3M-W90",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-106-3286-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 10,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-503-23GC; 大恒图像:MER2-503-23GC-P; 大恒图像:MER2-503-23GM; 大恒图像:MER2-503-23GM-P; 大恒图像:MER2-503-23GM-P POL; 大恒图像:MER2-503-36U3C; 大恒图像:MER2-503-36U3C-L; 大恒图像:MER2-503-36U3M; 大恒图像:MER2-503-36U3M POL; 大恒图像:MER2-503-36U3M-L",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-503-23GC",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 23.5,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-104-1906-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-503-23GC-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 23.5,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-92-1944-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-503-23GM",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 23.5,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-104-1904-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-503-23GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 23.5,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-92-1946-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-503-23GM-P POL",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 23.5,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-92-1948-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-503-36U3C",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-106-1991-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-503-36U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-107-2044-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-503-36U3M",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-106-1990-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-503-36U3M POL",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-106-1988-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-503-36U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-107-2045-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX287",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 6.9,
+    "res_w": 720,
+    "res_h": 540,
+    "res_text": "720x540",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.39",
+    "camera_count": 10,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-041-302GC; 大恒图像:MER2-041-302GC-P; 大恒图像:MER2-041-302GM; 大恒图像:MER2-041-302GM-P; 大恒图像:MER2-041-528U3C; 大恒图像:MER2-041-528U3C-L; 大恒图像:MER2-041-528U3M; 大恒图像:MER2-041-528U3M-L; 大恒图像:MER2-041-608U3C-HS; 大恒图像:MER2-041-608U3M-HS",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-041-302GC",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 302.3,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://en.daheng-imaging.com/show-104-1891-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-041-302GC-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 302.3,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://en.daheng-imaging.com/show-92-1929-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-041-302GM",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 302.3,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://en.daheng-imaging.com/show-104-1890-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-041-302GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 302.3,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://en.daheng-imaging.com/show-92-1921-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-041-528U3C",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 528.5,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://en.daheng-imaging.com/show-106-3092-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-041-528U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 528.5,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://en.daheng-imaging.com/show-107-3095-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-041-528U3M",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 528.5,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://en.daheng-imaging.com/show-106-3093-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-041-528U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 528.5,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://en.daheng-imaging.com/show-107-3096-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-041-608U3C-HS",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 608.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://en.daheng-imaging.com/show-106-3192-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-041-608U3M-HS",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 608.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://en.daheng-imaging.com/show-106-3191-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.29",
+    "camera_count": 10,
+    "brands": "大恒图像",
+    "series": "ME2P",
+    "camera_models": "大恒图像:ME2P-1230-23U3C; 大恒图像:ME2P-1230-23U3M; 大恒图像:ME2P-1230-30U3C-HS; 大恒图像:ME2P-1230-30U3M-HS; 大恒图像:ME2P-1230-9GC-P; 大恒图像:ME2P-1230-9GC-P-HF8; 大恒图像:ME2P-1230-9GC-P-VF8; 大恒图像:ME2P-1230-9GM-P; 大恒图像:ME2P-1230-9GM-P-HF8; 大恒图像:ME2P-1230-9GM-P-VF8",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1230-23U3C",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 23.5,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-109-2098-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1230-23U3M",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 23.5,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-109-2097-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1230-30U3C-HS",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 30.5,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-109-3325-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1230-30U3M-HS",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 30.5,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-109-3326-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1230-9GC-P",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-108-2064-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1230-9GC-P-HF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-108-2078-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1230-9GC-P-VF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-108-2079-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1230-9GM-P",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-108-2065-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1230-9GM-P-HF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-108-2077-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1230-9GM-P-VF8",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-108-2080-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX542",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 5320,
+    "res_h": 3032,
+    "res_text": "5320x3032",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.13; 16.2",
+    "camera_count": 10,
+    "brands": "大恒图像",
+    "series": "MARS; ME2S; MER3",
+    "camera_models": "大恒图像:MARS-1610-52GTC; 大恒图像:MARS-1610-52GTC-NF; 大恒图像:MARS-1610-52GTM; 大恒图像:MARS-1610-52GTM-NF; 大恒图像:ME2S-1610-24U3C; 大恒图像:ME2S-1610-24U3M; 大恒图像:MER3-1610-18G3C-P; 大恒图像:MER3-1610-18G3M-P; 大恒图像:MER3-1610-52X2C; 大恒图像:MER3-1610-52X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1610-52GTC",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://en.daheng-imaging.com/show-939-3171-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1610-52GTC-NF",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://en.daheng-imaging.com/show-939-3273-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1610-52GTM",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://en.daheng-imaging.com/show-939-3170-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1610-52GTM-NF",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://en.daheng-imaging.com/show-939-3272-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-1610-24U3C",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 24.4,
+        "color": "Color",
+        "mp": 16.13,
+        "url": "https://en.daheng-imaging.com/show-944-3127-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-1610-24U3M",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 24.4,
+        "color": "Mono",
+        "mp": 16.13,
+        "url": "https://en.daheng-imaging.com/show-944-3128-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1610-18G3C-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 16.2,
+        "url": "https://en.daheng-imaging.com/show-957-3352-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1610-18G3M-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 16.2,
+        "url": "https://en.daheng-imaging.com/show-957-3353-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1610-52X2C",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 52.58,
+        "color": "Color",
+        "mp": 16.13,
+        "url": "https://en.daheng-imaging.com/show-975-3398-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1610-52X2M",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 52.58,
+        "color": "Mono",
+        "mp": 16.13,
+        "url": "https://en.daheng-imaging.com/show-975-3397-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.4,
+    "res_w": 3088,
+    "res_h": 2064,
+    "res_text": "3088x2064",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.37",
+    "camera_count": 9,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-630-18GC; 大恒图像:MER2-630-18GC-P; 大恒图像:MER2-630-18GC-W90-S90; 大恒图像:MER2-630-18GM; 大恒图像:MER2-630-18GM-P; 大恒图像:MER2-630-18GM-W90-S90; 大恒图像:MER2-630-60U3C-L; 大恒图像:MER2-630-60U3M; 大恒图像:MER2-630-60U3M-L",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-630-18GC",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 18.45,
+        "color": "Color",
+        "mp": 6.37,
+        "url": "https://en.daheng-imaging.com/show-104-1909-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-630-18GC-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 18.45,
+        "color": "Color",
+        "mp": 6.37,
+        "url": "https://en.daheng-imaging.com/show-92-1955-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-630-18GC-W90-S90",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 18.45,
+        "color": "Color",
+        "mp": 6.37,
+        "url": "https://en.daheng-imaging.com/show-104-3169-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-630-18GM",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 18.45,
+        "color": "Mono",
+        "mp": 6.37,
+        "url": "https://en.daheng-imaging.com/show-104-1908-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-630-18GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 18.45,
+        "color": "Mono",
+        "mp": 6.37,
+        "url": "https://en.daheng-imaging.com/show-92-1956-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-630-18GM-W90-S90",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 18.45,
+        "color": "Mono",
+        "mp": 6.37,
+        "url": "https://en.daheng-imaging.com/show-104-3168-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-630-60U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 6.37,
+        "url": "https://en.daheng-imaging.com/show-107-2047-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-630-60U3M",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 6.37,
+        "url": "https://en.daheng-imaging.com/show-106-1993-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-630-60U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 6.37,
+        "url": "https://en.daheng-imaging.com/show-107-2046-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 2.4,
+    "res_w": 5496,
+    "res_h": 3672,
+    "res_text": "5496x3672",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.18",
+    "camera_count": 9,
+    "brands": "大恒图像",
+    "series": "MER2; MER3",
+    "camera_models": "大恒图像:MER2-2000-19U3C-L; 大恒图像:MER2-2000-19U3M-L; 大恒图像:MER2-2000-6GC; 大恒图像:MER2-2000-6GC-P; 大恒图像:MER2-2000-6GM; 大恒图像:MER2-2000-6GM-P; 大恒图像:MER2-2000-6GM-W90-S90; 大恒图像:MER3-2000-15G3C-P; 大恒图像:MER3-2000-15G3M-P",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-2000-19U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 19.6,
+        "color": "Color",
+        "mp": 20.18,
+        "url": "https://en.daheng-imaging.com/show-107-2050-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-2000-19U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 19.6,
+        "color": "Mono",
+        "mp": 20.18,
+        "url": "https://en.daheng-imaging.com/show-107-2052-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-2000-6GC",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 5.8,
+        "color": "Color",
+        "mp": 20.18,
+        "url": "https://en.daheng-imaging.com/show-104-1914-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-2000-6GC-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 5.8,
+        "color": "Color",
+        "mp": 20.18,
+        "url": "https://en.daheng-imaging.com/show-92-1960-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-2000-6GM",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 5.8,
+        "color": "Mono",
+        "mp": 20.18,
+        "url": "https://en.daheng-imaging.com/show-104-1913-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-2000-6GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 5.8,
+        "color": "Mono",
+        "mp": 20.18,
+        "url": "https://en.daheng-imaging.com/show-92-1959-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-2000-6GM-W90-S90",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 5.8,
+        "color": "Mono",
+        "mp": 20.18,
+        "url": "https://en.daheng-imaging.com/show-104-3284-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-2000-15G3C-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 13.92,
+        "color": "Color",
+        "mp": 20.18,
+        "url": "https://en.daheng-imaging.com/show-957-3237-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-2000-15G3M-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 13.92,
+        "color": "Mono",
+        "mp": 20.18,
+        "url": "https://en.daheng-imaging.com/show-957-3238-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX541",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4504,
+    "res_h": 4504,
+    "res_text": "4504x4504",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.29; 20.36",
+    "camera_count": 9,
+    "brands": "大恒图像",
+    "series": "MARS; ME2S; MER3",
+    "camera_models": "大恒图像:MARS-2020-42GTC; 大恒图像:MARS-2020-42GTC-NF; 大恒图像:MARS-2020-42GTM; 大恒图像:ME2S-2020-19U3C; 大恒图像:ME2S-2020-19U3M; 大恒图像:MER3-2020-14G3C-P; 大恒图像:MER3-2020-14G3M-P; 大恒图像:MER3-2020-42X2C; 大恒图像:MER3-2020-42X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2020-42GTC",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 38.3,
+        "color": "Color",
+        "mp": 20.36,
+        "url": "https://en.daheng-imaging.com/show-939-3173-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2020-42GTC-NF",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 38.3,
+        "color": "Color",
+        "mp": 20.36,
+        "url": "https://en.daheng-imaging.com/show-939-3275-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2020-42GTM",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 38.3,
+        "color": "Mono",
+        "mp": 20.36,
+        "url": "https://en.daheng-imaging.com/show-939-3172-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-2020-19U3C",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 19.4,
+        "color": "Color",
+        "mp": 20.29,
+        "url": "https://en.daheng-imaging.com/show-944-3129-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-2020-19U3M",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 19.4,
+        "color": "Mono",
+        "mp": 20.29,
+        "url": "https://en.daheng-imaging.com/show-944-3130-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-2020-14G3C-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 20.36,
+        "url": "https://en.daheng-imaging.com/show-957-3350-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-2020-14G3M-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 20.36,
+        "url": "https://en.daheng-imaging.com/show-957-3351-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-2020-42X2C",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 42.74,
+        "color": "Color",
+        "mp": 20.29,
+        "url": "https://en.daheng-imaging.com/show-975-3400-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-2020-42X2M",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 42.74,
+        "color": "Mono",
+        "mp": 20.29,
+        "url": "https://en.daheng-imaging.com/show-975-3399-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1/2\"",
+    "pixel_um": 2.5,
+    "res_w": 2600,
+    "res_h": 2160,
+    "res_text": "2600x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.6; 5.62",
+    "camera_count": 8,
+    "brands": "大恒图像",
+    "series": "MARS; ME2P; ME2S",
+    "camera_models": "大恒图像:MARS-561-207GTC; 大恒图像:MARS-561-207GTC-NF; 大恒图像:MARS-561-207GTM; 大恒图像:MARS-561-207GTM-NF; 大恒图像:ME2P-560-21GC-P; 大恒图像:ME2P-560-21GM-P; 大恒图像:ME2S-560-70U3C; 大恒图像:ME2S-560-70U3M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-561-207GTC",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 207.77,
+        "color": "Color",
+        "mp": 5.6,
+        "url": "https://en.daheng-imaging.com/show-939-3136-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-561-207GTC-NF",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 207.77,
+        "color": "Color",
+        "mp": 5.6,
+        "url": "https://en.daheng-imaging.com/show-939-3343-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-561-207GTM",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 207.77,
+        "color": "Mono",
+        "mp": 5.6,
+        "url": "https://en.daheng-imaging.com/show-939-3135-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-561-207GTM-NF",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 207.77,
+        "color": "Mono",
+        "mp": 5.6,
+        "url": "https://en.daheng-imaging.com/show-939-3342-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-560-21GC-P",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 21.0,
+        "color": "Color",
+        "mp": 5.62,
+        "url": "https://en.daheng-imaging.com/show-108-2059-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-560-21GM-P",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 21.0,
+        "color": "Mono",
+        "mp": 5.62,
+        "url": "https://en.daheng-imaging.com/show-108-2058-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-560-70U3C",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 70.3,
+        "color": "Color",
+        "mp": 5.62,
+        "url": "https://en.daheng-imaging.com/show-944-3133-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-560-70U3M",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 70.3,
+        "color": "Mono",
+        "mp": 5.62,
+        "url": "https://en.daheng-imaging.com/show-944-3134-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.15",
+    "camera_count": 8,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-302-37GC; 大恒图像:MER2-302-37GC-P; 大恒图像:MER2-302-37GM; 大恒图像:MER2-302-37GM-P; 大恒图像:MER2-302-56U3C; 大恒图像:MER2-302-56U3C-L; 大恒图像:MER2-302-56U3M; 大恒图像:MER2-302-56U3M-L",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-302-37GC",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 37.4,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-104-1902-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-302-37GC-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 37.4,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-92-1943-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-302-37GM",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 37.4,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-104-1903-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-302-37GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 37.4,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-92-1941-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-302-56U3C",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 56.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-106-1985-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-302-56U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 56.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-107-2040-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-302-56U3M",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 56.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-106-1983-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-302-56U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 56.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-107-2041-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS12000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1\"",
+    "pixel_um": 3.2,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.58",
+    "camera_count": 8,
+    "brands": "大恒图像",
+    "series": "MARS; ME2S",
+    "camera_models": "大恒图像:MARS-1261-90GTC; 大恒图像:MARS-1261-90GTC-NF; 大恒图像:MARS-1261-90GTM; 大恒图像:MARS-1261-90GTM-NF; 大恒图像:ME2S-1260-28U3C; 大恒图像:ME2S-1260-28U3M; 大恒图像:ME2S-1260-9GC-P; 大恒图像:ME2S-1260-9GM-P",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1261-90GTC",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 89.9,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://en.daheng-imaging.com/show-939-3159-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1261-90GTC-NF",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 89.9,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://en.daheng-imaging.com/show-939-3347-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1261-90GTM",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 89.9,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://en.daheng-imaging.com/show-939-3160-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1261-90GTM-NF",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 89.9,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://en.daheng-imaging.com/show-939-3346-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-1260-28U3C",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 28.0,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://en.daheng-imaging.com/show-944-3125-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-1260-28U3M",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 28.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://en.daheng-imaging.com/show-944-3126-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-1260-9GC-P",
+        "series": "ME2S",
+        "interface": "GigE",
+        "fps": 9.35,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://en.daheng-imaging.com/show-963-3213-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-1260-9GM-P",
+        "series": "ME2S",
+        "interface": "GigE",
+        "fps": 9.35,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://en.daheng-imaging.com/show-963-3214-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX992",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.4\"",
+    "pixel_um": 3.45,
+    "res_w": 2592,
+    "res_h": 2056,
+    "res_text": "2592x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "5.33",
+    "camera_count": 7,
+    "brands": "大恒图像",
+    "series": "MARS; MER3",
+    "camera_models": "大恒图像:MARS-533-134GTM-TN-SWIR F02; 大恒图像:MARS-533-134X2M-TN-SWIR F02; 大恒图像:MARS-533-170GTM-TN-SWIR F02; 大恒图像:MARS-533-170X2M-TN-SWIR F02; 大恒图像:MER3-533-134X2M-SWIR F02; 大恒图像:MER3-533-170X2M-SWIR F02; 大恒图像:MER3-533-55G3M-P-SWIR F02",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-533-134GTM-TN-SWIR F02",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 134.0,
+        "color": "Mono",
+        "mp": 5.33,
+        "url": "https://en.daheng-imaging.com/show-939-3246-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-533-134X2M-TN-SWIR F02",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 134.0,
+        "color": "Mono",
+        "mp": 5.33,
+        "url": "https://en.daheng-imaging.com/show-949-3365-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-533-170GTM-TN-SWIR F02",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 170.0,
+        "color": "Mono",
+        "mp": 5.33,
+        "url": "https://en.daheng-imaging.com/show-939-3378-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-533-170X2M-TN-SWIR F02",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 170.0,
+        "color": "Mono",
+        "mp": 5.33,
+        "url": "https://en.daheng-imaging.com/show-949-3363-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-533-134X2M-SWIR F02",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 134.12,
+        "color": "Mono",
+        "mp": 5.33,
+        "url": "https://en.daheng-imaging.com/show-975-3328-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-533-170X2M-SWIR F02",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 170.71,
+        "color": "Mono",
+        "mp": 5.33,
+        "url": "https://en.daheng-imaging.com/show-975-3327-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-533-55G3M-P-SWIR F02",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 55.0,
+        "color": "Mono",
+        "mp": 5.33,
+        "url": "https://en.daheng-imaging.com/show-957-3303-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON480",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3.6\"",
+    "pixel_um": 4.8,
+    "res_w": 808,
+    "res_h": 608,
+    "res_text": "808x608",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.49",
+    "camera_count": 7,
+    "brands": "大恒图像",
+    "series": "MER; MER2",
+    "camera_models": "大恒图像:MER-051-120U3C; 大恒图像:MER-051-120U3C-L; 大恒图像:MER-051-120U3M; 大恒图像:MER-051-120U3M-L; 大恒图像:MER2-051-120GC-P; 大恒图像:MER2-051-120GM; 大恒图像:MER2-051-120GM-P",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER-051-120U3C",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 0.49,
+        "url": "https://en.daheng-imaging.com/show-111-2554-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-051-120U3C-L",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 0.49,
+        "url": "https://en.daheng-imaging.com/show-94-2636-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-051-120U3M",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 0.49,
+        "url": "https://en.daheng-imaging.com/show-111-2610-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-051-120U3M-L",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 0.49,
+        "url": "https://en.daheng-imaging.com/show-94-2635-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-051-120GC-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 0.49,
+        "url": "https://en.daheng-imaging.com/show-92-3066-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-051-120GM",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 0.49,
+        "url": "https://en.daheng-imaging.com/show-104-3063-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-051-120GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 0.49,
+        "url": "https://en.daheng-imaging.com/show-92-3067-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 6,
+    "brands": "大恒图像",
+    "series": "MER; MER2",
+    "camera_models": "大恒图像:MER-502-79U3M POL; 大恒图像:MER2-502-79U3C; 大恒图像:MER2-502-79U3C-L; 大恒图像:MER2-502-79U3M; 大恒图像:MER2-502-79U3M POL; 大恒图像:MER2-502-79U3M-L",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER-502-79U3M POL",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 79.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-111-2589-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-502-79U3C",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 79.1,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-106-1986-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-502-79U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 79.1,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-107-2043-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-502-79U3M",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 79.1,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-106-1987-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-502-79U3M POL",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 79.1,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-106-3070-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-502-79U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 79.1,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-107-2042-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.15",
+    "camera_count": 6,
+    "brands": "大恒图像",
+    "series": "MER2; VEN",
+    "camera_models": "大恒图像:MER2-301-125U3C; 大恒图像:MER2-301-125U3C-L; 大恒图像:MER2-301-125U3M; 大恒图像:MER2-301-125U3M-L; 大恒图像:VEN-301-125U3C-FPC; 大恒图像:VEN-301-125U3M-FPC",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-301-125U3C",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 125.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-106-1979-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-301-125U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 125.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-107-2039-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-301-125U3M",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 125.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-106-1981-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-301-125U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 125.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-107-2038-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "VEN-301-125U3C-FPC",
+        "series": "VEN",
+        "interface": "FPC",
+        "fps": 125.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-93-3077-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "VEN-301-125U3M-FPC",
+        "series": "VEN",
+        "interface": "FPC",
+        "fps": 125.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://en.daheng-imaging.com/show-93-3078-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX421",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.5,
+    "res_w": 1936,
+    "res_h": 1464,
+    "res_text": "1936x1464",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.83",
+    "camera_count": 6,
+    "brands": "大恒图像",
+    "series": "MARS; MER2",
+    "camera_models": "大恒图像:MARS-280-409GTC; 大恒图像:MARS-280-409GTM; 大恒图像:MER2-280-139U3C; 大恒图像:MER2-280-139U3C-L; 大恒图像:MER2-280-139U3M; 大恒图像:MER2-280-139U3M-L",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-280-409GTC",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 409.0,
+        "color": "Color",
+        "mp": 2.83,
+        "url": "https://en.daheng-imaging.com/show-939-3253-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-280-409GTM",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 409.0,
+        "color": "Mono",
+        "mp": 2.83,
+        "url": "https://en.daheng-imaging.com/show-939-3254-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-280-139U3C",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 139.2,
+        "color": "Color",
+        "mp": 2.83,
+        "url": "https://en.daheng-imaging.com/show-106-3198-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-280-139U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 139.2,
+        "color": "Color",
+        "mp": 2.83,
+        "url": "https://en.daheng-imaging.com/show-107-3203-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-280-139U3M",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 139.2,
+        "color": "Mono",
+        "mp": 2.83,
+        "url": "https://en.daheng-imaging.com/show-106-3197-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-280-139U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 139.2,
+        "color": "Mono",
+        "mp": 2.83,
+        "url": "https://en.daheng-imaging.com/show-107-3201-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5320,
+    "res_h": 4600,
+    "res_text": "5320x4600",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.47; 24.55",
+    "camera_count": 6,
+    "brands": "大恒图像",
+    "series": "ME2S; MER3",
+    "camera_models": "大恒图像:ME2S-2440-16U3C; 大恒图像:ME2S-2440-16U3M; 大恒图像:MER3-2440-12G3C-P; 大恒图像:MER3-2440-12G3M-P; 大恒图像:MER3-2440-35X2C; 大恒图像:MER3-2440-35X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-2440-16U3C",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 16.1,
+        "color": "Color",
+        "mp": 24.55,
+        "url": "https://en.daheng-imaging.com/show-944-3131-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-2440-16U3M",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 16.1,
+        "color": "Mono",
+        "mp": 24.55,
+        "url": "https://en.daheng-imaging.com/show-944-3132-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-2440-12G3C-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 24.55,
+        "url": "https://en.daheng-imaging.com/show-957-3310-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-2440-12G3M-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 24.55,
+        "url": "https://en.daheng-imaging.com/show-957-3311-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-2440-35X2C",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 35.1,
+        "color": "Color",
+        "mp": 24.47,
+        "url": "https://en.daheng-imaging.com/show-975-3402-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-2440-35X2M",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 35.1,
+        "color": "Mono",
+        "mp": 24.47,
+        "url": "https://en.daheng-imaging.com/show-975-3401-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX545",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.29",
+    "camera_count": 6,
+    "brands": "大恒图像",
+    "series": "MER3",
+    "camera_models": "大恒图像:MER3-1221-24G3C-P; 大恒图像:MER3-1221-24G3C-P-AF; 大恒图像:MER3-1221-24G3M-P; 大恒图像:MER3-1221-24G3M-P-AF; 大恒图像:MER3-1221-68X2C; 大恒图像:MER3-1221-68X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1221-24G3C-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 22.8,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-957-3190-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1221-24G3C-P-AF",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 22.8,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-957-3267-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1221-24G3M-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 22.8,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-957-3189-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1221-24G3M-P-AF",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 22.8,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-957-3266-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1221-68X2C",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 68.24,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-975-3396-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1221-68X2M",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 68.24,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-975-3395-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX990",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 5.0,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "0.33; 1.31",
+    "camera_count": 6,
+    "brands": "大恒图像",
+    "series": "MARS; ME2P; ME2S; MER3",
+    "camera_models": "大恒图像:MARS-138-232X2M-TN-SWIR F02; 大恒图像:MARS-138-95GM-P-TN-SWIR F02; 大恒图像:ME2P-034-491G3M-P-MS4-16P S00; 大恒图像:ME2S-138-136U3M-SWIR F02; 大恒图像:ME2S-138-232U3M-SWIR F02; 大恒图像:MER3-138-136G3M-P-SWIR F02",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-138-232X2M-TN-SWIR F02",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 232.29,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-949-3392-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-138-95GM-P-TN-SWIR F02",
+        "series": "MARS",
+        "interface": "GigE",
+        "fps": 89.7,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-114-3204-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-034-491G3M-P-MS4-16P S00",
+        "series": "ME2P",
+        "interface": "2.5GigE",
+        "fps": 491.0,
+        "color": "Mono",
+        "mp": 0.33,
+        "url": "https://en.daheng-imaging.com/show-108-3315-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-138-136U3M-SWIR F02",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 136.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-944-3314-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-138-232U3M-SWIR F02",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 232.9,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-944-3313-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-138-136G3M-P-SWIR F02",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 72.4,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://en.daheng-imaging.com/show-957-3243-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX993",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2080,
+    "res_h": 1544,
+    "res_text": "2080x1544",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "3.21",
+    "camera_count": 5,
+    "brands": "大恒图像",
+    "series": "MARS; MER3",
+    "camera_models": "大恒图像:MARS-321-176GTM-TN-SWIR F02; 大恒图像:MARS-321-176X2M-TN-SWIR F02; 大恒图像:MER3-321-176X2M-SWIR F02; 大恒图像:MER3-321-224X2M-SWIR F02; 大恒图像:MER3-321-91G3M-P-SWIR F02",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-321-176GTM-TN-SWIR F02",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 176.0,
+        "color": "Mono",
+        "mp": 3.21,
+        "url": "https://en.daheng-imaging.com/show-939-3245-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-321-176X2M-TN-SWIR F02",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 176.0,
+        "color": "Mono",
+        "mp": 3.21,
+        "url": "https://en.daheng-imaging.com/show-949-3366-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-321-176X2M-SWIR F02",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 176.3,
+        "color": "Mono",
+        "mp": 3.21,
+        "url": "https://en.daheng-imaging.com/show-975-3330-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-321-224X2M-SWIR F02",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 224.42,
+        "color": "Mono",
+        "mp": 3.21,
+        "url": "https://en.daheng-imaging.com/show-975-3329-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-321-91G3M-P-SWIR F02",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 91.0,
+        "color": "Mono",
+        "mp": 3.21,
+        "url": "https://en.daheng-imaging.com/show-957-3304-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON5000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1\"",
+    "pixel_um": 4.8,
+    "res_w": 2592,
+    "res_h": 2048,
+    "res_text": "2592x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono; NIR",
+    "mp_variants": "5.31",
+    "camera_count": 5,
+    "brands": "大恒图像",
+    "series": "ME2P; MER",
+    "camera_models": "大恒图像:ME2P-530-72U3C; 大恒图像:ME2P-530-72U3M NIR; 大恒图像:MER-530-20GM-P NIR; 大恒图像:MER-531-20GC-P; 大恒图像:MER-531-20GM-P",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-530-72U3C",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 72.4,
+        "color": "Color",
+        "mp": 5.31,
+        "url": "https://en.daheng-imaging.com/show-109-3211-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-530-72U3M NIR",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 72.4,
+        "color": "Mono",
+        "mp": 5.31,
+        "url": "https://en.daheng-imaging.com/show-109-3212-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-530-20GM-P NIR",
+        "series": "MER",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": "NIR",
+        "mp": 5.31,
+        "url": "https://en.daheng-imaging.com/show-105-2494-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-531-20GC-P",
+        "series": "MER",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 5.31,
+        "url": "https://en.daheng-imaging.com/show-105-2499-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-531-20GM-P",
+        "series": "MER",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": "Mono",
+        "mp": 5.31,
+        "url": "https://en.daheng-imaging.com/show-105-2496-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0521",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.04",
+    "camera_count": 4,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-507-23GC; 大恒图像:MER2-507-23GC-P; 大恒图像:MER2-507-23GM; 大恒图像:MER2-507-23GM-P",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-507-23GC",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 23.3,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://en.daheng-imaging.com/show-104-3059-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-507-23GC-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 23.3,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://en.daheng-imaging.com/show-92-3060-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-507-23GM",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 23.3,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://en.daheng-imaging.com/show-104-2945-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-507-23GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 23.3,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://en.daheng-imaging.com/show-92-2947-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C570",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 4.5,
+    "res_w": 1600,
+    "res_h": 1200,
+    "res_text": "1600x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.92",
+    "camera_count": 4,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-202-60GC; 大恒图像:MER2-202-60GC-P; 大恒图像:MER2-202-60GM; 大恒图像:MER2-202-60GM-P",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-202-60GC",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.92,
+        "url": "https://en.daheng-imaging.com/show-104-1899-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-202-60GC-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.92,
+        "url": "https://en.daheng-imaging.com/show-92-1937-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-202-60GM",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.92,
+        "url": "https://en.daheng-imaging.com/show-104-1897-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-202-60GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.92,
+        "url": "https://en.daheng-imaging.com/show-92-1934-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX4002",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 4.0,
+    "res_w": 2048,
+    "res_h": 1200,
+    "res_text": "2048x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.46",
+    "camera_count": 4,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-240-159U3C; 大恒图像:MER2-240-159U3C-L; 大恒图像:MER2-240-159U3M; 大恒图像:MER2-240-159U3M-L",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-240-159U3C",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 159.4,
+        "color": "Color",
+        "mp": 2.46,
+        "url": "https://en.daheng-imaging.com/show-106-3196-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-240-159U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 159.4,
+        "color": "Color",
+        "mp": 2.46,
+        "url": "https://en.daheng-imaging.com/show-107-3200-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-240-159U3M",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 159.4,
+        "color": "Mono",
+        "mp": 2.46,
+        "url": "https://en.daheng-imaging.com/show-106-3195-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-240-159U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 159.4,
+        "color": "Mono",
+        "mp": 2.46,
+        "url": "https://en.daheng-imaging.com/show-107-3199-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 4,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-230-168U3C; 大恒图像:MER2-230-168U3C-L; 大恒图像:MER2-230-168U3M; 大恒图像:MER2-230-168U3M-L",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-230-168U3C",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 168.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-106-1971-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-230-168U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 168.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-107-2032-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-230-168U3M",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 168.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-106-1974-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-230-168U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 168.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-107-2034-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.29",
+    "camera_count": 4,
+    "brands": "大恒图像",
+    "series": "MARS; ME2P",
+    "camera_models": "大恒图像:MARS-1231-46G5C-P; 大恒图像:MARS-1231-46G5M-P; 大恒图像:ME2P-1231-32U3C; 大恒图像:ME2P-1231-32U3M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1231-46G5C-P",
+        "series": "MARS",
+        "interface": "5GigE",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-116-2255-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1231-46G5M-P",
+        "series": "MARS",
+        "interface": "5GigE",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-116-2253-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1231-32U3C",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 32.1,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-109-3057-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1231-32U3M",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 32.1,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-109-3058-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX425",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 9.0,
+    "res_w": 1608,
+    "res_h": 1104,
+    "res_text": "1608x1104",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.77; 1.78",
+    "camera_count": 4,
+    "brands": "大恒图像",
+    "series": "MARS; ME2P",
+    "camera_models": "大恒图像:MARS-170-662GTC; 大恒图像:MARS-170-662GTM; 大恒图像:ME2P-170-210U3C; 大恒图像:ME2P-170-210U3M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-170-662GTC",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 657.0,
+        "color": "Color",
+        "mp": 1.77,
+        "url": "https://en.daheng-imaging.com/show-939-3255-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-170-662GTM",
+        "series": "MARS",
+        "interface": "10GigE",
+        "fps": 657.0,
+        "color": "Mono",
+        "mp": 1.77,
+        "url": "https://en.daheng-imaging.com/show-939-3256-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-170-210U3C",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 210.8,
+        "color": "Color",
+        "mp": 1.78,
+        "url": "https://en.daheng-imaging.com/show-109-3210-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-170-210U3M",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 210.8,
+        "color": "Mono",
+        "mp": 1.78,
+        "url": "https://en.daheng-imaging.com/show-109-3209-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX546",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.74,
+    "res_w": 2840,
+    "res_h": 2840,
+    "res_text": "2840x2840",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.07",
+    "camera_count": 4,
+    "brands": "大恒图像",
+    "series": "MER3",
+    "camera_models": "大恒图像:MER3-800-36G3C-P; 大恒图像:MER3-800-36G3M-P; 大恒图像:MER3-800-86X2C; 大恒图像:MER3-800-86X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER3-800-36G3C-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 36.42,
+        "color": "Color",
+        "mp": 8.07,
+        "url": "https://en.daheng-imaging.com/show-957-3186-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-800-36G3M-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 36.84,
+        "color": "Mono",
+        "mp": 8.07,
+        "url": "https://en.daheng-imaging.com/show-957-3187-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-800-86X2C",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 86.76,
+        "color": "Color",
+        "mp": 8.07,
+        "url": "https://en.daheng-imaging.com/show-975-3394-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-800-86X2M",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 86.76,
+        "color": "Mono",
+        "mp": 8.07,
+        "url": "https://en.daheng-imaging.com/show-975-3393-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX547",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 4,
+    "brands": "大恒图像",
+    "series": "MER3",
+    "camera_models": "大恒图像:MER3-506-58G3C-P; 大恒图像:MER3-506-58G3C-P-AF; 大恒图像:MER3-506-58G3M-P; 大恒图像:MER3-506-58G3M-P-AF",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER3-506-58G3C-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 56.04,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-957-3185-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-506-58G3C-P-AF",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 56.04,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-957-3261-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-506-58G3M-P",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 56.04,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-957-3184-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-506-58G3M-P-AF",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 56.04,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-957-3260-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX991",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/4\"",
+    "pixel_um": 5.0,
+    "res_w": 640,
+    "res_h": 512,
+    "res_text": "640x512",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "0.33",
+    "camera_count": 4,
+    "brands": "大恒图像",
+    "series": "MARS; ME2S; MER3",
+    "camera_models": "大恒图像:MARS-033-262GM-P-TN-SWIR F02; 大恒图像:MARS-033-263X2M-TN-SWIR F02; 大恒图像:ME2S-033-262U3M-SWIR F02; 大恒图像:MER3-033-262G3M-P-SWIR F02",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-033-262GM-P-TN-SWIR F02",
+        "series": "MARS",
+        "interface": "GigE",
+        "fps": 262.1,
+        "color": "Mono",
+        "mp": 0.33,
+        "url": "https://en.daheng-imaging.com/show-114-3215-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-033-263X2M-TN-SWIR F02",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 263.16,
+        "color": "Mono",
+        "mp": 0.33,
+        "url": "https://en.daheng-imaging.com/show-949-3387-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2S-033-262U3M-SWIR F02",
+        "series": "ME2S",
+        "interface": "USB3.0",
+        "fps": 262.5,
+        "color": "Mono",
+        "mp": 0.33,
+        "url": "https://en.daheng-imaging.com/show-944-3339-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-033-262G3M-P-SWIR F02",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 139.33,
+        "color": "Mono",
+        "mp": 0.33,
+        "url": "https://en.daheng-imaging.com/show-957-3244-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "10.7mm Customize",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.4,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MER3",
+    "camera_models": "大恒图像:MER3-514-235X2C; 大恒图像:MER3-514-235X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER3-514-235X2C",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 235.5,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-975-3294-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-514-235X2M",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 235.5,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-975-3295-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "29.5mm Customize",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 9.0,
+    "res_w": 2560,
+    "res_h": 2016,
+    "res_text": "2560x2016",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.16",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-513-940X2C-NF; 大恒图像:MARS-513-940X2M-NF",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-513-940X2C-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 940.0,
+        "color": "Color",
+        "mp": 5.16,
+        "url": "https://en.daheng-imaging.com/show-949-3249-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-513-940X2M-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 940.0,
+        "color": "Mono",
+        "mp": 5.16,
+        "url": "https://en.daheng-imaging.com/show-949-3250-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0522",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "Rolling",
+    "color_variants": "Mono",
+    "mp_variants": "5.04",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-507-23GM NIR; 大恒图像:MER2-507-23GM-P NIR",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-507-23GM NIR",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 23.3,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://en.daheng-imaging.com/show-104-2946-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-507-23GM-P NIR",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 23.3,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://en.daheng-imaging.com/show-92-2949-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "AR2020",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 14.0,
+    "res_w": 5120,
+    "res_h": 3840,
+    "res_text": "5120x3840",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "19.66",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-2002-20U3C-L; 大恒图像:MER2-2002-20U3M-L",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-2002-20U3C-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 20.7,
+        "color": "Color",
+        "mp": 19.66,
+        "url": "https://en.daheng-imaging.com/show-107-3289-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER2-2002-20U3M-L",
+        "series": "MER2",
+        "interface": "USB3.0",
+        "fps": 20.7,
+        "color": "Mono",
+        "mp": 19.66,
+        "url": "https://en.daheng-imaging.com/show-107-3290-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3412",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.4,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.58",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MER3",
+    "camera_models": "大恒图像:MER3-1250-94X2C; 大恒图像:MER3-1250-94X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1250-94X2C",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 94.1,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://en.daheng-imaging.com/show-975-3306-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-1250-94X2M",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 94.1,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://en.daheng-imaging.com/show-975-3307-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4502",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 4.5,
+    "res_w": 2048,
+    "res_h": 1216,
+    "res_text": "2048x1216",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.49",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-251-1938X2C-NF; 大恒图像:MARS-251-1938X2M-NF",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-251-1938X2C-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 1937.98,
+        "color": "Color",
+        "mp": 2.49,
+        "url": "https://en.daheng-imaging.com/show-949-3258-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-251-1938X2M-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 1937.98,
+        "color": "Mono",
+        "mp": 2.49,
+        "url": "https://en.daheng-imaging.com/show-949-3259-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4521",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 4096,
+    "res_text": "5120x4096",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.97",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-2100-230X2C-NF; 大恒图像:MARS-2100-230X2M-NF",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2100-230X2C-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 227.7,
+        "color": "Color",
+        "mp": 20.97,
+        "url": "https://en.daheng-imaging.com/show-949-3247-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2100-230X2M-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 227.7,
+        "color": "Mono",
+        "mp": 20.97,
+        "url": "https://en.daheng-imaging.com/show-949-3248-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT5514",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 5.5,
+    "res_w": 4608,
+    "res_h": 3072,
+    "res_text": "4608x3072",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "14.16",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-1410-342X2C-NF; 大恒图像:MARS-1410-342X2M-NF",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1410-342X2C-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 342.5,
+        "color": "Color",
+        "mp": 14.16,
+        "url": "https://en.daheng-imaging.com/show-949-3269-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1410-342X2M-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 342.5,
+        "color": "Mono",
+        "mp": 14.16,
+        "url": "https://en.daheng-imaging.com/show-949-3268-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX296",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.56",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "VEN",
+    "camera_models": "大恒图像:VEN-161-61U3C; 大恒图像:VEN-161-61U3M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "VEN-161-61U3C",
+        "series": "VEN",
+        "interface": "USB3.0",
+        "fps": 61.2,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-93-2120-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "VEN-161-61U3M",
+        "series": "VEN",
+        "interface": "USB3.0",
+        "fps": 61.2,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://en.daheng-imaging.com/show-93-2117-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX297",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 6.9,
+    "res_w": 720,
+    "res_h": 540,
+    "res_text": "720x540",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.39",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "VEN",
+    "camera_models": "大恒图像:VEN-042-121U3C; 大恒图像:VEN-042-121U3M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "VEN-042-121U3C",
+        "series": "VEN",
+        "interface": "USB3.0",
+        "fps": 121.8,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://en.daheng-imaging.com/show-93-3153-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "VEN-042-121U3M",
+        "series": "VEN",
+        "interface": "USB3.0",
+        "fps": 121.8,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://en.daheng-imaging.com/show-93-3154-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX334",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.0,
+    "res_w": 3840,
+    "res_h": 2160,
+    "res_text": "3840x2160",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.29",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "VEN",
+    "camera_models": "大恒图像:VEN-830-22U3C; 大恒图像:VEN-830-22U3M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "VEN-830-22U3C",
+        "series": "VEN",
+        "interface": "USB3.0",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 8.29,
+        "url": "https://en.daheng-imaging.com/show-93-2130-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "VEN-830-22U3M",
+        "series": "VEN",
+        "interface": "USB3.0",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 8.29,
+        "url": "https://en.daheng-imaging.com/show-93-2127-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX335",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.8\"",
+    "pixel_um": 2.0,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.04",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "VEN",
+    "camera_models": "大恒图像:VEN-505-36U3C; 大恒图像:VEN-505-36U3M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "VEN-505-36U3C",
+        "series": "VEN",
+        "interface": "USB3.0",
+        "fps": 36.9,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://en.daheng-imaging.com/show-93-2123-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "VEN-505-36U3M",
+        "series": "VEN",
+        "interface": "USB3.0",
+        "fps": 36.9,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://en.daheng-imaging.com/show-93-2126-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX342",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 6464,
+    "res_h": 4852,
+    "res_text": "6464x4852",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "31.36",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-3140-3GC-P; 大恒图像:MARS-3140-3GM-P",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-3140-3GC-P",
+        "series": "MARS",
+        "interface": "GigE",
+        "fps": 3.4,
+        "color": "Color",
+        "mp": 31.36,
+        "url": "https://en.daheng-imaging.com/show-114-2246-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-3140-3GM-P",
+        "series": "MARS",
+        "interface": "GigE",
+        "fps": 3.4,
+        "color": "Mono",
+        "mp": 31.36,
+        "url": "https://en.daheng-imaging.com/show-114-2240-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX432",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 9.0,
+    "res_w": 1608,
+    "res_h": 1104,
+    "res_text": "1608x1104",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.78",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "ME2P",
+    "camera_models": "大恒图像:ME2P-171-66GC-P; 大恒图像:ME2P-171-66GM-P",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-171-66GC-P",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 60.3,
+        "color": "Color",
+        "mp": 1.78,
+        "url": "https://en.daheng-imaging.com/show-108-3236-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-171-66GM-P",
+        "series": "ME2P",
+        "interface": "GigE",
+        "fps": 60.3,
+        "color": "Mono",
+        "mp": 1.78,
+        "url": "https://en.daheng-imaging.com/show-108-3235-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX487",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.74,
+    "res_w": 2856,
+    "res_h": 2848,
+    "res_text": "2856x2848",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "8.11; 8.13",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS; MER3",
+    "camera_models": "大恒图像:MARS-810-190X2M-UV F02; 大恒图像:MER3-810-36G3M-P-UV F02",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-810-190X2M-UV F02",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 190.0,
+        "color": "Mono",
+        "mp": 8.11,
+        "url": "https://en.daheng-imaging.com/show-949-3362-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-810-36G3M-P-UV F02",
+        "series": "MER3",
+        "interface": "2.5GigE",
+        "fps": 34.55,
+        "color": "Mono",
+        "mp": 8.13,
+        "url": "https://en.daheng-imaging.com/show-957-3188-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX530",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5312,
+    "res_h": 4608,
+    "res_text": "5312x4608",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.48",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-2441-93X2C; 大恒图像:MARS-2441-93X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2441-93X2C",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 93.87,
+        "color": "Color",
+        "mp": 24.48,
+        "url": "https://en.daheng-imaging.com/show-949-3389-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2441-93X2M",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 93.87,
+        "color": "Mono",
+        "mp": 24.48,
+        "url": "https://en.daheng-imaging.com/show-949-3388-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX531",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4512,
+    "res_h": 4512,
+    "res_text": "4512x4512",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.36",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-2021-102X2C; 大恒图像:MARS-2021-102X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2021-102X2C",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 102.62,
+        "color": "Color",
+        "mp": 20.36,
+        "url": "https://en.daheng-imaging.com/show-949-3386-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2021-102X2M",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 102.62,
+        "color": "Mono",
+        "mp": 20.36,
+        "url": "https://en.daheng-imaging.com/show-949-3385-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX532",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 5312,
+    "res_h": 3040,
+    "res_text": "5312x3040",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.15",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-1611-139X2C; 大恒图像:MARS-1611-139X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1611-139X2C",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 139.53,
+        "color": "Color",
+        "mp": 16.15,
+        "url": "https://en.daheng-imaging.com/show-949-3384-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1611-139X2M",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 139.53,
+        "color": "Mono",
+        "mp": 16.15,
+        "url": "https://en.daheng-imaging.com/show-949-3383-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX535",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4128,
+    "res_h": 3008,
+    "res_text": "4128x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.42",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-1222-178X2C; 大恒图像:MARS-1222-178X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1222-178X2C",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 178.0,
+        "color": "Color",
+        "mp": 12.42,
+        "url": "https://en.daheng-imaging.com/show-949-3359-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1222-178X2M",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 178.0,
+        "color": "Mono",
+        "mp": 12.42,
+        "url": "https://en.daheng-imaging.com/show-949-3358-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX536",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.74,
+    "res_w": 2848,
+    "res_h": 2848,
+    "res_text": "2848x2848",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.11",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-801-190X2C; 大恒图像:MARS-801-190X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-801-190X2C",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 190.0,
+        "color": "Color",
+        "mp": 8.11,
+        "url": "https://en.daheng-imaging.com/show-949-3361-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-801-190X2M",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 190.0,
+        "color": "Mono",
+        "mp": 8.11,
+        "url": "https://en.daheng-imaging.com/show-949-3360-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX548",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MER3",
+    "camera_models": "大恒图像:MER3-515-131X2C; 大恒图像:MER3-515-131X2M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER3-515-131X2C",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 130.9,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-975-3354-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER3-515-131X2M",
+        "series": "MER3",
+        "interface": "CXP",
+        "fps": 130.9,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://en.daheng-imaging.com/show-975-3355-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX935",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 5312,
+    "res_h": 4608,
+    "res_text": "5312x4608",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.48",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-2442-192X2C-NF; 大恒图像:MARS-2442-192X2M-NF",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2442-192X2C-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 192.01,
+        "color": "Color",
+        "mp": 24.48,
+        "url": "https://en.daheng-imaging.com/show-949-3391-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-2442-192X2M-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 192.01,
+        "color": "Mono",
+        "mp": 24.48,
+        "url": "https://en.daheng-imaging.com/show-949-3390-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/4\"",
+    "pixel_um": 4.8,
+    "res_w": 640,
+    "res_h": 480,
+    "res_text": "640x480",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "0.31",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MER",
+    "camera_models": "大恒图像:MER-031-860U3M; 大恒图像:MER-031-860U3M-L",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER-031-860U3M",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 860.0,
+        "color": "Mono",
+        "mp": 0.31,
+        "url": "https://en.daheng-imaging.com/show-111-2541-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-031-860U3M-L",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 860.0,
+        "color": "Mono",
+        "mp": 0.31,
+        "url": "https://en.daheng-imaging.com/show-94-2628-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "RJ33J",
+    "chip_vendor_guess": "Sharp",
+    "optical_format": "1/3\"",
+    "pixel_um": 3.75,
+    "res_w": 1292,
+    "res_h": 964,
+    "res_text": "1292x964",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "1.25",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MER",
+    "camera_models": "大恒图像:MER-132-43U3M; 大恒图像:MER-132-43U3M-L",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER-132-43U3M",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 43.0,
+        "color": "Mono",
+        "mp": 1.25,
+        "url": "https://en.daheng-imaging.com/show-111-2561-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MER-132-43U3M-L",
+        "series": "MER",
+        "interface": "USB3.0",
+        "fps": 43.0,
+        "color": "Mono",
+        "mp": 1.25,
+        "url": "https://en.daheng-imaging.com/show-94-2640-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "SCMOS",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 6.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "4.19",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-420-238U3DM; 大恒图像:MARS-420-238U3DM-UV",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-420-238U3DM",
+        "series": "MARS",
+        "interface": "USB3.2",
+        "fps": 238.0,
+        "color": "Mono",
+        "mp": 4.19,
+        "url": "https://en.daheng-imaging.com/show-993-3409-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-420-238U3DM-UV",
+        "series": "MARS",
+        "interface": "USB3.2",
+        "fps": 238.0,
+        "color": null,
+        "mp": 4.19,
+        "url": "https://en.daheng-imaging.com/show-993-3410-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS32000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "APS-C",
+    "pixel_um": 3.2,
+    "res_w": 6576,
+    "res_h": 4940,
+    "res_text": "6576x4940",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "32.49",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-3250-12U3C; 大恒图像:MARS-3250-12U3M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-3250-12U3C",
+        "series": "MARS",
+        "interface": "USB3.0",
+        "fps": 12.1,
+        "color": "Color",
+        "mp": 32.49,
+        "url": "https://en.daheng-imaging.com/show-115-3156-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-3250-12U3M",
+        "series": "MARS",
+        "interface": "USB3.0",
+        "fps": 12.1,
+        "color": "Mono",
+        "mp": 32.49,
+        "url": "https://en.daheng-imaging.com/show-115-3155-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS45000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.2,
+    "res_w": 8192,
+    "res_h": 5460,
+    "res_text": "8192x5460",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "44.73",
+    "camera_count": 2,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-4470-8U3C; 大恒图像:MARS-4470-8U3M",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-4470-8U3C",
+        "series": "MARS",
+        "interface": "USB3.0",
+        "fps": 8.8,
+        "color": "Color",
+        "mp": 44.73,
+        "url": "https://en.daheng-imaging.com/show-115-3157-1.html"
+      },
+      {
+        "brand": "大恒图像",
+        "model": "MARS-4470-8U3M",
+        "series": "MARS",
+        "interface": "USB3.0",
+        "fps": 8.8,
+        "color": "Color",
+        "mp": 44.73,
+        "url": "https://en.daheng-imaging.com/show-115-3158-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 3.2,
+    "res_w": 9344,
+    "res_h": 7000,
+    "res_text": "9344x7000",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "65.41",
+    "camera_count": 1,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-6500-31X2C-NF",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-6500-31X2C-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 31.6,
+        "color": "Color",
+        "mp": 65.41,
+        "url": "https://en.daheng-imaging.com/show-949-3356-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253MZR",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "12.29",
+    "camera_count": 1,
+    "brands": "大恒图像",
+    "series": "ME2P",
+    "camera_models": "大恒图像:ME2P-1231-32U3M POL",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "ME2P-1231-32U3M POL",
+        "series": "ME2P",
+        "interface": "USB3.0",
+        "fps": 32.1,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://en.daheng-imaging.com/show-109-3302-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX936",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": 2.74,
+    "res_w": 4128,
+    "res_h": 3008,
+    "res_text": "4128x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "12.42",
+    "camera_count": 1,
+    "brands": "大恒图像",
+    "series": "MARS",
+    "camera_models": "大恒图像:MARS-1240-302X2M-NF",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MARS-1240-302X2M-NF",
+        "series": "MARS",
+        "interface": "CXP",
+        "fps": 302.02,
+        "color": "Mono",
+        "mp": 12.42,
+        "url": "https://en.daheng-imaging.com/show-949-3382-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9J003",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.3\"",
+    "pixel_um": 1.67,
+    "res_w": 3840,
+    "res_h": 2748,
+    "res_text": "3840x2748",
+    "shutter_variants": "Rolling",
+    "color_variants": "Mono",
+    "mp_variants": "10.55",
+    "camera_count": 1,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-1070-10GM-P",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-1070-10GM-P",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 10.55,
+        "url": "https://en.daheng-imaging.com/show-92-3074-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3.6\"",
+    "pixel_um": 4.8,
+    "res_w": 808,
+    "res_h": 608,
+    "res_text": "808x608",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "0.49",
+    "camera_count": 1,
+    "brands": "大恒图像",
+    "series": "MER2",
+    "camera_models": "大恒图像:MER2-051-120GC",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER2-051-120GC",
+        "series": "MER2",
+        "interface": "GigE",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 0.49,
+        "url": "https://en.daheng-imaging.com/show-104-3061-1.html"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON2000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.8,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "NIR",
+    "mp_variants": "2.3",
+    "camera_count": 1,
+    "brands": "大恒图像",
+    "series": "MER",
+    "camera_models": "大恒图像:MER-232-48GM-P NIR",
+    "sources": "en.daheng-imaging.com/prolists",
+    "cameras": [
+      {
+        "brand": "大恒图像",
+        "model": "MER-232-48GM-P NIR",
+        "series": "MER",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "NIR",
+        "mp": 2.3,
+        "url": "https://en.daheng-imaging.com/show-105-2478-1.html"
+      }
+    ]
+  }
+]

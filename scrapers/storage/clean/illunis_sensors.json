@@ -1,0 +1,773 @@
+[
+  {
+    "sensor": "CHR70",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "38mm",
+    "pixel_um": 3.1,
+    "res_w": 10000,
+    "res_h": 7096,
+    "res_text": "10000x7096",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono; MonoHG",
+    "mp_variants": "71.0",
+    "camera_count": 19,
+    "brands": "illunis",
+    "series": "CMV",
+    "camera_models": "illunis:CMV-71-C-CL; illunis:CMV-71-C-GigE; illunis:CMV-71-C-USB3; illunis:CMV-71-M-CL; illunis:CMV-71-M-GigE; illunis:CMV-71-M-USB3; illunis:CMV-71-MHG-CL; illunis:CMV-71-MHG-GigE; illunis:CMV-71-MHG-USB3; illunis:CMV-71-TEC; illunis:CMV71C-CL; illunis:CMV71C-GigE; illunis:CMV71C-USB3; illunis:CMV71M-CL; illunis:CMV71M-GigE; illunis:CMV71M-USB3; illunis:CMV71MHG-CL; illunis:CMV71MHG-GigE; illunis:CMV71MHG-USB3",
+    "sources": "official_copy+stemmer+expo21xx; offline_0531; stemmer-imagingusa.com",
+    "cameras": [
+      {
+        "brand": "illunis",
+        "model": "CMV-71-C-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 4.22,
+        "color": "Color",
+        "mp": 71.0,
+        "url": "https://illunis.com/camera-products/cmv-71mp-rolling-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-71-C-GigE",
+        "series": "CMV",
+        "interface": "GigE",
+        "fps": 1.7,
+        "color": "Color",
+        "mp": 71.0,
+        "url": "https://illunis.com/camera-products/cmv-71mp-rolling-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-71-C-USB3",
+        "series": "CMV",
+        "interface": "USB3",
+        "fps": 4.2,
+        "color": "Color",
+        "mp": 71.0,
+        "url": "https://illunis.com/camera-products/cmv-71mp-rolling-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-71-M-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 4.22,
+        "color": "Mono",
+        "mp": 71.0,
+        "url": "https://illunis.com/camera-products/cmv-71mp-rolling-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-71-M-GigE",
+        "series": "CMV",
+        "interface": "GigE",
+        "fps": 1.7,
+        "color": "Mono",
+        "mp": 71.0,
+        "url": "https://illunis.com/camera-products/cmv-71mp-rolling-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-71-M-USB3",
+        "series": "CMV",
+        "interface": "USB3",
+        "fps": 4.2,
+        "color": "Mono",
+        "mp": 71.0,
+        "url": "https://illunis.com/camera-products/cmv-71mp-rolling-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-71-MHG-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 4.22,
+        "color": "MonoHG",
+        "mp": 71.0,
+        "url": "https://illunis.com/camera-products/cmv-71mp-rolling-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-71-MHG-GigE",
+        "series": "CMV",
+        "interface": "GigE",
+        "fps": 1.7,
+        "color": "MonoHG",
+        "mp": 71.0,
+        "url": "https://illunis.com/camera-products/cmv-71mp-rolling-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-71-MHG-USB3",
+        "series": "CMV",
+        "interface": "USB3",
+        "fps": 4.2,
+        "color": "MonoHG",
+        "mp": 71.0,
+        "url": "https://illunis.com/camera-products/cmv-71mp-rolling-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-71-TEC",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 4.22,
+        "color": null,
+        "mp": 71.0,
+        "url": "https://illunis.com"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV71C-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 4.22,
+        "color": "Color",
+        "mp": 71.0,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV71C-GigE",
+        "series": "CMV",
+        "interface": "GigE",
+        "fps": 1.7,
+        "color": "Color",
+        "mp": 71.0,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV71C-USB3",
+        "series": "CMV",
+        "interface": "USB3",
+        "fps": 4.2,
+        "color": "Color",
+        "mp": 71.0,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV71M-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 4.22,
+        "color": "Mono",
+        "mp": 71.0,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV71M-GigE",
+        "series": "CMV",
+        "interface": "GigE",
+        "fps": 1.7,
+        "color": "Mono",
+        "mp": 71.0,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV71M-USB3",
+        "series": "CMV",
+        "interface": "USB3",
+        "fps": 4.2,
+        "color": "Mono",
+        "mp": 71.0,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV71MHG-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 4.22,
+        "color": "MonoHG",
+        "mp": 71.0,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV71MHG-GigE",
+        "series": "CMV",
+        "interface": "GigE",
+        "fps": 1.7,
+        "color": "MonoHG",
+        "mp": 71.0,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV71MHG-USB3",
+        "series": "CMV",
+        "interface": "USB3",
+        "fps": 4.2,
+        "color": "MonoHG",
+        "mp": 71.0,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV50000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "35mm",
+    "pixel_um": 4.6,
+    "res_w": 7920,
+    "res_h": 6004,
+    "res_text": "7920x6004",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "47.6",
+    "camera_count": 12,
+    "brands": "illunis",
+    "series": "CMV",
+    "camera_models": "illunis:CMV-50-C-CL; illunis:CMV-50-C-GigE; illunis:CMV-50-C-USB3; illunis:CMV-50-M-CL; illunis:CMV-50-M-GigE; illunis:CMV-50-M-USB3; illunis:CMV50C-CL; illunis:CMV50C-GigE; illunis:CMV50C-USB3; illunis:CMV50M-CL; illunis:CMV50M-GigE; illunis:CMV50M-USB3",
+    "sources": "official_copy+stemmer+expo21xx; stemmer-imagingusa.com",
+    "cameras": [
+      {
+        "brand": "illunis",
+        "model": "CMV-50-C-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 24.4,
+        "color": "Color",
+        "mp": 47.6,
+        "url": "https://illunis.com/camera-products/cmv-50m-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-50-C-GigE",
+        "series": "CMV",
+        "interface": "GigE",
+        "fps": 2.4,
+        "color": "Color",
+        "mp": 47.6,
+        "url": "https://illunis.com/camera-products/cmv-50m-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-50-C-USB3",
+        "series": "CMV",
+        "interface": "USB3",
+        "fps": 6.8,
+        "color": "Color",
+        "mp": 47.6,
+        "url": "https://illunis.com/camera-products/cmv-50m-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-50-M-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 24.4,
+        "color": "Mono",
+        "mp": 47.6,
+        "url": "https://illunis.com/camera-products/cmv-50m-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-50-M-GigE",
+        "series": "CMV",
+        "interface": "GigE",
+        "fps": 2.4,
+        "color": "Mono",
+        "mp": 47.6,
+        "url": "https://illunis.com/camera-products/cmv-50m-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-50-M-USB3",
+        "series": "CMV",
+        "interface": "USB3",
+        "fps": 6.8,
+        "color": "Mono",
+        "mp": 47.6,
+        "url": "https://illunis.com/camera-products/cmv-50m-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV50C-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 24.4,
+        "color": "Color",
+        "mp": 47.6,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV50C-GigE",
+        "series": "CMV",
+        "interface": "GigE",
+        "fps": 2.4,
+        "color": "Color",
+        "mp": 47.6,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV50C-USB3",
+        "series": "CMV",
+        "interface": "USB3",
+        "fps": 6.8,
+        "color": "Color",
+        "mp": 47.6,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV50M-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 24.4,
+        "color": "Mono",
+        "mp": 47.6,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV50M-GigE",
+        "series": "CMV",
+        "interface": "GigE",
+        "fps": 2.4,
+        "color": "Mono",
+        "mp": 47.6,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV50M-USB3",
+        "series": "CMV",
+        "interface": "USB3",
+        "fps": 6.8,
+        "color": "Mono",
+        "mp": 47.6,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX32103",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "35mm",
+    "pixel_um": 3.2,
+    "res_w": 11276,
+    "res_h": 9200,
+    "res_text": "11276x9200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "103.7",
+    "camera_count": 6,
+    "brands": "illunis",
+    "series": "EMC; EMC2",
+    "camera_models": "illunis:EMC-103-C-CL; illunis:EMC-103-C-EMB; illunis:EMC-103-M-CL; illunis:EMC-103-M-EMB; illunis:EMC2-103-C-10GigE; illunis:EMC2-103-M-10GigE",
+    "sources": "official_copy+epix+expo21xx; official_summary",
+    "cameras": [
+      {
+        "brand": "illunis",
+        "model": "EMC-103-C-CL",
+        "series": "EMC",
+        "interface": "CL",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 103.7,
+        "url": "https://illunis.com/camera-products/emc-103/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-103-C-EMB",
+        "series": "EMC",
+        "interface": "Embedded",
+        "fps": null,
+        "color": "Color",
+        "mp": 103.7,
+        "url": "https://illunis.com/camera-products/emc-103/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-103-M-CL",
+        "series": "EMC",
+        "interface": "CL",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 103.7,
+        "url": "https://illunis.com/camera-products/emc-103/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-103-M-EMB",
+        "series": "EMC",
+        "interface": "Embedded",
+        "fps": null,
+        "color": "Mono",
+        "mp": 103.7,
+        "url": "https://illunis.com/camera-products/emc-103/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC2-103-C-10GigE",
+        "series": "EMC2",
+        "interface": "10GigE",
+        "fps": 7.0,
+        "color": "Color",
+        "mp": 103.7,
+        "url": "https://illunis.com/camera-products/emc2-103mp-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC2-103-M-10GigE",
+        "series": "EMC2",
+        "interface": "10GigE",
+        "fps": 7.0,
+        "color": "Mono",
+        "mp": 103.7,
+        "url": "https://illunis.com/camera-products/emc2-103mp-global-shutter-cmos/"
+      }
+    ]
+  },
+  {
+    "sensor": "LI8020SA",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "APS-H",
+    "pixel_um": 1.5,
+    "res_w": 19568,
+    "res_h": 12588,
+    "res_text": "19568x12588",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "246.0",
+    "camera_count": 6,
+    "brands": "illunis",
+    "series": "CMV; EMC",
+    "camera_models": "illunis:CMV-250-C-CL; illunis:CMV-250-M-CL; illunis:EMC-250-C-CL; illunis:EMC-250-C-EMB; illunis:EMC-250-M-CL; illunis:EMC-250-M-EMB",
+    "sources": "epix+official_family; official_copy+expo21xx",
+    "cameras": [
+      {
+        "brand": "illunis",
+        "model": "CMV-250-C-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 2.4,
+        "color": "Color",
+        "mp": 246.0,
+        "url": "https://illunis.com/camera-products/cmv-250mp-rolling-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-250-M-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 2.4,
+        "color": "Mono",
+        "mp": 246.0,
+        "url": "https://illunis.com/camera-products/cmv-250mp-rolling-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-250-C-CL",
+        "series": "EMC",
+        "interface": "CL",
+        "fps": 2.4,
+        "color": "Color",
+        "mp": 246.0,
+        "url": "https://illunis.com/camera-products/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-250-C-EMB",
+        "series": "EMC",
+        "interface": "Embedded",
+        "fps": null,
+        "color": "Color",
+        "mp": 246.0,
+        "url": "https://illunis.com/camera-products/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-250-M-CL",
+        "series": "EMC",
+        "interface": "CL",
+        "fps": 2.4,
+        "color": "Mono",
+        "mp": 246.0,
+        "url": "https://illunis.com/camera-products/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-250-M-EMB",
+        "series": "EMC",
+        "interface": "Embedded",
+        "fps": null,
+        "color": "Mono",
+        "mp": 246.0,
+        "url": "https://illunis.com/camera-products/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX32152",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "3.7\"",
+    "pixel_um": 3.2,
+    "res_w": 16556,
+    "res_h": 9200,
+    "res_text": "16556x9200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "152.3",
+    "camera_count": 4,
+    "brands": "illunis",
+    "series": "EMC2",
+    "camera_models": "illunis:EMC2-152-C-10GigE; illunis:EMC2-152-C-CL; illunis:EMC2-152-M-10GigE; illunis:EMC2-152-M-CL",
+    "sources": "official_summary+gpixel",
+    "cameras": [
+      {
+        "brand": "illunis",
+        "model": "EMC2-152-C-10GigE",
+        "series": "EMC2",
+        "interface": "10GigE",
+        "fps": 5.0,
+        "color": "Color",
+        "mp": 152.3,
+        "url": "https://illunis.com/camera-products/emc2-152mp-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC2-152-C-CL",
+        "series": "EMC2",
+        "interface": "CL",
+        "fps": 4.0,
+        "color": "Color",
+        "mp": 152.3,
+        "url": "https://illunis.com/camera-products/emc2-152mp-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC2-152-M-10GigE",
+        "series": "EMC2",
+        "interface": "10GigE",
+        "fps": 5.0,
+        "color": "Mono",
+        "mp": 152.3,
+        "url": "https://illunis.com/camera-products/emc2-152mp-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC2-152-M-CL",
+        "series": "EMC2",
+        "interface": "CL",
+        "fps": 4.0,
+        "color": "Mono",
+        "mp": 152.3,
+        "url": "https://illunis.com/camera-products/emc2-152mp-global-shutter-cmos/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "APS",
+    "pixel_um": 3.2,
+    "res_w": 9344,
+    "res_h": 7000,
+    "res_text": "9344x7000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "65.4",
+    "camera_count": 4,
+    "brands": "illunis",
+    "series": "EMC",
+    "camera_models": "illunis:EMC-65-C-CL; illunis:EMC-65-C-EMB; illunis:EMC-65-M-CL; illunis:EMC-65-M-EMB",
+    "sources": "official_copy+epix+expo21xx",
+    "cameras": [
+      {
+        "brand": "illunis",
+        "model": "EMC-65-C-CL",
+        "series": "EMC",
+        "interface": "CL",
+        "fps": null,
+        "color": "Color",
+        "mp": 65.4,
+        "url": "https://illunis.com/camera-products/emc-65m-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-65-C-EMB",
+        "series": "EMC",
+        "interface": "Embedded",
+        "fps": null,
+        "color": "Color",
+        "mp": 65.4,
+        "url": "https://illunis.com/camera-products/emc-65m-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-65-M-CL",
+        "series": "EMC",
+        "interface": "CL",
+        "fps": null,
+        "color": "Mono",
+        "mp": 65.4,
+        "url": "https://illunis.com/camera-products/emc-65m-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-65-M-EMB",
+        "series": "EMC",
+        "interface": "Embedded",
+        "fps": null,
+        "color": "Mono",
+        "mp": 65.4,
+        "url": "https://illunis.com/camera-products/emc-65m-global-shutter-cmos/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX4651",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "35mm",
+    "pixel_um": 4.6,
+    "res_w": 8424,
+    "res_h": 6032,
+    "res_text": "8424x6032",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "50.8",
+    "camera_count": 4,
+    "brands": "illunis",
+    "series": "EMC",
+    "camera_models": "illunis:EMC-51-C-CL; illunis:EMC-51-C-EMB; illunis:EMC-51-M-CL; illunis:EMC-51-M-EMB",
+    "sources": "official_copy+epix+expo21xx",
+    "cameras": [
+      {
+        "brand": "illunis",
+        "model": "EMC-51-C-CL",
+        "series": "EMC",
+        "interface": "CL",
+        "fps": null,
+        "color": "Color",
+        "mp": 50.8,
+        "url": "https://illunis.com/camera-products/emc-51m-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-51-C-EMB",
+        "series": "EMC",
+        "interface": "Embedded",
+        "fps": null,
+        "color": "Color",
+        "mp": 50.8,
+        "url": "https://illunis.com/camera-products/emc-51m-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-51-M-CL",
+        "series": "EMC",
+        "interface": "CL",
+        "fps": null,
+        "color": "Mono",
+        "mp": 50.8,
+        "url": "https://illunis.com/camera-products/emc-51m-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-51-M-EMB",
+        "series": "EMC",
+        "interface": "Embedded",
+        "fps": null,
+        "color": "Mono",
+        "mp": 50.8,
+        "url": "https://illunis.com/camera-products/emc-51m-global-shutter-cmos/"
+      }
+    ]
+  },
+  {
+    "sensor": "120MXS",
+    "chip_vendor_guess": "Canon",
+    "optical_format": "APS-H",
+    "pixel_um": 2.2,
+    "res_w": 13272,
+    "res_h": 9176,
+    "res_text": "13272x9176",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono; RGBIR",
+    "mp_variants": "121.8",
+    "camera_count": 3,
+    "brands": "illunis",
+    "series": "CMV",
+    "camera_models": "illunis:CMV-120-C-CL; illunis:CMV-120-M-CL; illunis:CMV-120-RGBIR-CL",
+    "sources": "stemmer-imagingusa.com",
+    "cameras": [
+      {
+        "brand": "illunis",
+        "model": "CMV-120-C-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 5.2,
+        "color": "Color",
+        "mp": 121.8,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-120-M-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 5.2,
+        "color": "Mono",
+        "mp": 121.8,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      },
+      {
+        "brand": "illunis",
+        "model": "CMV-120-RGBIR-CL",
+        "series": "CMV",
+        "interface": "CL",
+        "fps": 5.2,
+        "color": "RGBIR",
+        "mp": 121.8,
+        "url": "https://www.stemmer-imagingusa.com/cameras/illunis/area-scan"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX661",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "Medium",
+    "pixel_um": 3.45,
+    "res_w": 13392,
+    "res_h": 9528,
+    "res_text": "13392x9528",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "127.6",
+    "camera_count": 2,
+    "brands": "illunis",
+    "series": "EMC",
+    "camera_models": "illunis:EMC-128-C-CL; illunis:EMC-128-M-CL",
+    "sources": "official_summary+sony_imx661",
+    "cameras": [
+      {
+        "brand": "illunis",
+        "model": "EMC-128-C-CL",
+        "series": "EMC",
+        "interface": "CL",
+        "fps": 4.2,
+        "color": "Color",
+        "mp": 127.6,
+        "url": "https://illunis.com/camera-products/emc-128-global-shutter-cmos/"
+      },
+      {
+        "brand": "illunis",
+        "model": "EMC-128-M-CL",
+        "series": "EMC",
+        "interface": "CL",
+        "fps": 4.2,
+        "color": "Mono",
+        "mp": 127.6,
+        "url": "https://illunis.com/camera-products/emc-128-global-shutter-cmos/"
+      }
+    ]
+  }
+]

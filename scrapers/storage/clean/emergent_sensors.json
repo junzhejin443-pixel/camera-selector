@@ -1,0 +1,2280 @@
+[
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 6,
+    "brands": "Emergent",
+    "series": "EROS; HR; HT",
+    "camera_models": "Emergent:HE-5000-S; Emergent:HE-5000-S; Emergent:HR-5000-S; Emergent:HR-5000-S; Emergent:HT-4000; Emergent:HT-5000-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-5000-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 163.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-5000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HE-5000-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 163.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-5000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-5000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 163.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-5000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-5000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 163.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-5000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-4000",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 163.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-4000/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-5000-S",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 163.0,
+        "color": null,
+        "mp": 5.0,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-5000-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX541",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4504,
+    "res_h": 4504,
+    "res_text": "4504x4504",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "20.28",
+    "camera_count": 6,
+    "brands": "Emergent",
+    "series": "EROS; HR; HT",
+    "camera_models": "Emergent:HE-20000-SBL; Emergent:HR-20000-SBL; Emergent:HT-20000; Emergent:HT-20000-S; Emergent:HT-20000-SB; Emergent:HT-20000-SBL",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-20000-SBL",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 35.0,
+        "color": null,
+        "mp": 20.28,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-20000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-20000-SBL",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 43.0,
+        "color": null,
+        "mp": 20.28,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-20000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-20000",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 35.0,
+        "color": null,
+        "mp": 20.28,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-20000/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-20000-S",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 35.0,
+        "color": null,
+        "mp": 20.28,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-20000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-20000-SB",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 35.0,
+        "color": null,
+        "mp": 20.28,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-20000-sb/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-20000-SBL",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 35.0,
+        "color": null,
+        "mp": 20.28,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-20000-sbl/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.2",
+    "camera_count": 5,
+    "brands": "Emergent",
+    "series": "EROS; HR; HT",
+    "camera_models": "Emergent:HE-3000-S; Emergent:HE-3000-S; Emergent:HR-3000-S; Emergent:HR-3000-S; Emergent:HT-3000-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-3000-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 216.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-3000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HE-3000-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 216.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-3000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-3000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 216.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-3000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-3000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 216.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-3000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-3000-S",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 216.0,
+        "color": null,
+        "mp": 3.2,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-3000-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 5,
+    "brands": "Emergent",
+    "series": "EROS; HR; HT",
+    "camera_models": "Emergent:HE-12000-S; Emergent:HE-12000-S; Emergent:HR-12000-S; Emergent:HR-12000-S; Emergent:HT-12000-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-12000-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 80.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-12000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HE-12000-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 80.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-12000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-12000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 80.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-12000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-12000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 80.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-12000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-12000-S",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 80.0,
+        "color": null,
+        "mp": 12.0,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-12000-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX255",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.9",
+    "camera_count": 5,
+    "brands": "Emergent",
+    "series": "EROS; HR; HT",
+    "camera_models": "Emergent:HE-8000-S; Emergent:HE-8000-S; Emergent:HR-8000-S; Emergent:HR-8000-S; Emergent:HT-8000-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-8000-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 110.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-8000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HE-8000-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 110.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-8000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-8000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 110.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-8000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-8000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 110.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-8000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-8000-S",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 110.0,
+        "color": null,
+        "mp": 8.9,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-8000-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX422",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7",
+    "pixel_um": 4.5,
+    "res_w": 1624,
+    "res_h": 1240,
+    "res_text": "1624x1240",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "2.01",
+    "camera_count": 5,
+    "brands": "Emergent",
+    "series": "BOLT; EROS; HR; HT",
+    "camera_models": "Emergent:HB-2000-S; Emergent:HE-2000-S; Emergent:HR-2000-S; Emergent:HT-2000; Emergent:HT-2000-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-2000-S",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 485.0,
+        "color": null,
+        "mp": 2.01,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-2000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HE-2000-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 239.0,
+        "color": null,
+        "mp": 2.01,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-2000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-2000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 485.0,
+        "color": null,
+        "mp": 2.01,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-2000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-2000",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 239.0,
+        "color": null,
+        "mp": 2.01,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-2000/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-2000-S",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 239.0,
+        "color": null,
+        "mp": 2.01,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-2000-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX542",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 5320,
+    "res_h": 3032,
+    "res_text": "5320x3032",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "16.13",
+    "camera_count": 5,
+    "brands": "Emergent",
+    "series": "EROS; HR; HT",
+    "camera_models": "Emergent:HE-16000-SBL; Emergent:HR-16000-SBL; Emergent:HT-16000-SB; Emergent:HT-16000-SBL; Emergent:HT-17000-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-16000-SBL",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 45.0,
+        "color": null,
+        "mp": 16.13,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-16000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-16000-SBL",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 52.0,
+        "color": null,
+        "mp": 16.13,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-16000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-16000-SB",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 45.0,
+        "color": null,
+        "mp": 16.13,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-16000-sb/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-16000-SBL",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 45.0,
+        "color": null,
+        "mp": 16.13,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-16000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-17000-S",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 45.0,
+        "color": null,
+        "mp": 16.13,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-17000-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "35mm",
+    "pixel_um": 3.2,
+    "res_w": 9344,
+    "res_h": 7000,
+    "res_text": "9344x7000",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "65.0; 65.4",
+    "camera_count": 4,
+    "brands": "Emergent",
+    "series": "BOLT; HT; XTREME; ZENITH",
+    "camera_models": "Emergent:HB-65000-G; Emergent:HT-50000; Emergent:HX-65000-G; Emergent:HZ-65000-G",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-65000-G",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 35.0,
+        "color": null,
+        "mp": 65.0,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-65000-g/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-50000",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 35.0,
+        "color": null,
+        "mp": 65.0,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-50000/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HX-65000-G",
+        "series": "XTREME",
+        "interface": "50GigE",
+        "fps": 71.0,
+        "color": null,
+        "mp": 65.4,
+        "url": "https://emergentvisiontec.com/products/xtreme-hx-50gige-cameras-rdma-area-scan/hx-65000-g/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HZ-65000-G",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 71.0,
+        "color": null,
+        "mp": 65.4,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-65000-g/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX420",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 4.5,
+    "res_w": 3208,
+    "res_h": 2200,
+    "res_text": "3208x2200",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "7.06; 7.1",
+    "camera_count": 4,
+    "brands": "Emergent",
+    "series": "BOLT; EROS; HR; HT",
+    "camera_models": "Emergent:HB-7000-S; Emergent:HE-7000-S; Emergent:HR-7000-S; Emergent:HT-7000-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-7000-S",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 210.0,
+        "color": null,
+        "mp": 7.1,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-7000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HE-7000-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 74.0,
+        "color": null,
+        "mp": 7.06,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-7000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-7000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 170.0,
+        "color": null,
+        "mp": 7.06,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-7000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-7000-S",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 74.0,
+        "color": null,
+        "mp": 7.06,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-7000-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX421",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3",
+    "pixel_um": 4.5,
+    "res_w": 1936,
+    "res_h": 1464,
+    "res_text": "1936x1464",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "2.8",
+    "camera_count": 4,
+    "brands": "Emergent",
+    "series": "BOLT; EROS; HR; HT",
+    "camera_models": "Emergent:HB-2800-S; Emergent:HE-2800-S; Emergent:HR-2800-S; Emergent:HT-2800-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-2800-S",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 399.0,
+        "color": null,
+        "mp": 2.8,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-2800-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HE-2800-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 175.0,
+        "color": null,
+        "mp": 2.8,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-2800-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-2800-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 410.0,
+        "color": null,
+        "mp": 2.8,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-2800-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-2800-S",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 175.0,
+        "color": null,
+        "mp": 2.8,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-2800-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX425",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 9.0,
+    "res_w": 1604,
+    "res_h": 1100,
+    "res_text": "1604x1100",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "1.76",
+    "camera_count": 4,
+    "brands": "Emergent",
+    "series": "BOLT; EROS; HR; HT",
+    "camera_models": "Emergent:HB-1800-S; Emergent:HE-1800-S; Emergent:HR-1800-S; Emergent:HT-1800-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-1800-S",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 660.0,
+        "color": null,
+        "mp": 1.76,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-1800-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HE-1800-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 257.0,
+        "color": null,
+        "mp": 1.76,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-1800-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-1800-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 660.0,
+        "color": null,
+        "mp": 1.76,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-1800-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-1800-S",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 257.0,
+        "color": null,
+        "mp": 1.76,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-1800-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX426",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7",
+    "pixel_um": 9.0,
+    "res_w": 812,
+    "res_h": 620,
+    "res_text": "812x620",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "0.5",
+    "camera_count": 4,
+    "brands": "Emergent",
+    "series": "BOLT; EROS; HR; HT",
+    "camera_models": "Emergent:HB-500-S; Emergent:HE-500-S; Emergent:HR-500-S; Emergent:HT-500-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-500-S",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 1586.0,
+        "color": null,
+        "mp": 0.5,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-500-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HE-500-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 753.0,
+        "color": null,
+        "mp": 0.5,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-500-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-500-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 1586.0,
+        "color": null,
+        "mp": 0.5,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-500-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-500-S",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 753.0,
+        "color": null,
+        "mp": 0.5,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-500-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5320,
+    "res_h": 4600,
+    "res_text": "5320x4600",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "24.47",
+    "camera_count": 4,
+    "brands": "Emergent",
+    "series": "EROS; HR; HT",
+    "camera_models": "Emergent:HE-25000-SBL; Emergent:HR-25000-SBL; Emergent:HT-25000-SB; Emergent:HT-25000-SBL",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-25000-SBL",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 30.0,
+        "color": null,
+        "mp": 24.47,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-25000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-25000-SBL",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 35.0,
+        "color": null,
+        "mp": 24.47,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-25000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-25000-SB",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 30.0,
+        "color": null,
+        "mp": 24.47,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-25000-sb/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-25000-SBL",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 30.0,
+        "color": null,
+        "mp": 24.47,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-25000-sbl/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX546",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3",
+    "pixel_um": 2.74,
+    "res_w": 2840,
+    "res_h": 2840,
+    "res_text": "2840x2840",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "8.1",
+    "camera_count": 4,
+    "brands": "Emergent",
+    "series": "EROS; HR; HT",
+    "camera_models": "Emergent:HE-8000-SBL; Emergent:HR-8000-SBL; Emergent:HT-8000-SB; Emergent:HT-8000-SBL",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-8000-SBL",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 87.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-8000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-8000-SBL",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 73.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-8000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-8000-SB",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 87.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-8000-sb/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-8000-SBL",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 87.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-8000-sbl/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX547",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 2.74,
+    "res_w": 2464,
+    "res_h": 2064,
+    "res_text": "2464x2064",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "5.1",
+    "camera_count": 4,
+    "brands": "Emergent",
+    "series": "EROS; HR; HT",
+    "camera_models": "Emergent:HE-5000-SBL; Emergent:HR-5000-SBL; Emergent:HT-5000-SB; Emergent:HT-5000-SBL",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-5000-SBL",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 124.0,
+        "color": null,
+        "mp": 5.1,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-5000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-5000-SBL",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 99.0,
+        "color": null,
+        "mp": 5.1,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-5000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-5000-SB",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 124.0,
+        "color": null,
+        "mp": 5.1,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-5000-sb/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-5000-SBL",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 124.0,
+        "color": null,
+        "mp": 5.1,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-5000-sbl/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX342",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "27.9mm",
+    "pixel_um": 3.45,
+    "res_w": 6464,
+    "res_h": 4852,
+    "res_text": "6464x4852",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "31.36",
+    "camera_count": 3,
+    "brands": "Emergent",
+    "series": "BOLT; HR; HT",
+    "camera_models": "Emergent:HB-30000-S; Emergent:HR-30000-S; Emergent:HT-30000-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-30000-S",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 35.0,
+        "color": null,
+        "mp": 31.36,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-30000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-30000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 35.0,
+        "color": null,
+        "mp": 31.36,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-30000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-30000-S",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 35.0,
+        "color": null,
+        "mp": 31.36,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-30000-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX487",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3",
+    "pixel_um": 2.74,
+    "res_w": 2848,
+    "res_h": 2848,
+    "res_text": "2848x2848",
+    "shutter_variants": "Global",
+    "color_variants": "UV",
+    "mp_variants": "8.1",
+    "camera_count": 3,
+    "brands": "Emergent",
+    "series": "BOLT; EROS; HR",
+    "camera_models": "Emergent:HB-8000-SB-U; Emergent:HE-8000-SB-U; Emergent:HR-8000-SB-U",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-8000-SB-U",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 197.0,
+        "color": "UV",
+        "mp": 8.1,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-8000-sb-u/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HE-8000-SB-U",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 87.0,
+        "color": "UV",
+        "mp": 8.1,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-8000-sb-u/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-8000-SB-U",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 145.0,
+        "color": "UV",
+        "mp": 8.1,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-8000-sb-u/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX535",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1",
+    "pixel_um": 2.74,
+    "res_w": 4128,
+    "res_h": 3008,
+    "res_text": "4128x3008",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "12.3; 12.4",
+    "camera_count": 3,
+    "brands": "Emergent",
+    "series": "BOLT; HR; HT",
+    "camera_models": "Emergent:HB-12000-SB; Emergent:HR-12000-SB; Emergent:HT-12000-SB",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-12000-SB",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 187.0,
+        "color": null,
+        "mp": 12.4,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-12000-sb/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-12000-SB",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 102.0,
+        "color": null,
+        "mp": 12.3,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-12000-sb/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-12000-SB",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 100.0,
+        "color": null,
+        "mp": 12.4,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-12000-sb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX545",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1",
+    "pixel_um": 2.74,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "12.4",
+    "camera_count": 3,
+    "brands": "Emergent",
+    "series": "EROS; HR; HT",
+    "camera_models": "Emergent:HE-12000-SBL; Emergent:HR-12000-SBL; Emergent:HT-12000-SBL",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-12000-SBL",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 12.4,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-12000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-12000-SBL",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 68.0,
+        "color": null,
+        "mp": 12.4,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-12000-sbl/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HT-12000-SBL",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 60.0,
+        "color": null,
+        "mp": 12.4,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-12000-sbl/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX32103",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "46.5mm",
+    "pixel_um": 3.2,
+    "res_w": 11276,
+    "res_h": 9200,
+    "res_text": "11276x9200",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "103.7",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "XTREME; ZENITH",
+    "camera_models": "Emergent:HX-100-G; Emergent:HZ-100-G",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HX-100-G",
+        "series": "XTREME",
+        "interface": "50GigE",
+        "fps": 24.0,
+        "color": null,
+        "mp": 103.7,
+        "url": "https://emergentvisiontec.com/products/xtreme-hx-50gige-cameras-rdma-area-scan/hx-100-g/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HZ-100-G",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 24.0,
+        "color": null,
+        "mp": 103.7,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-100-g/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX32152",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "60.6mm",
+    "pixel_um": 3.2,
+    "res_w": 16720,
+    "res_h": 9256,
+    "res_text": "16720x9256",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "152.0",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "XTREME; ZENITH",
+    "camera_models": "Emergent:HX-150-G; Emergent:HZ-150-G",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HX-150-G",
+        "series": "XTREME",
+        "interface": "50GigE",
+        "fps": 16.0,
+        "color": null,
+        "mp": 152.0,
+        "url": "https://emergentvisiontec.com/products/xtreme-hx-50gige-cameras-rdma-area-scan/hx-150-g/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HZ-150-G",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 16.0,
+        "color": null,
+        "mp": 152.0,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-150-g/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4502",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 4.5,
+    "res_w": 2048,
+    "res_h": 1216,
+    "res_text": "2048x1216",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "2.5",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "XTREME; ZENITH",
+    "camera_models": "Emergent:HX-2000-G; Emergent:HZ-2000-G",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HX-2000-G",
+        "series": "XTREME",
+        "interface": "50GigE",
+        "fps": 1730.0,
+        "color": null,
+        "mp": 2.5,
+        "url": "https://emergentvisiontec.com/products/xtreme-hx-50gige-cameras-rdma-area-scan/hx-2000-g/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HZ-2000-G",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 3462.0,
+        "color": null,
+        "mp": 2.5,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-2000-g/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4510",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "22.9mm",
+    "pixel_um": 4.5,
+    "res_w": 4608,
+    "res_h": 2176,
+    "res_text": "4608x2176",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "10.0",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "XTREME; ZENITH",
+    "camera_models": "Emergent:HX-10000-G; Emergent:HZ-10000-G",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HX-10000-G",
+        "series": "XTREME",
+        "interface": "50GigE",
+        "fps": 500.0,
+        "color": null,
+        "mp": 10.0,
+        "url": "https://emergentvisiontec.com/products/xtreme-hx-50gige-cameras-rdma-area-scan/hx-10000-g/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HZ-10000-G",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 1000.0,
+        "color": null,
+        "mp": 10.0,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-10000-g/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4521",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "29.5mm",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 4096,
+    "res_text": "5120x4096",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "21.0",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "XTREME; ZENITH",
+    "camera_models": "Emergent:HX-21000-G; Emergent:HZ-21000-G",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HX-21000-G",
+        "series": "XTREME",
+        "interface": "50GigE",
+        "fps": 300.0,
+        "color": null,
+        "mp": 21.0,
+        "url": "https://emergentvisiontec.com/products/xtreme-hx-50gige-cameras-rdma-area-scan/hx-21000-g/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HZ-21000-G",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 542.0,
+        "color": null,
+        "mp": 21.0,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-21000-g/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250MYR",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Polarization",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "EROS; HR",
+    "camera_models": "Emergent:HE-5000-S; Emergent:HR-5000-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-5000-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 163.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-5000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-5000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 163.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-5000-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253MYR",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Polarization",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "EROS; HR",
+    "camera_models": "Emergent:HE-12000-S; Emergent:HR-12000-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-12000-S",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 80.0,
+        "color": "Polarization",
+        "mp": 12.0,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-12000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-12000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 80.0,
+        "color": "Polarization",
+        "mp": 12.0,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-12000-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX367",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "4/3",
+    "pixel_um": 3.45,
+    "res_w": 4416,
+    "res_h": 4428,
+    "res_text": "4416x4428",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "19.5",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "BOLT; HR",
+    "camera_models": "Emergent:HB-20000-S; Emergent:HR-20000-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-20000-S",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 43.0,
+        "color": null,
+        "mp": 19.5,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-20000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-20000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 43.0,
+        "color": null,
+        "mp": 19.5,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-20000-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX387",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "4/3",
+    "pixel_um": 3.45,
+    "res_w": 5456,
+    "res_h": 3076,
+    "res_text": "5456x3076",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "16.8",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "BOLT; HR",
+    "camera_models": "Emergent:HB-17000-S; Emergent:HR-17000-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-17000-S",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 61.0,
+        "color": null,
+        "mp": 16.8,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-17000-s/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-17000-S",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 61.0,
+        "color": null,
+        "mp": 16.8,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-17000-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX530",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5320,
+    "res_h": 4600,
+    "res_text": "5320x4600",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "24.47",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "BOLT; HR",
+    "camera_models": "Emergent:HB-25000-SB; Emergent:HR-25000-SB",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-25000-SB",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 105.0,
+        "color": null,
+        "mp": 24.47,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-25000-sb/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-25000-SB",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 51.0,
+        "color": null,
+        "mp": 24.47,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-25000-sb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX531",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4504,
+    "res_h": 4504,
+    "res_text": "4504x4504",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "20.28",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "BOLT; HR",
+    "camera_models": "Emergent:HB-20000-SB; Emergent:HR-20000-SB",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-20000-SB",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 107.0,
+        "color": null,
+        "mp": 20.28,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-20000-sb/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-20000-SB",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 61.0,
+        "color": null,
+        "mp": 20.28,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-20000-sb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX532",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 5320,
+    "res_h": 3032,
+    "res_text": "5320x3032",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "16.13",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "BOLT; HR",
+    "camera_models": "Emergent:HB-16000-SB; Emergent:HR-16000-SB",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-16000-SB",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 156.0,
+        "color": null,
+        "mp": 16.13,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-16000-sb/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-16000-SB",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 77.0,
+        "color": null,
+        "mp": 16.13,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-16000-sb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX536",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3",
+    "pixel_um": 2.74,
+    "res_w": 2848,
+    "res_h": 2848,
+    "res_text": "2848x2848",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "8.1",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "BOLT; HR",
+    "camera_models": "Emergent:HB-8000-SB; Emergent:HR-8000-SB",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-8000-SB",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 197.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-8000-sb/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-8000-SB",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 145.0,
+        "color": null,
+        "mp": 8.1,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-8000-sb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX537",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 2.74,
+    "res_w": 2464,
+    "res_h": 2064,
+    "res_text": "2464x2064",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "5.1; 2464.0",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "BOLT; HR",
+    "camera_models": "Emergent:HB-5000-SB; Emergent:HR-5000-SB",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-5000-SB",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 265.0,
+        "color": null,
+        "mp": 2464.0,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-5000-sb/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HR-5000-SB",
+        "series": "HR",
+        "interface": "10GigE",
+        "fps": 240.0,
+        "color": null,
+        "mp": 5.1,
+        "url": "https://emergentvisiontec.com/products/hr-10gige-cameras-rdma-area-scan/hr-5000-sb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX949",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.8\"",
+    "pixel_um": 5.48,
+    "res_w": 4112,
+    "res_h": 3088,
+    "res_text": "4112x3088",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "12.6",
+    "camera_count": 2,
+    "brands": "Emergent",
+    "series": "BOLT; ZENITH",
+    "camera_models": "Emergent:HB-12000-SBS; Emergent:HZ-12000-SBS",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-12000-SBS",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 811.0,
+        "color": null,
+        "mp": 12.6,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-12000-sbs/"
+      },
+      {
+        "brand": "Emergent",
+        "model": "HZ-12000-SBS",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 811.0,
+        "color": null,
+        "mp": 12.6,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-12000-sbs/"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV12000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "28mm",
+    "pixel_um": 5.5,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "12.0",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "HT",
+    "camera_models": "Emergent:HT-12000",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HT-12000",
+        "series": "HT",
+        "interface": "10GigE",
+        "fps": 84.0,
+        "color": null,
+        "mp": 12.0,
+        "url": "https://emergentvisiontec.com/products/ht-10gige-cameras-rdma-area-scan/ht-12000/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "26.21",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "BOLT",
+    "camera_models": "Emergent:HB-25000-G",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-25000-G",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 74.0,
+        "color": null,
+        "mp": 26.21,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-25000-g/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 2.5,
+    "res_w": 2600,
+    "res_h": 2160,
+    "res_text": "2600x2160",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "5.61",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "BOLT",
+    "camera_models": "Emergent:HB-5000-G",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-5000-G",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 289.0,
+        "color": null,
+        "mp": 5.61,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-5000-g/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2509",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 2.5,
+    "res_w": 4200,
+    "res_h": 2160,
+    "res_text": "4200x2160",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "9.1",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "BOLT",
+    "camera_models": "Emergent:HB-9000-G",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-9000-G",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 287.0,
+        "color": null,
+        "mp": 9.1,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-9000-g/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2518",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 2.5,
+    "res_w": 4508,
+    "res_h": 4096,
+    "res_text": "4508x4096",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "18.5",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "BOLT",
+    "camera_models": "Emergent:HB-18000-G",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-18000-G",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 139.0,
+        "color": null,
+        "mp": 18.5,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-18000-g/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT5514BSI",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "30.5mm",
+    "pixel_um": 5.5,
+    "res_w": 4608,
+    "res_h": 3072,
+    "res_text": "4608x3072",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "14.0",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "ZENITH",
+    "camera_models": "Emergent:HZ-14000-GB",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HZ-14000-GB",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 670.0,
+        "color": null,
+        "mp": 14.0,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-14000-gb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX661",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "3.6\"",
+    "pixel_um": 3.45,
+    "res_w": 13376,
+    "res_h": 9528,
+    "res_text": "13376x9528",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "127.4",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "BOLT",
+    "camera_models": "Emergent:HB-127-S",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-127-S",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 17.0,
+        "color": null,
+        "mp": 127.4,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-127-s/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX925",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 4608,
+    "res_text": "5328x4608",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "24.5",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "ZENITH",
+    "camera_models": "Emergent:HZ-25000-SB",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HZ-25000-SB",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 443.0,
+        "color": null,
+        "mp": 24.5,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-25000-sb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX926",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": null,
+    "res_w": 4000,
+    "res_h": 3000,
+    "res_text": "4000x3000",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "12.4",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "ZENITH",
+    "camera_models": "Emergent:HZ-12000-SB",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HZ-12000-SB",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 662.0,
+        "color": null,
+        "mp": 12.4,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-12000-sb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX927",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2.5\"",
+    "pixel_um": 2.74,
+    "res_w": 10240,
+    "res_h": 10240,
+    "res_text": "10240x10240",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "105.0",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "ZENITH",
+    "camera_models": "Emergent:HZ-100-SB",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HZ-100-SB",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 113.0,
+        "color": null,
+        "mp": 105.0,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-100-sb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX928",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2.0\"",
+    "pixel_um": 2.74,
+    "res_w": 8256,
+    "res_h": 8256,
+    "res_text": "8256x8256",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "68.0",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "ZENITH",
+    "camera_models": "Emergent:HZ-65000-SB",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HZ-65000-SB",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 138.0,
+        "color": null,
+        "mp": 68.0,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-65000-sb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX929",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 8224,
+    "res_h": 6176,
+    "res_text": "8224x6176",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "50.0",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "ZENITH",
+    "camera_models": "Emergent:HZ-50000-SB",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HZ-50000-SB",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 225.0,
+        "color": null,
+        "mp": 50.0,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-50000-sb/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX936",
+    "chip_vendor_guess": "Sony",
+    "optical_format": null,
+    "pixel_um": null,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "12.4",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "BOLT",
+    "camera_models": "Emergent:HB-12000-SBL",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HB-12000-SBL",
+        "series": "BOLT",
+        "interface": "25GigE",
+        "fps": 339.0,
+        "color": null,
+        "mp": 12.4,
+        "url": "https://emergentvisiontec.com/products/bolt-hb-25gige-cameras-rdma-area-scan/hb-12000-sbl/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX947",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2.5\"",
+    "pixel_um": 5.48,
+    "res_w": 5136,
+    "res_h": 5136,
+    "res_text": "5136x5136",
+    "shutter_variants": "Global",
+    "color_variants": "",
+    "mp_variants": "26.0",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "ZENITH",
+    "camera_models": "Emergent:HZ-25000-SBS",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HZ-25000-SBS",
+        "series": "ZENITH",
+        "interface": "100GigE",
+        "fps": 423.0,
+        "color": null,
+        "mp": 26.0,
+        "url": "https://emergentvisiontec.com/products/zenith-hz-100gige-cameras-rdma-area-scan/hz-25000-sbs/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX990",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2",
+    "pixel_um": 5.0,
+    "res_w": 1296,
+    "res_h": 1032,
+    "res_text": "1296x1032",
+    "shutter_variants": "Global",
+    "color_variants": "SWIR",
+    "mp_variants": "1.31",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "EROS",
+    "camera_models": "Emergent:HE-1300-S-I",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-1300-S-I",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 134.7,
+        "color": "SWIR",
+        "mp": 1.31,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-1300-s-i/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX991",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/4",
+    "pixel_um": 5.0,
+    "res_w": 656,
+    "res_h": 520,
+    "res_text": "656x520",
+    "shutter_variants": "Global",
+    "color_variants": "SWIR",
+    "mp_variants": "0.33",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "EROS",
+    "camera_models": "Emergent:HE-300-S-I",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-300-S-I",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 258.8,
+        "color": "SWIR",
+        "mp": 0.33,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-300-s-i/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX992",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.4",
+    "pixel_um": 3.45,
+    "res_w": 2560,
+    "res_h": 2048,
+    "res_text": "2560x2048",
+    "shutter_variants": "Global",
+    "color_variants": "SWIR",
+    "mp_variants": "5.24",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "EROS",
+    "camera_models": "Emergent:HE-5300-S-I",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-5300-S-I",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 131.9,
+        "color": "SWIR",
+        "mp": 5.24,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-5300-s-i/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX993",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "SWIR",
+    "mp_variants": "3.14",
+    "camera_count": 1,
+    "brands": "Emergent",
+    "series": "EROS",
+    "camera_models": "Emergent:HE-3200-S-I",
+    "sources": "emergentvisiontec.com",
+    "cameras": [
+      {
+        "brand": "Emergent",
+        "model": "HE-3200-S-I",
+        "series": "EROS",
+        "interface": "10GigE",
+        "fps": 173.4,
+        "color": "SWIR",
+        "mp": 3.14,
+        "url": "https://emergentvisiontec.com/products/eros-he-10gige-cameras-rdma-area-scan/he-3200-s-i/"
+      }
+    ]
+  }
+]

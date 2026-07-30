@@ -1,0 +1,405 @@
+[
+  {
+    "sensor": "sCMOS",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "23.0 mm",
+    "pixel_um": 4.6,
+    "res_w": 4416,
+    "res_h": 2368,
+    "res_text": "4416x2368",
+    "shutter_variants": "Global; Global & Rolling; Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.15; 4.19; 5.53; 9.42; 10.46; 26.21",
+    "camera_count": 17,
+    "brands": "PCO",
+    "series": "edge; panda; pixelfly",
+    "camera_models": "PCO:pco.edge 10 bi CLHS; PCO:pco.edge 10 bi LT CLHS; PCO:pco.edge 26 CLHS; PCO:pco.edge 26 DS CLHS; PCO:pco.edge 26 USB; PCO:pco.edge 3.1 USB; PCO:pco.edge 4.2 CLHS; PCO:pco.edge 4.2 LT USB; PCO:pco.edge 4.2 USB; PCO:pco.edge 5.5 CLHS; PCO:pco.edge 5.5 DS CLHS; PCO:pco.edge 5.5 USB; PCO:pco.edge 9.4 bi CLHS; PCO:pco.panda 26; PCO:pco.panda 26 DS; PCO:pco.panda 4.2; PCO:pco.pixelfly 26 CLHS",
+    "sources": "excelitas.com/product/pco*",
+    "cameras": [
+      {
+        "brand": "PCO",
+        "model": "pco.edge 10 bi CLHS",
+        "series": "edge",
+        "interface": "CLHS",
+        "fps": 122.0,
+        "color": "Mono",
+        "mp": 10.46,
+        "url": "https://www.excelitas.com/product/pcoedge-10-bi-clhs-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 10 bi LT CLHS",
+        "series": "edge",
+        "interface": "CLHS",
+        "fps": 122.0,
+        "color": "Mono",
+        "mp": 10.46,
+        "url": "https://www.excelitas.com/product/pcoedge-10-bi-lt-clhs-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 26 CLHS",
+        "series": "edge",
+        "interface": "CLHS",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.excelitas.com/product/pcoedge-26-clhs-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 26 DS CLHS",
+        "series": "edge",
+        "interface": "CLHS",
+        "fps": null,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.excelitas.com/product/pcoedge-26-ds-clhs-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 26 USB",
+        "series": "edge",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.excelitas.com/product/pcoedge-26-usb-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 3.1 USB",
+        "series": "edge",
+        "interface": "USB3",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.excelitas.com/product/pcoedge-31-usb-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 4.2 CLHS",
+        "series": "edge",
+        "interface": "CLHS",
+        "fps": 100.0,
+        "color": "Mono",
+        "mp": 4.19,
+        "url": "https://www.excelitas.com/product/pcoedge-42-clhs-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 4.2 LT USB",
+        "series": "edge",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 4.19,
+        "url": "https://www.excelitas.com/product/pcoedge-42-lt-usb-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 4.2 USB",
+        "series": "edge",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 4.19,
+        "url": "https://www.excelitas.com/product/pcoedge-42-usb-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 5.5 CLHS",
+        "series": "edge",
+        "interface": "CLHS",
+        "fps": 100.0,
+        "color": "Color",
+        "mp": 5.53,
+        "url": "https://www.excelitas.com/product/pcoedge-55-clhs-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 5.5 DS CLHS",
+        "series": "edge",
+        "interface": "CLHS",
+        "fps": 100.0,
+        "color": "Color",
+        "mp": 5.53,
+        "url": "https://www.excelitas.com/product/pcoedge-55-ds-clhs-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 5.5 USB",
+        "series": "edge",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 5.53,
+        "url": "https://www.excelitas.com/product/pcoedge-55-usb-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 9.4 bi CLHS",
+        "series": "edge",
+        "interface": "CLHS",
+        "fps": 122.0,
+        "color": "Mono",
+        "mp": 9.42,
+        "url": "https://www.excelitas.com/product/pcoedge-94-bi-clhs-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.panda 26",
+        "series": "panda",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.excelitas.com/product/pcopanda-26-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.panda 26 DS",
+        "series": "panda",
+        "interface": "USB3",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.excelitas.com/product/pcopanda-26-ds-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.panda 4.2",
+        "series": "panda",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Color",
+        "mp": 4.19,
+        "url": "https://www.excelitas.com/product/pcopanda-42-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.pixelfly 26 CLHS",
+        "series": "pixelfly",
+        "interface": "CLHS",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.excelitas.com/product/pcopixelfly-26-clhs-scmos-camera/"
+      }
+    ]
+  },
+  {
+    "sensor": "back-illuminated sCMOS",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "18.8 mm",
+    "pixel_um": 6.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global & Rolling; Rolling",
+    "color_variants": "Mono; UV",
+    "mp_variants": "4.19",
+    "camera_count": 4,
+    "brands": "PCO",
+    "series": "edge; panda",
+    "camera_models": "PCO:pco.edge 4.2 bi USB; PCO:pco.edge 4.2 bi UV USB; PCO:pco.panda 4.2 bi; PCO:pco.panda 4.2 bi UV",
+    "sources": "excelitas.com/product/pco*",
+    "cameras": [
+      {
+        "brand": "PCO",
+        "model": "pco.edge 4.2 bi USB",
+        "series": "edge",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 4.19,
+        "url": "https://www.excelitas.com/product/pcoedge-42-bi-usb-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.edge 4.2 bi UV USB",
+        "series": "edge",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "UV",
+        "mp": 4.19,
+        "url": "https://www.excelitas.com/product/pcoedge-42-bi-uv-usb-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.panda 4.2 bi",
+        "series": "panda",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 4.19,
+        "url": "https://www.excelitas.com/product/pcopanda-42-bi-scmos-camera/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.panda 4.2 bi UV",
+        "series": "panda",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "UV",
+        "mp": 4.19,
+        "url": "https://www.excelitas.com/product/pcopanda-42-bi-uv-scmos-camera/"
+      }
+    ]
+  },
+  {
+    "sensor": "CCD",
+    "chip_vendor_guess": "Unknown CCD",
+    "optical_format": "11.2 mm",
+    "pixel_um": 6.45,
+    "res_w": null,
+    "res_h": null,
+    "res_text": "1392 pixel x 1040 pixel (normal)__BR__\n              800 pixel x 600 pixel (center ROI)",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "",
+    "camera_count": 2,
+    "brands": "PCO",
+    "series": "pixelfly",
+    "camera_models": "PCO:pco.pixelfly 1.4 DS USB; PCO:pco.pixelfly 1.4 USB",
+    "sources": "excelitas.com/product/pco*",
+    "cameras": [
+      {
+        "brand": "PCO",
+        "model": "pco.pixelfly 1.4 DS USB",
+        "series": "pixelfly",
+        "interface": "USB2",
+        "fps": 3.65,
+        "color": "Color",
+        "mp": null,
+        "url": "https://www.excelitas.com/product/pcopixelfly-14-ds-usb/"
+      },
+      {
+        "brand": "PCO",
+        "model": "pco.pixelfly 1.4 USB",
+        "series": "pixelfly",
+        "interface": "USB2",
+        "fps": 7.3,
+        "color": "Color",
+        "mp": null,
+        "url": "https://www.excelitas.com/product/pcopixelfly-14-usb/"
+      }
+    ]
+  },
+  {
+    "sensor": "21.8 mm x 19.8 mm",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "29.4 mm diag",
+    "pixel_um": 11.0,
+    "res_w": 1984,
+    "res_h": 1808,
+    "res_text": "1984x1808",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "3.59",
+    "camera_count": 1,
+    "brands": "PCO",
+    "series": "dimax",
+    "camera_models": "PCO:pco.dimax 3.6 ST",
+    "sources": "excelitas.com/product/pco*",
+    "cameras": [
+      {
+        "brand": "PCO",
+        "model": "pco.dimax 3.6 ST",
+        "series": "dimax",
+        "interface": "CLHS",
+        "fps": 2166.0,
+        "color": "Mono",
+        "mp": 3.59,
+        "url": "https://www.excelitas.com/product/pcodimax-36-st-high-speed-camera/"
+      }
+    ]
+  },
+  {
+    "sensor": "InGaAs",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "8.2 mm",
+    "pixel_um": 5.0,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "SWIR",
+    "mp_variants": "1.31",
+    "camera_count": 1,
+    "brands": "PCO",
+    "series": "pixelfly",
+    "camera_models": "PCO:pco.pixelfly 1.3 SWIR",
+    "sources": "excelitas.com/product/pco*",
+    "cameras": [
+      {
+        "brand": "PCO",
+        "model": "pco.pixelfly 1.3 SWIR",
+        "series": "pixelfly",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": "SWIR",
+        "mp": 1.31,
+        "url": "https://www.excelitas.com/product/pcopixelfly-13-swir/"
+      }
+    ]
+  },
+  {
+    "sensor": "bi sCMOS",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "23 mm",
+    "pixel_um": 4.6,
+    "res_w": 4416,
+    "res_h": 2368,
+    "res_text": "4416x2368",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "10.46",
+    "camera_count": 1,
+    "brands": "PCO",
+    "series": "pixelfly",
+    "camera_models": "PCO:pco.pixelfly 10 bi CLHS",
+    "sources": "excelitas.com/product/pco*",
+    "cameras": [
+      {
+        "brand": "PCO",
+        "model": "pco.pixelfly 10 bi CLHS",
+        "series": "pixelfly",
+        "interface": "CLHS",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 10.46,
+        "url": "https://www.excelitas.com/product/pcopixelfly-10-bi-clhs-camera/"
+      }
+    ]
+  },
+  {
+    "sensor": "sCMOS Pulsar",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "18.8 mm",
+    "pixel_um": 6.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global & Rolling",
+    "color_variants": "Mono",
+    "mp_variants": "4.19",
+    "camera_count": 1,
+    "brands": "PCO",
+    "series": "edge",
+    "camera_models": "PCO:pco.edge 4.2 bi XU USB",
+    "sources": "excelitas.com/product/pco*",
+    "cameras": [
+      {
+        "brand": "PCO",
+        "model": "pco.edge 4.2 bi XU USB",
+        "series": "edge",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 4.19,
+        "url": "https://www.excelitas.com/product/pcoedge-42-bi-xu-usb-scmos-camera/"
+      }
+    ]
+  }
+]

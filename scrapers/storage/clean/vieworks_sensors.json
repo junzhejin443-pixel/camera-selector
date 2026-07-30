@@ -1,0 +1,1862 @@
+[
+  {
+    "sensor": "IMX411",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "6.2\"",
+    "pixel_um": 3.76,
+    "res_w": 14192,
+    "res_h": 10640,
+    "res_text": "14192x10640",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "151.0; 604.0",
+    "camera_count": 7,
+    "brands": "Vieworks",
+    "series": "VC; VCS; VNP; VP; VPS",
+    "camera_models": "Vieworks:VC-151MC-M/C 5 H; Vieworks:VC-151MX-M/C 6 H; Vieworks:VCS-151MX2-M/C 6 H - PLUS; Vieworks:VNP-604MX-M/C 6 H; Vieworks:VP-151MC-M/C 5 H; Vieworks:VP-151MX-M/C 6 H; Vieworks:VPS-151MX-M/C 6 H - PLUS",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-151MC-M/C 5 H",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 5.5,
+        "color": "Mono or Color",
+        "mp": 151.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-151MC-M/C 5 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-151MX-M/C 6 H",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 6.2,
+        "color": "Mono or Color",
+        "mp": 151.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-151MX-M/C 6 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VCS-151MX2-M/C 6 H - PLUS",
+        "series": "VCS",
+        "interface": "CXP12",
+        "fps": 6.2,
+        "color": "Mono or Color",
+        "mp": 151.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VCS-151MX2-M/C 6 H - PLUS"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VNP-604MX-M/C 6 H",
+        "series": "VNP",
+        "interface": "CXP6",
+        "fps": 6.2,
+        "color": "Mono or Color",
+        "mp": 604.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VNP-604MX-M/C  6 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-151MC-M/C 5 H",
+        "series": "VP",
+        "interface": "CL",
+        "fps": 5.5,
+        "color": "Mono or Color",
+        "mp": 151.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-151MC-M/C 5 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-151MX-M/C 6 H",
+        "series": "VP",
+        "interface": "CXP6",
+        "fps": 6.2,
+        "color": "Mono or Color",
+        "mp": 151.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-151MX-M/C 6 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VPS-151MX-M/C 6 H - PLUS",
+        "series": "VPS",
+        "interface": "CXP12",
+        "fps": 6.2,
+        "color": "Mono or Color",
+        "mp": 151.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VPS-151MX-M/C 6 H - PLUS"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX661",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "56.73 mm",
+    "pixel_um": 3.45,
+    "res_w": 13376,
+    "res_h": 9528,
+    "res_text": "13376x9528",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "127.0",
+    "camera_count": 6,
+    "brands": "Vieworks",
+    "series": "VC; VP",
+    "camera_models": "Vieworks:VC-127MC-M/C 6 H; Vieworks:VC-127MX2-M/C 21 H; Vieworks:VC-127MX2-M/C 21 H - PLUS; Vieworks:VP-127MC-M/C 6 H; Vieworks:VP-127MX2-M/C 21 H; Vieworks:VP-127MX2-M/C 21 H - PLUS",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-127MC-M/C 6 H",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 6.2,
+        "color": "Mono or Color",
+        "mp": 127.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-127MC-M/C 6 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-127MX2-M/C 21 H",
+        "series": "VC",
+        "interface": "CXP12",
+        "fps": 21.9,
+        "color": "Mono or Color",
+        "mp": 127.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-127MX2-M/C 21 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-127MX2-M/C 21 H - PLUS",
+        "series": "VC",
+        "interface": "CXP12",
+        "fps": 21.9,
+        "color": "Mono or Color",
+        "mp": 127.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-127MX2-M/C 21 H - PLUS"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-127MC-M/C 6 H",
+        "series": "VP",
+        "interface": "CL",
+        "fps": 6.2,
+        "color": "Mono or Color",
+        "mp": 127.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-127MC-M/C 6 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-127MX2-M/C 21 H",
+        "series": "VP",
+        "interface": "CXP12",
+        "fps": 21.9,
+        "color": "Mono or Color",
+        "mp": 127.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-127MX2-M/C 21 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-127MX2-M/C 21 H - PLUS",
+        "series": "VP",
+        "interface": "CXP12",
+        "fps": 21.9,
+        "color": "Mono or Color",
+        "mp": 127.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-127MX2-M/C 21 H - PLUS"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV 50000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "35mm",
+    "pixel_um": 4.6,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "50.0; 200.0",
+    "camera_count": 5,
+    "brands": "Vieworks",
+    "series": "VC; VN; VNP; VP",
+    "camera_models": "Vieworks:VC-50MC-M/C 18; Vieworks:VC-50MX-M/C 30; Vieworks:VN-200MX-M/C 30; Vieworks:VNP-200MX-M/C 30; Vieworks:VP-50MX-M/C 30",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-50MC-M/C 18",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 17.5,
+        "color": "Mono or Color",
+        "mp": 50.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-50MC-M/C 18"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-50MX-M/C 30",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 30.0,
+        "color": "Mono or Color",
+        "mp": 50.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-50MX-M/C 30"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VN-200MX-M/C 30",
+        "series": "VN",
+        "interface": "CXP6",
+        "fps": 30.0,
+        "color": "Mono or Color",
+        "mp": 200.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VN-200MX-M/C 30"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VNP-200MX-M/C 30",
+        "series": "VNP",
+        "interface": "CXP6",
+        "fps": 30.0,
+        "color": "Mono or Color",
+        "mp": 200.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VNP-200MX-M/C 30"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-50MX-M/C 30",
+        "series": "VP",
+        "interface": "CXP6",
+        "fps": 30.0,
+        "color": "Mono or Color",
+        "mp": 50.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-50MX-M/C 30"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "25.0",
+    "camera_count": 5,
+    "brands": "Vieworks",
+    "series": "VC",
+    "camera_models": "Vieworks:VC-25M10G; Vieworks:VC-25MC-M/C 31 I; Vieworks:VC-25MX-M 42 I; Vieworks:VC-25MX-M/C 91 I; Vieworks:VC-25MX2-M/C 150 I",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-25M10G",
+        "series": "VC",
+        "interface": "10GigE",
+        "fps": 41.7,
+        "color": "Mono or Color",
+        "mp": 25.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-25M10G"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-25MC-M/C 31 I",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 31.7,
+        "color": "Mono or Color",
+        "mp": 25.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-25MC-M/C 31 I"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-25MX-M 42 I",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 41.7,
+        "color": "Mono or Color",
+        "mp": 25.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-25MX-M 42 I"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-25MX-M/C 91 I",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 91.3,
+        "color": "Mono or Color",
+        "mp": 25.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-25MX-M/C 91 I"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-25MX2-M/C 150 I",
+        "series": "VC",
+        "interface": "CXP12",
+        "fps": 150.2,
+        "color": "Mono or Color",
+        "mp": 25.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-25MX2-M/C 150 I"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color; Polarization",
+    "mp_variants": "5.0",
+    "camera_count": 5,
+    "brands": "Vieworks",
+    "series": "VQ; VZ",
+    "camera_models": "Vieworks:VQ-5MG2-M/C 24 H; Vieworks:VZ-5MG-M 23 H00-POL; Vieworks:VZ-5MG-M/C 23 H00; Vieworks:VZ-5MU-M 36 H00-POL; Vieworks:VZ-5MU-M/C 36 H00",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VQ-5MG2-M/C 24 H",
+        "series": "VQ",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono or Color",
+        "mp": 5.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VQ-5MG2-M/C 24 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-5MG-M 23 H00-POL",
+        "series": "VZ",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-5MG-M 23 H00-POL"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-5MG-M/C 23 H00",
+        "series": "VZ",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono or Color",
+        "mp": 5.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-5MG-M/C 23 H00"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-5MU-M 36 H00-POL",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-5MU-M 36 H00-POL"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-5MU-M/C 36 H00",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Mono or Color",
+        "mp": 5.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-5MU-M/C 36 H00"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV 12000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "APS-like",
+    "pixel_um": 5.5,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "12.0",
+    "camera_count": 4,
+    "brands": "Vieworks",
+    "series": "VC",
+    "camera_models": "Vieworks:VC-12MC-M/C 65; Vieworks:VC-12MX-M/C 180; Vieworks:VC-12MX-M/C 330 F; Vieworks:VC-12MX2-M/C 330 F",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-12MC-M/C 65",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 64.3,
+        "color": "Mono or Color",
+        "mp": 12.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-12MC-M/C 65"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-12MX-M/C 180",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 180.0,
+        "color": "Mono or Color",
+        "mp": 12.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-12MX-M/C 180"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-12MX-M/C 330 F",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 330.0,
+        "color": "Mono or Color",
+        "mp": 12.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-12MX-M/C 330 F"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-12MX2-M/C 330 F",
+        "series": "VC",
+        "interface": "CXP12",
+        "fps": 335.0,
+        "color": "Mono or Color",
+        "mp": 12.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-12MX2-M/C 330 F"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX32103",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2.9\"",
+    "pixel_um": 3.2,
+    "res_w": 11264,
+    "res_h": 9200,
+    "res_text": "11264x9200",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "103.0",
+    "camera_count": 4,
+    "brands": "Vieworks",
+    "series": "VC; VP",
+    "camera_models": "Vieworks:VC-103MC-M/C 7 I; Vieworks:VC-103MX2-M/C 24 I; Vieworks:VP-103MC-M/C 7 I; Vieworks:VP-103MX2-M/C 24 I",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-103MC-M/C 7 I",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 7.6,
+        "color": "Mono or Color",
+        "mp": 103.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-103MC-M/C 7 I"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-103MX2-M/C 24 I",
+        "series": "VC",
+        "interface": "CXP12",
+        "fps": 24.7,
+        "color": "Mono or Color",
+        "mp": 103.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-103MX2-M/C 24 I"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-103MC-M/C 7 I",
+        "series": "VP",
+        "interface": "CL",
+        "fps": 7.6,
+        "color": "Mono or Color",
+        "mp": 103.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-103MC-M/C 7 I"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-103MX2-M/C 24 I",
+        "series": "VP",
+        "interface": "CXP12",
+        "fps": 24.7,
+        "color": "Mono or Color",
+        "mp": 103.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-103MX2-M/C 24 I"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2.3\"",
+    "pixel_um": 3.2,
+    "res_w": 9344,
+    "res_h": 7000,
+    "res_text": "9344x7000",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "65.0",
+    "camera_count": 4,
+    "brands": "Vieworks",
+    "series": "VC; VP",
+    "camera_models": "Vieworks:VC-65MX-M/C 31 I; Vieworks:VC-65MX-M/C 35 I; Vieworks:VC-65MX2-M/C 71 I; Vieworks:VP-65MX-M/C 31 I",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-65MX-M/C 31 I",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 31.0,
+        "color": "Mono or Color",
+        "mp": 65.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-65MX-M/C 31 I"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-65MX-M/C 35 I",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 35.5,
+        "color": "Mono or Color",
+        "mp": 65.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-65MX-M/C 35 I"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-65MX2-M/C 71 I",
+        "series": "VC",
+        "interface": "CXP12",
+        "fps": 71.1,
+        "color": "Mono or Color",
+        "mp": 65.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-65MX2-M/C 71 I"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-65MX-M/C 31 I",
+        "series": "VP",
+        "interface": "CXP6",
+        "fps": 31.0,
+        "color": "Mono or Color",
+        "mp": 65.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-65MX-M/C 31 I"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX287",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "0.4; 20.0",
+    "camera_count": 4,
+    "brands": "Vieworks",
+    "series": "VQ; VZ",
+    "camera_models": "Vieworks:VQ-20MG2-M/C 6 H; Vieworks:VQ-400G2-M/C 291 H; Vieworks:VZ-400G-M/C 302 H; Vieworks:VZ-400U-M/C 528 H",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VQ-20MG2-M/C 6 H",
+        "series": "VQ",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono or Color",
+        "mp": 20.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VQ-20MG2-M/C 6 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VQ-400G2-M/C 291 H",
+        "series": "VQ",
+        "interface": "GigE",
+        "fps": 291.0,
+        "color": "Mono or Color",
+        "mp": 0.4,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VQ-400G2-M/C 291 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-400G-M/C 302 H",
+        "series": "VZ",
+        "interface": "GigE",
+        "fps": 302.0,
+        "color": "Mono or Color",
+        "mp": 0.4,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-400G-M/C 302 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-400U-M/C 528 H",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 528.0,
+        "color": "Mono or Color",
+        "mp": 0.4,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-400U-M/C 528 H"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX455",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2.7\"",
+    "pixel_um": 3.76,
+    "res_w": 9568,
+    "res_h": 6380,
+    "res_text": "9568x6380",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "61.0",
+    "camera_count": 4,
+    "brands": "Vieworks",
+    "series": "VC; VP",
+    "camera_models": "Vieworks:VC-61MC-M/C 13 H; Vieworks:VC-61MX-M/C 18 H; Vieworks:VP-61MC-M/C 13 H; Vieworks:VP-61MX-M/C 18 H",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-61MC-M/C 13 H",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 13.68,
+        "color": "Mono or Color",
+        "mp": 61.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-61MC-M/C 13 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-61MX-M/C 18 H",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 17.93,
+        "color": "Mono or Color",
+        "mp": 61.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-61MX-M/C 18 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-61MC-M/C 13 H",
+        "series": "VP",
+        "interface": "CL",
+        "fps": 13.68,
+        "color": "Mono or Color",
+        "mp": 61.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-61MC-M/C 13 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-61MX-M/C 18 H",
+        "series": "VP",
+        "interface": "CXP6",
+        "fps": 17.93,
+        "color": "Mono or Color",
+        "mp": 61.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-61MX-M/C 18 H"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX461",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "3.4\"",
+    "pixel_um": 3.76,
+    "res_w": 11648,
+    "res_h": 8742,
+    "res_text": "11648x8742",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "101.0",
+    "camera_count": 4,
+    "brands": "Vieworks",
+    "series": "VC; VP",
+    "camera_models": "Vieworks:VC-101MC-M/C 8 H; Vieworks:VC-101MX-M/C 9 H; Vieworks:VP-101MC-M/C 8 H; Vieworks:VP-101MX-M/C 9 H",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-101MC-M/C 8 H",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 8.1,
+        "color": "Mono or Color",
+        "mp": 101.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-101MC-M/C 8 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-101MX-M/C 9 H",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 8.7,
+        "color": "Mono or Color",
+        "mp": 101.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-101MX-M/C 9 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-101MC-M/C 8 H",
+        "series": "VP",
+        "interface": "CL",
+        "fps": 8.1,
+        "color": "Mono or Color",
+        "mp": 101.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-101MC-M/C 8 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-101MX-M/C 9 H",
+        "series": "VP",
+        "interface": "CXP6",
+        "fps": 8.7,
+        "color": "Mono or Color",
+        "mp": 101.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-101MX-M/C 9 H"
+      }
+    ]
+  },
+  {
+    "sensor": "VITA-25K",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "35mm",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "25.0",
+    "camera_count": 4,
+    "brands": "Vieworks",
+    "series": "VC; VN; VX",
+    "camera_models": "Vieworks:VC-25MC-M/C 30; Vieworks:VC-25MX-M/C 72; Vieworks:VN-25MX-M/C 72; Vieworks:VX-25MG-M 5",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-25MC-M/C 30",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 30.9,
+        "color": "Mono or Color",
+        "mp": 25.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-25MC-M/C 30"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-25MX-M/C 72",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 72.0,
+        "color": "Mono or Color",
+        "mp": 25.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-25MX-M/C 72"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VN-25MX-M/C 72",
+        "series": "VN",
+        "interface": "CXP6",
+        "fps": 72.0,
+        "color": "Mono or Color",
+        "mp": 25.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VN-25MX-M/C 72"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VX-25MG-M 5",
+        "series": "VX",
+        "interface": "GigE",
+        "fps": 4.7,
+        "color": "Mono or Color",
+        "mp": 25.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VX-25MG-M 5"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV 4000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "",
+    "color_variants": "Mono; Mono or Color",
+    "mp_variants": "4.0; 4.19",
+    "camera_count": 3,
+    "brands": "Vieworks",
+    "series": "VC",
+    "camera_models": "Vieworks:VC-4MC-M/C 180; Vieworks:VC-4MC-M/C 80; Vieworks:VC-4MX-M 144 F",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-4MC-M/C 180",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 179.5,
+        "color": "Mono or Color",
+        "mp": 4.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-4MC-M/C 180"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-4MC-M/C 80",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 78.9,
+        "color": "Mono or Color",
+        "mp": 4.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-4MC-M/C 80"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-4MX-M 144 F",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 144.0,
+        "color": "Mono",
+        "mp": 4.19,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-4MX-M 144 F"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4521",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "29.5 mm",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 4096,
+    "res_text": "5120x4096",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "21.0",
+    "camera_count": 3,
+    "brands": "Vieworks",
+    "series": "VC",
+    "camera_models": "Vieworks:VC-21MDF-M/C 460 I; Vieworks:VC-21MDHF; Vieworks:VC-21MX2-M/C 230 I",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-21MDF-M/C 460 I",
+        "series": "VC",
+        "interface": "CXP-over-Fiber",
+        "fps": 454.0,
+        "color": "Mono or Color",
+        "mp": 21.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-21MDF-M/C 460 I"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-21MDHF",
+        "series": "VC",
+        "interface": "CXP-over-Fiber",
+        "fps": 1000.0,
+        "color": "Mono or Color",
+        "mp": 21.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-21MDHF"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-21MX2-M/C 230 I",
+        "series": "VC",
+        "interface": "CXP12",
+        "fps": 229.0,
+        "color": "Mono or Color",
+        "mp": 21.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-21MX2-M/C 230 I"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "3.0",
+    "camera_count": 3,
+    "brands": "Vieworks",
+    "series": "VQ; VZ",
+    "camera_models": "Vieworks:VQ-3MG2-M/C 38 H; Vieworks:VZ-3MG-M/C 37 H; Vieworks:VZ-3MU-M/C 56 H",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VQ-3MG2-M/C 38 H",
+        "series": "VQ",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Mono or Color",
+        "mp": 3.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VQ-3MG2-M/C 38 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-3MG-M/C 37 H",
+        "series": "VZ",
+        "interface": "GigE",
+        "fps": 37.0,
+        "color": "Mono or Color",
+        "mp": 3.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-3MG-M/C 37 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-3MU-M/C 56 H",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 56.0,
+        "color": "Mono or Color",
+        "mp": 3.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-3MU-M/C 56 H"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "1.6",
+    "camera_count": 3,
+    "brands": "Vieworks",
+    "series": "VQ; VZ",
+    "camera_models": "Vieworks:VQ-1600G2-M/C 77 H; Vieworks:VZ-1600G-M/C 75 H; Vieworks:VZ-1600U-M/C 227 H",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VQ-1600G2-M/C 77 H",
+        "series": "VQ",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Mono or Color",
+        "mp": 1.6,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VQ-1600G2-M/C 77 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-1600G-M/C 75 H",
+        "series": "VZ",
+        "interface": "GigE",
+        "fps": 75.0,
+        "color": "Mono or Color",
+        "mp": 1.6,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-1600G-M/C 75 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-1600U-M/C 227 H",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 227.0,
+        "color": "Mono or Color",
+        "mp": 1.6,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-1600U-M/C 227 H"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "12.0",
+    "camera_count": 3,
+    "brands": "Vieworks",
+    "series": "VQ; VZ",
+    "camera_models": "Vieworks:VQ-12MG2-M/C 10 H; Vieworks:VZ-12MG-M/C 9 H01; Vieworks:VZ-12MU-M/C 23 H00",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VQ-12MG2-M/C 10 H",
+        "series": "VQ",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono or Color",
+        "mp": 12.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VQ-12MG2-M/C 10 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-12MG-M/C 9 H01",
+        "series": "VZ",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono or Color",
+        "mp": 12.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-12MG-M/C 9 H01"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-12MU-M/C 23 H00",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Mono or Color",
+        "mp": 12.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-12MU-M/C 23 H00"
+      }
+    ]
+  },
+  {
+    "sensor": "Vieworks",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.2,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "90.0; 152.0",
+    "camera_count": 3,
+    "brands": "Vieworks",
+    "series": "VC; VP",
+    "camera_models": "Vieworks:VC-90MC-M 9 A; Vieworks:VC-90MX-M 25 A; Vieworks:VP-152MX2-M 16",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-90MC-M 9 A",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 9.4,
+        "color": "Mono",
+        "mp": 90.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-90MC-M 9 A"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-90MX-M 25 A",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 90.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-90MX-M 25 A"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-152MX2-M 16",
+        "series": "VP",
+        "interface": "CXP12",
+        "fps": 16.3,
+        "color": "Mono",
+        "mp": 152.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-152MX2-M 16"
+      }
+    ]
+  },
+  {
+    "sensor": "CHR 70M",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "38mm",
+    "pixel_um": 3.1,
+    "res_w": 10000,
+    "res_h": 7096,
+    "res_text": "10000x7096",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "71.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VC; VP",
+    "camera_models": "Vieworks:VC-71MC-M/C 4; Vieworks:VP-71MC-M/C 4",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-71MC-M/C 4",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 4.2,
+        "color": "Mono or Color",
+        "mp": 71.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-71MC-M/C 4"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-71MC-M/C 4",
+        "series": "VP",
+        "interface": "CL",
+        "fps": 4.2,
+        "color": "Mono or Color",
+        "mp": 71.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-71MC-M/C 4"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV 2000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "2/3\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 1088,
+    "res_text": "2048x1088",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VC",
+    "camera_models": "Vieworks:VC-2MC-M/C 150; Vieworks:VC-2MC-M/C 340",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-2MC-M/C 150",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 148.5,
+        "color": "Mono or Color",
+        "mp": 2.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-2MC-M/C 150"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-2MC-M/C 340",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 337.6,
+        "color": "Mono or Color",
+        "mp": 2.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-2MC-M/C 340"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1/2\"",
+    "pixel_um": 2.5,
+    "res_w": 2592,
+    "res_h": 2160,
+    "res_text": "2592x2160",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VC",
+    "camera_models": "Vieworks:VC-5MC-M/C 120; Vieworks:VC-5MX2-M/C 289",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-5MC-M/C 120",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 120.6,
+        "color": "Mono or Color",
+        "mp": 5.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-5MC-M/C 120"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-5MX2-M/C 289",
+        "series": "VC",
+        "interface": "CXP12",
+        "fps": 289.0,
+        "color": "Mono or Color",
+        "mp": 5.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-5MX2-M/C 289"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2509",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.5,
+    "res_w": 4192,
+    "res_h": 2160,
+    "res_text": "4192x2160",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "9.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VC",
+    "camera_models": "Vieworks:VC-9MC-M/C 90; Vieworks:VC-9MX2-M/C 262",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-9MC-M/C 90",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 90.7,
+        "color": "Mono or Color",
+        "mp": 9.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-9MC-M/C 90"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-9MX2-M/C 262",
+        "series": "VC",
+        "interface": "CXP12",
+        "fps": 262.0,
+        "color": "Mono or Color",
+        "mp": 9.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-9MX2-M/C 262"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2518",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1\"",
+    "pixel_um": 2.5,
+    "res_w": 4480,
+    "res_h": 4096,
+    "res_text": "4480x4096",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "18.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VC",
+    "camera_models": "Vieworks:VC-18MC-M/C 45; Vieworks:VC-18MX2-M/C 132",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-18MC-M/C 45",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 44.9,
+        "color": "Mono or Color",
+        "mp": 18.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-18MC-M/C 45"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-18MX2-M/C 132",
+        "series": "VC",
+        "interface": "CXP12",
+        "fps": 132.0,
+        "color": "Mono or Color",
+        "mp": 18.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-18MX2-M/C 132"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX4651",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "35mm",
+    "pixel_um": 4.6,
+    "res_w": 8424,
+    "res_h": 6032,
+    "res_text": "8424x6032",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "51.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VC; VP",
+    "camera_models": "Vieworks:VC-51MX2-M/C 30; Vieworks:VP-51MX2-M/C 30",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-51MX2-M/C 30",
+        "series": "VC",
+        "interface": "CXP12",
+        "fps": 30.0,
+        "color": "Mono or Color",
+        "mp": 51.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-51MX2-M/C 30"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-51MX2-M/C 30",
+        "series": "VP",
+        "interface": "CXP12",
+        "fps": 30.0,
+        "color": "Mono or Color",
+        "mp": 51.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-51MX2-M/C 30"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 2.4,
+    "res_w": 5496,
+    "res_h": 3672,
+    "res_text": "5496x3672",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "20.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VZ",
+    "camera_models": "Vieworks:VZ-20MG-M/C 6 H; Vieworks:VZ-20MU-M/C 19 H",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VZ-20MG-M/C 6 H",
+        "series": "VZ",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono or Color",
+        "mp": 20.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-20MG-M/C 6 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-20MU-M/C 19 H",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 19.0,
+        "color": "Mono or Color",
+        "mp": 20.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-20MU-M/C 19 H"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 1.85,
+    "res_w": 4024,
+    "res_h": 3036,
+    "res_text": "4024x3036",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VZ",
+    "camera_models": "Vieworks:VZ-12MG-M/C 9 H00; Vieworks:VZ-12MU-M/C 32 H00",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VZ-12MG-M/C 9 H00",
+        "series": "VZ",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono or Color",
+        "mp": 12.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-12MG-M/C 9 H00"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-12MU-M/C 32 H00",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono or Color",
+        "mp": 12.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-12MU-M/C 32 H00"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VZ",
+    "camera_models": "Vieworks:VZ-2MG-M/C 41 H; Vieworks:VZ-2MU-M/C 41 H",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VZ-2MG-M/C 41 H",
+        "series": "VZ",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Mono or Color",
+        "mp": 2.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-2MG-M/C 41 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-2MU-M/C 41 H",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 41.0,
+        "color": "Mono or Color",
+        "mp": 2.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-2MU-M/C 41 H"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color; Polarization",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VZ",
+    "camera_models": "Vieworks:VZ-5MU-M 79 H00-POL; Vieworks:VZ-5MU-M/C 79 H00",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VZ-5MU-M 79 H00-POL",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 79.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-5MU-M 79 H00-POL"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-5MU-M/C 79 H00",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 79.0,
+        "color": "Mono or Color",
+        "mp": 5.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-5MU-M/C 79 H00"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VC; VZ",
+    "camera_models": "Vieworks:VC-12MX-M/C 65 H; Vieworks:VZ-12MU-M/C 32 H10",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-12MX-M/C 65 H",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 64.6,
+        "color": "Mono or Color",
+        "mp": 12.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-12MX-M/C 65 H"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VZ-12MU-M/C 32 H10",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono or Color",
+        "mp": 12.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-12MU-M/C 32 H10"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON-25K",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "35mm",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "25.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VC",
+    "camera_models": "Vieworks:VC-25MC-M/C 30 D; Vieworks:VC-25MX-M/C 81 D",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-25MC-M/C 30 D",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 30.1,
+        "color": "Mono or Color",
+        "mp": 25.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-25MC-M/C 30 D"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VC-25MX-M/C 81 D",
+        "series": "VC",
+        "interface": "CXP6",
+        "fps": 81.0,
+        "color": "Mono or Color",
+        "mp": 25.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-25MX-M/C 81 D"
+      }
+    ]
+  },
+  {
+    "sensor": "SCG144M",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "3.3\"",
+    "pixel_um": 3.5,
+    "res_w": 12000,
+    "res_h": 12000,
+    "res_text": "12000x12000",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "144.0; 576.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VNP; VP",
+    "camera_models": "Vieworks:VNP-576MX2-M 15; Vieworks:VP-144MX2-M 15",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VNP-576MX2-M 15",
+        "series": "VNP",
+        "interface": "CXP12",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 576.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VNP-576MX2-M 15"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-144MX2-M 15",
+        "series": "VP",
+        "interface": "CXP12",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 144.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-144MX2-M 15"
+      }
+    ]
+  },
+  {
+    "sensor": "SCG288M",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "4.96\"",
+    "pixel_um": 3.5,
+    "res_w": 24000,
+    "res_h": 12000,
+    "res_text": "24000x12000",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "288.0; 1152.0",
+    "camera_count": 2,
+    "brands": "Vieworks",
+    "series": "VNP; VP",
+    "camera_models": "Vieworks:VNP-1152MX2-M 15; Vieworks:VP-288MX2-M 15",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VNP-1152MX2-M 15",
+        "series": "VNP",
+        "interface": "CXP12",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 1152.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VNP-1152MX2-M 15"
+      },
+      {
+        "brand": "Vieworks",
+        "model": "VP-288MX2-M 15",
+        "series": "VP",
+        "interface": "CXP12",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 288.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VP-288MX2-M 15"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0521",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "5.0",
+    "camera_count": 1,
+    "brands": "Vieworks",
+    "series": "VZ",
+    "camera_models": "Vieworks:VZ-5MG-M/C 23 C00",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VZ-5MG-M/C 23 C00",
+        "series": "VZ",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono or Color",
+        "mp": 5.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-5MG-M/C 23 C00"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0522",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "",
+    "color_variants": "NIR",
+    "mp_variants": "5.0",
+    "camera_count": 1,
+    "brands": "Vieworks",
+    "series": "VZ",
+    "camera_models": "Vieworks:VZ-5MG-M 23 C00-NIR",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VZ-5MG-M 23 C00-NIR",
+        "series": "VZ",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "NIR",
+        "mp": 5.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-5MG-M 23 C00-NIR"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C570",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 4.5,
+    "res_w": 1600,
+    "res_h": 1200,
+    "res_text": "1600x1200",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "2.0",
+    "camera_count": 1,
+    "brands": "Vieworks",
+    "series": "VZ",
+    "camera_models": "Vieworks:VZ-2MG-M/C 60 C",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VZ-2MG-M/C 60 C",
+        "series": "VZ",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono or Color",
+        "mp": 2.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-2MG-M/C 60 C"
+      }
+    ]
+  },
+  {
+    "sensor": "GSENSE2011e",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1\"",
+    "pixel_um": 6.5,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "2.0",
+    "camera_count": 1,
+    "brands": "Vieworks",
+    "series": "VS",
+    "camera_models": "Vieworks:VS-2MU-M80",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VS-2MU-M80",
+        "series": "VS",
+        "interface": "USB3",
+        "fps": 79.4,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VS-2MU-M80"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "2.0",
+    "camera_count": 1,
+    "brands": "Vieworks",
+    "series": "VZ",
+    "camera_models": "Vieworks:VZ-2MU-M/C 168 H",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VZ-2MU-M/C 168 H",
+        "series": "VZ",
+        "interface": "USB3",
+        "fps": 168.0,
+        "color": "Mono or Color",
+        "mp": 2.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VZ-2MU-M/C 168 H"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX392",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.3\"",
+    "pixel_um": 3.45,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "2.0",
+    "camera_count": 1,
+    "brands": "Vieworks",
+    "series": "VQ",
+    "camera_models": "Vieworks:VQ-2MG2-M/C 52 H",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VQ-2MG2-M/C 52 H",
+        "series": "VQ",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono or Color",
+        "mp": 2.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VQ-2MG2-M/C 52 H"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX547",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "5.0",
+    "camera_count": 1,
+    "brands": "Vieworks",
+    "series": "VC",
+    "camera_models": "Vieworks:VC-5MC-M/C 110 H",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-5MC-M/C 110 H",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 110.0,
+        "color": "Mono or Color",
+        "mp": 5.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-5MC-M/C 110 H"
+      }
+    ]
+  },
+  {
+    "sensor": "LUPA 3000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1\"",
+    "pixel_um": 8.0,
+    "res_w": null,
+    "res_h": null,
+    "res_text": null,
+    "shutter_variants": "",
+    "color_variants": "Mono or Color",
+    "mp_variants": "3.0",
+    "camera_count": 1,
+    "brands": "Vieworks",
+    "series": "VC",
+    "camera_models": "Vieworks:VC-3MC-M/C 280",
+    "sources": "vision.vieworks.com/camera/finder_result",
+    "cameras": [
+      {
+        "brand": "Vieworks",
+        "model": "VC-3MC-M/C 280",
+        "series": "VC",
+        "interface": "CL",
+        "fps": 285.0,
+        "color": "Mono or Color",
+        "mp": 3.0,
+        "url": "http://download.vieworks.com/main2?list_type=list&tag_list=VC-3MC-M/C 280"
+      }
+    ]
+  }
+]

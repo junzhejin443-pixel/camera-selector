@@ -1,0 +1,341 @@
+[
+  {
+    "sensor": "IMX206CQC",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "7.77 mm",
+    "pixel_um": 1.34,
+    "res_w": 4000,
+    "res_h": 3000,
+    "res_text": "4000x3000",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "12.0; 15.93",
+    "camera_count": 2,
+    "brands": "鑫图",
+    "series": "GT; MIchrome",
+    "camera_models": "鑫图:GT 12.0; 鑫图:MIchrome 16",
+    "sources": "tucsen.net product page",
+    "cameras": [
+      {
+        "brand": "鑫图",
+        "model": "GT 12.0",
+        "series": "GT",
+        "interface": "USB2",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.tucsen.net/gt-12-0/"
+      },
+      {
+        "brand": "鑫图",
+        "model": "MIchrome 16",
+        "series": "MIchrome",
+        "interface": "USB3",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 15.93,
+        "url": "https://www.tucsen.net/michrome-16/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX485",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "13.33 mm (1/1.2\")",
+    "pixel_um": 2.9,
+    "res_w": 3840,
+    "res_h": 2160,
+    "res_text": "3840x2160",
+    "shutter_variants": "",
+    "color_variants": "Color",
+    "mp_variants": "8.29",
+    "camera_count": 2,
+    "brands": "鑫图",
+    "series": "TrueChrome",
+    "camera_models": "鑫图:TrueChrome 4K Pro; 鑫图:TrueChrome 4K WiFi",
+    "sources": "tucsen.net product page",
+    "cameras": [
+      {
+        "brand": "鑫图",
+        "model": "TrueChrome 4K Pro",
+        "series": "TrueChrome",
+        "interface": "USB3 / USB2 / HDMI",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 8.29,
+        "url": "https://www.tucsen.net/truechrome-4kpro/"
+      },
+      {
+        "brand": "鑫图",
+        "model": "TrueChrome 4K WiFi",
+        "series": "TrueChrome",
+        "interface": "USB3 / USB2 / WiFi / HDMI",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 8.29,
+        "url": "https://www.tucsen.net/truechrome-4k-wifi/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSENSE2020",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "18.8 mm",
+    "pixel_um": 6.5,
+    "res_w": 2048,
+    "res_h": 2040,
+    "res_text": "2048x2040",
+    "shutter_variants": "Rolling",
+    "color_variants": "Mono",
+    "mp_variants": "4.18",
+    "camera_count": 1,
+    "brands": "鑫图",
+    "series": "Dhyana",
+    "camera_models": "鑫图:Dhyana 400D",
+    "sources": "tucsen.net product page",
+    "cameras": [
+      {
+        "brand": "鑫图",
+        "model": "Dhyana 400D",
+        "series": "Dhyana",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 4.18,
+        "url": "https://www.tucsen.net/dhyana-400d/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSENSE4040BSI",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "52.1 mm",
+    "pixel_um": 9.0,
+    "res_w": 4096,
+    "res_h": 4096,
+    "res_text": "4096x4096",
+    "shutter_variants": "Rolling",
+    "color_variants": "Mono",
+    "mp_variants": "16.78",
+    "camera_count": 1,
+    "brands": "鑫图",
+    "series": "Dhyana",
+    "camera_models": "鑫图:Dhyana 4040BSI",
+    "sources": "tucsen.net product page",
+    "cameras": [
+      {
+        "brand": "鑫图",
+        "model": "Dhyana 4040BSI",
+        "series": "Dhyana",
+        "interface": "CL / USB3",
+        "fps": 16.5,
+        "color": "Mono",
+        "mp": 16.78,
+        "url": "https://www.tucsen.net/dhyana-4040-bsi/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178LQJ-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "8.92 mm",
+    "pixel_um": 2.4,
+    "res_w": 3072,
+    "res_h": 2048,
+    "res_text": "3072x2048",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "6.29",
+    "camera_count": 1,
+    "brands": "鑫图",
+    "series": "MIchrome",
+    "camera_models": "鑫图:MIchrome 6",
+    "sources": "tucsen.net product page",
+    "cameras": [
+      {
+        "brand": "鑫图",
+        "model": "MIchrome 6",
+        "series": "MIchrome",
+        "interface": "USB3",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.tucsen.net/michrome-6/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183CQJ-J",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "15.86 mm",
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "19.96",
+    "camera_count": 1,
+    "brands": "鑫图",
+    "series": "MIchrome",
+    "camera_models": "鑫图:MIchrome 20",
+    "sources": "tucsen.net product page",
+    "cameras": [
+      {
+        "brand": "鑫图",
+        "model": "MIchrome 20",
+        "series": "MIchrome",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.tucsen.net/michrome-20/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264LQR-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "11.1 mm",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "5.01",
+    "camera_count": 1,
+    "brands": "鑫图",
+    "series": "MIchrome",
+    "camera_models": "鑫图:MIchrome 5 Pro",
+    "sources": "tucsen.net product page",
+    "cameras": [
+      {
+        "brand": "鑫图",
+        "model": "MIchrome 5 Pro",
+        "series": "MIchrome",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.tucsen.net/michrome/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX307LQR-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "6.46 mm",
+    "pixel_um": 2.9,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "",
+    "color_variants": "Color",
+    "mp_variants": "2.07",
+    "camera_count": 1,
+    "brands": "鑫图",
+    "series": "TrueChrome",
+    "camera_models": "鑫图:TrueChrome Metrics",
+    "sources": "tucsen.net product page",
+    "cameras": [
+      {
+        "brand": "鑫图",
+        "model": "TrueChrome Metrics",
+        "series": "TrueChrome",
+        "interface": "USB2 / HDMI",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 2.07,
+        "url": "https://www.tucsen.net/truechrome-metrics/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX323LQN-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "6.23 mm",
+    "pixel_um": 2.8,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "",
+    "color_variants": "Color",
+    "mp_variants": "2.07",
+    "camera_count": 1,
+    "brands": "鑫图",
+    "series": "GT",
+    "camera_models": "鑫图:GT 2.0",
+    "sources": "tucsen.net product page",
+    "cameras": [
+      {
+        "brand": "鑫图",
+        "model": "GT 2.0",
+        "series": "GT",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 2.07,
+        "url": "https://www.tucsen.net/gt-2-0/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX335LQN-C",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "6.52 mm",
+    "pixel_um": 2.0,
+    "res_w": 2560,
+    "res_h": 1920,
+    "res_text": "2560x1920",
+    "shutter_variants": "",
+    "color_variants": "Color",
+    "mp_variants": "4.92",
+    "camera_count": 1,
+    "brands": "鑫图",
+    "series": "GT",
+    "camera_models": "鑫图:GT 5.0",
+    "sources": "tucsen.net product page",
+    "cameras": [
+      {
+        "brand": "鑫图",
+        "model": "GT 5.0",
+        "series": "GT",
+        "interface": "USB2",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 4.92,
+        "url": "https://www.tucsen.net/gt-5-0/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX586",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "5.95mm(Type 1/2.8)",
+    "pixel_um": 1.6,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "",
+    "color_variants": "Color",
+    "mp_variants": "2.07",
+    "camera_count": 1,
+    "brands": "鑫图",
+    "series": "TrueChrome",
+    "camera_models": "鑫图:TrueChrome PDAF",
+    "sources": "tucsen.net product page",
+    "cameras": [
+      {
+        "brand": "鑫图",
+        "model": "TrueChrome PDAF",
+        "series": "TrueChrome",
+        "interface": "USB2 / HDMI",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 2.07,
+        "url": "https://www.tucsen.net/truechrome-pdaf/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,7109 @@
+[
+  {
+    "sensor": "EV76C560",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 5.3,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 58,
+    "brands": "IDS",
+    "series": "GV-CP; GV-FA; GV-SE; U3-LE; U3-ML; UI-CP; UI-FA; UI-LE; UI-ML; UI-SE",
+    "camera_models": "IDS:GV-5240CP-C; IDS:GV-5240CP-M; IDS:GV-5240FA-C; IDS:GV-5240FA-M; IDS:GV-5241SE-C; IDS:GV-5241SE-M; IDS:GV-5242SE-C; IDS:GV-5242SE-M; IDS:U3-3240LE-C; IDS:U3-3240LE-M; IDS:U3-3240ML-C; IDS:U3-3240ML-M; IDS:U3-3241LE-C; IDS:U3-3241LE-M; IDS:U3-3242LE-C; IDS:U3-3242LE-M; IDS:UI-1240LE-C; IDS:UI-1240LE-M; IDS:UI-1240ML-C; IDS:UI-1240ML-M; IDS:UI-1240SE-C; IDS:UI-1240SE-M; IDS:UI-1241LE-C; IDS:UI-1241LE-M; IDS:UI-1242LE-C; IDS:UI-1242LE-M; IDS:UI-3240CP-C; IDS:UI-3240CP-M; IDS:UI-3240LE-C; IDS:UI-3240LE-M; IDS:UI-3240ML-C; IDS:UI-3240ML-M; IDS:UI-3241LE-C; IDS:UI-3241LE-M; IDS:UI-3242LE-C; IDS:UI-3242LE-M; IDS:UI-5240CP-C; IDS:UI-5240CP-M; IDS:UI-5240FA-C; IDS:UI-5240FA-M; IDS:UI-5240SE-C; IDS:UI-5240SE-M; IDS:UI-5241LE-C; IDS:UI-5241LE-C-MB; IDS:UI-5241LE-M; IDS:UI-5241LE-M-MB; IDS:UI-5241SE-C; IDS:UI-5241SE-M; IDS:UI-5242LE-C; IDS:UI-5242LE-C-MB; IDS:UI-5242LE-M; IDS:UI-5242LE-M-MB; IDS:UI-5242SE-C; IDS:UI-5242SE-M; IDS:UI-5244LE-C; IDS:UI-5244LE-C-MB; IDS:UI-5244LE-M; IDS:UI-5244LE-M-MB",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5240CP-C",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5240CP-M",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5240FA-C",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5240FA-M",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5241SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5241SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5242SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5242SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3240LE-C",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3240LE-M",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3240ML-C",
+        "series": "U3-ML",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3240ML-M",
+        "series": "U3-ML",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3241LE-C",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3241LE-M",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3242LE-C",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3242LE-M",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1240LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 25.8,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1240LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 25.8,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1240ML-C",
+        "series": "UI-ML",
+        "interface": "USB2",
+        "fps": 25.8,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1240ML-M",
+        "series": "UI-ML",
+        "interface": "USB2",
+        "fps": 25.8,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1240SE-C",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 25.8,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1240SE-M",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 25.8,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1241LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 25.8,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1241LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 25.8,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1242LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 25.8,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1242LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 25.8,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3240CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3240CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3240LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3240LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3240ML-C",
+        "series": "UI-ML",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3240ML-M",
+        "series": "UI-ML",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3241LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3241LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3242LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3242LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5240CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5240CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5240FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5240FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5240SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5240SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5241LE-C",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5241LE-C-MB",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5241LE-M",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5241LE-M-MB",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5241SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5241SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5242LE-C",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5242LE-C-MB",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5242LE-M",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5242LE-M-MB",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5242SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5242SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5244LE-C",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5244LE-C-MB",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5244LE-M",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5244LE-M-MB",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C570",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 4.5,
+    "res_w": 1600,
+    "res_h": 1200,
+    "res_text": "1600x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 54,
+    "brands": "IDS",
+    "series": "GV-CP; GV-FA; GV-SE; U3-LE; U3-ML; UI-CP; UI-FA; UI-LE; UI-ML; UI-SE",
+    "camera_models": "IDS:GV-5250CP-C; IDS:GV-5250CP-M; IDS:GV-5250FA-C; IDS:GV-5250FA-M; IDS:GV-5250SE-C; IDS:GV-5250SE-M; IDS:GV-5251SE-C; IDS:GV-5251SE-M; IDS:GV-5252SE-C; IDS:GV-5252SE-M; IDS:U3-3250LE-C; IDS:U3-3250LE-M; IDS:U3-3250ML-C; IDS:U3-3250ML-M; IDS:U3-3251LE-C; IDS:U3-3251LE-M; IDS:U3-3252LE-C; IDS:U3-3252LE-M; IDS:UI-1250LE-C; IDS:UI-1250LE-M; IDS:UI-1250ML-C; IDS:UI-1250ML-M; IDS:UI-1250SE-C; IDS:UI-1250SE-M; IDS:UI-1251LE-C; IDS:UI-1251LE-M; IDS:UI-1252LE-C; IDS:UI-1252LE-M; IDS:UI-3250CP-C; IDS:UI-3250CP-M; IDS:UI-3250LE-C; IDS:UI-3250LE-M; IDS:UI-3250ML-C; IDS:UI-3250ML-M; IDS:UI-3251LE-C; IDS:UI-3251LE-M; IDS:UI-3252LE-C; IDS:UI-3252LE-M; IDS:UI-5250CP-C; IDS:UI-5250CP-M; IDS:UI-5250FA-C; IDS:UI-5250FA-M; IDS:UI-5250SE-C; IDS:UI-5250SE-M; IDS:UI-5251LE-C; IDS:UI-5251LE-M; IDS:UI-5251SE-C; IDS:UI-5251SE-M; IDS:UI-5252LE-C; IDS:UI-5252LE-M; IDS:UI-5252SE-C; IDS:UI-5252SE-M; IDS:UI-5254LE-C; IDS:UI-5254LE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5250CP-C",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5250CP-M",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5250FA-C",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5250FA-M",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5250SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5250SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5251SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5251SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5252SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5252SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3250LE-C",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3250LE-M",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3250ML-C",
+        "series": "U3-ML",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3250ML-M",
+        "series": "U3-ML",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3251LE-C",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3251LE-M",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3252LE-C",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3252LE-M",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1250LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 17.6,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1250LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 17.6,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1250ML-C",
+        "series": "UI-ML",
+        "interface": "USB2",
+        "fps": 17.6,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1250ML-M",
+        "series": "UI-ML",
+        "interface": "USB2",
+        "fps": 17.6,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1250SE-C",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 17.6,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1250SE-M",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 17.6,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1251LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 17.6,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1251LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 17.6,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1252LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 17.6,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1252LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 17.6,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3250CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3250CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3250LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3250LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3250ML-C",
+        "series": "UI-ML",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3250ML-M",
+        "series": "UI-ML",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3251LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3251LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3252LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3252LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5250CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5250CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5250FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5250FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5250SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5250SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5251LE-C",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 35.6,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5251LE-M",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 35.6,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5251SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5251SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5252LE-C",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 35.6,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5252LE-M",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 35.6,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5252SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5252SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5254LE-C",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 35.6,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5254LE-M",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 35.6,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.2",
+    "camera_count": 50,
+    "brands": "IDS",
+    "series": "GV-CP; GV-FA; GV-SE; U3-CP; U3-SE; UI-CP; UI-FA; UI-LE; UI-SE",
+    "camera_models": "IDS:GV-5270CP-C; IDS:GV-5270CP-M; IDS:GV-5270FA-C; IDS:GV-5270FA-M; IDS:GV-5270SE-C; IDS:GV-5270SE-M; IDS:GV-5271SE-C; IDS:GV-5271SE-M; IDS:GV-5272SE-C; IDS:GV-5272SE-M; IDS:U3-3270CP-C; IDS:U3-3270CP-M; IDS:U3-3270SE-C; IDS:U3-3270SE-M; IDS:U3-3271SE-C; IDS:U3-3271SE-M; IDS:U3-3272SE-C; IDS:U3-3272SE-M; IDS:UI-3270CP-C; IDS:UI-3270CP-M; IDS:UI-3270LE-C; IDS:UI-3270LE-M; IDS:UI-3270SE-C; IDS:UI-3270SE-M; IDS:UI-3271LE-C; IDS:UI-3271LE-C-VU; IDS:UI-3271LE-M; IDS:UI-3271LE-M-VU; IDS:UI-3271SE-C; IDS:UI-3271SE-M; IDS:UI-3272LE-C; IDS:UI-3272LE-C-VU; IDS:UI-3272LE-M; IDS:UI-3272LE-M-VU; IDS:UI-3272SE-C; IDS:UI-3272SE-M; IDS:UI-3274LE-C; IDS:UI-3274LE-C-VU; IDS:UI-3274LE-M; IDS:UI-3274LE-M-VU; IDS:UI-5270CP-C; IDS:UI-5270CP-M; IDS:UI-5270FA-C; IDS:UI-5270FA-M; IDS:UI-5270SE-C; IDS:UI-5270SE-M; IDS:UI-5271SE-C; IDS:UI-5271SE-M; IDS:UI-5272SE-C; IDS:UI-5272SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5270CP-C",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5270CP-M",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5270FA-C",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5270FA-M",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5270SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5270SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5271SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5271SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5272SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5272SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3270CP-C",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 58.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3270CP-M",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 58.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3270SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 58.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3270SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 58.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3271SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 58.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3271SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 58.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3272SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 58.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3272SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 58.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3270CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3270CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3270LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3270LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3270SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3270SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3271LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3271LE-C-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3271LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3271LE-M-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3271SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3271SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3272LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3272LE-C-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3272LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3272LE-M-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3272SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3272SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3274LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3274LE-C-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3274LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3274LE-M-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 57.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5270CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5270CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5270FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5270FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5270SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5270SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5271SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5271SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5272SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5272SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 2.4,
+    "res_w": 3088,
+    "res_h": 2064,
+    "res_text": "3088x2064",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.3",
+    "camera_count": 42,
+    "brands": "IDS",
+    "series": "GV-CP; GV-FA; U3-CP; U3-SE; UI-CP; UI-FA; UI-LE; UI-SE",
+    "camera_models": "IDS:GV-5880CP-C; IDS:GV-5880CP-M; IDS:GV-5880FA-C; IDS:GV-5880FA-M; IDS:U3-3880CP-C; IDS:U3-3880CP-M; IDS:U3-3880SE-C; IDS:U3-3880SE-M; IDS:U3-3881SE-C; IDS:U3-3881SE-M; IDS:U3-3882SE-C; IDS:U3-3882SE-M; IDS:UI-3880CP-C; IDS:UI-3880CP-M; IDS:UI-3880LE-C; IDS:UI-3880LE-M; IDS:UI-3880SE-C; IDS:UI-3880SE-M; IDS:UI-3881LE-C; IDS:UI-3881LE-C-AF; IDS:UI-3881LE-C-VU; IDS:UI-3881LE-M; IDS:UI-3881LE-M-AF; IDS:UI-3881LE-M-VU; IDS:UI-3881SE-C; IDS:UI-3881SE-M; IDS:UI-3882LE-C; IDS:UI-3882LE-C-VU; IDS:UI-3882LE-M; IDS:UI-3882LE-M-VU; IDS:UI-3882SE-C; IDS:UI-3882SE-M; IDS:UI-3884LE-C; IDS:UI-3884LE-C-AF; IDS:UI-3884LE-C-VU; IDS:UI-3884LE-M; IDS:UI-3884LE-M-AF; IDS:UI-3884LE-M-VU; IDS:UI-5880CP-C; IDS:UI-5880CP-M; IDS:UI-5880FA-C; IDS:UI-5880FA-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5880CP-C",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5880CP-M",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5880FA-C",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5880FA-M",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3880CP-C",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3880CP-M",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3880SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3880SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3881SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3881SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3882SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3882SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3880CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3880CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3880LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3880LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3880SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3880SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3881LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3881LE-C-AF",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3881LE-C-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3881LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3881LE-M-AF",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3881LE-M-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3881SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3881SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3882LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3882LE-C-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3882LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3882LE-M-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3882SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3882SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3884LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3884LE-C-AF",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3884LE-C-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3884LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3884LE-M-AF",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3884LE-M-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 58.7,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5880CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5880CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5880FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5880FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.6",
+    "camera_count": 42,
+    "brands": "IDS",
+    "series": "GV-CP; GV-FA; GV-SE; U3-CP; U3-SE; UI-CP; UI-FA; UI-LE; UI-SE",
+    "camera_models": "IDS:GV-5040CP-C; IDS:GV-5040CP-M; IDS:GV-5040FA-C; IDS:GV-5040FA-M; IDS:GV-5040SE-C; IDS:GV-5040SE-M; IDS:GV-5041SE-C; IDS:GV-5041SE-M; IDS:GV-5042SE-C; IDS:GV-5042SE-M; IDS:U3-3040CP-C; IDS:U3-3040CP-M; IDS:U3-3040SE-C; IDS:U3-3040SE-M; IDS:U3-3041SE-C; IDS:U3-3041SE-M; IDS:U3-3042SE-C; IDS:U3-3042SE-M; IDS:UI-3040CP-C; IDS:UI-3040CP-M; IDS:UI-3040LE-C; IDS:UI-3040LE-M; IDS:UI-3041LE-C; IDS:UI-3041LE-M; IDS:UI-3041SE-C; IDS:UI-3041SE-M; IDS:UI-3042LE-C; IDS:UI-3042LE-M; IDS:UI-3042SE-C; IDS:UI-3042SE-M; IDS:UI-3044LE-C; IDS:UI-3044LE-M; IDS:UI-5040CP-C; IDS:UI-5040CP-M; IDS:UI-5040FA-C; IDS:UI-5040FA-M; IDS:UI-5040SE-C; IDS:UI-5040SE-M; IDS:UI-5041SE-C; IDS:UI-5041SE-M; IDS:UI-5042SE-C; IDS:UI-5042SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5040CP-C",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5040CP-M",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5040FA-C",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5040FA-M",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5040SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5040SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5041SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5041SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5042SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5042SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3040CP-C",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 250.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3040CP-M",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 250.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3040SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 250.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3040SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 250.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3041SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 250.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3041SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 250.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3042SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 250.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3042SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 250.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3040CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 243.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3040CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 243.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3040LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 230.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3040LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 230.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3041LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 230.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3041LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 230.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3041SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 243.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3041SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 243.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3042LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 230.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3042LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 230.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3042SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 243.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3042SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 243.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3044LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 230.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3044LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 230.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5040CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5040CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5040FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5040FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5040SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5040SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5041SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5041SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5042SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5042SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 73.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX290",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 2.9,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 38,
+    "brands": "IDS",
+    "series": "GV-CP; GV-FA; U3-CP; U3-SE; UI-CP; UI-FA; UI-LE; UI-SE",
+    "camera_models": "IDS:GV-5860CP-C; IDS:GV-5860CP-M; IDS:GV-5860FA-C; IDS:GV-5860FA-M; IDS:U3-3860CP-C; IDS:U3-3860CP-M; IDS:U3-3860SE-C; IDS:U3-3860SE-M; IDS:U3-3861SE-C; IDS:U3-3861SE-M; IDS:U3-3862SE-C; IDS:U3-3862SE-M; IDS:UI-3860CP-C; IDS:UI-3860CP-M; IDS:UI-3860LE-C; IDS:UI-3860LE-M; IDS:UI-3860SE-C; IDS:UI-3860SE-M; IDS:UI-3861LE-C; IDS:UI-3861LE-C-VU; IDS:UI-3861LE-M; IDS:UI-3861LE-M-VU; IDS:UI-3861SE-C; IDS:UI-3861SE-M; IDS:UI-3862LE-C; IDS:UI-3862LE-C-VU; IDS:UI-3862LE-M; IDS:UI-3862LE-M-VU; IDS:UI-3862SE-C; IDS:UI-3862SE-M; IDS:UI-3864LE-C; IDS:UI-3864LE-C-VU; IDS:UI-3864LE-M; IDS:UI-3864LE-M-VU; IDS:UI-5860CP-C; IDS:UI-5860CP-M; IDS:UI-5860FA-C; IDS:UI-5860FA-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5860CP-C",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5860CP-M",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5860FA-C",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5860FA-M",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 55.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3860CP-C",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3860CP-M",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3860SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3860SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3861SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3861SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3862SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3862SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3860CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3860CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3860LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3860LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3860SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3860SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3861LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3861LE-C-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3861LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3861LE-M-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3861SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3861SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3862LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3862LE-C-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3862LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3862LE-M-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3862SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3862SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3864LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3864LE-C-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3864LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3864LE-M-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5860CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5860CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5860FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5860FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 36,
+    "brands": "IDS",
+    "series": "GV-CP; GV-FA; GV-SE; U3-CP; U3-SE; UI-CP; UI-FA; UI-SE",
+    "camera_models": "IDS:GV-5280CP-C; IDS:GV-5280CP-M; IDS:GV-5280FA-C; IDS:GV-5280FA-M; IDS:GV-5280SE-C; IDS:GV-5280SE-M; IDS:GV-5281SE-C; IDS:GV-5281SE-M; IDS:GV-5282SE-C; IDS:GV-5282SE-M; IDS:U3-3280CP-C; IDS:U3-3280CP-M; IDS:U3-3280SE-C; IDS:U3-3280SE-M; IDS:U3-3281SE-C; IDS:U3-3281SE-M; IDS:U3-3282SE-C; IDS:U3-3282SE-M; IDS:UI-3280CP-C; IDS:UI-3280CP-M; IDS:UI-3280SE-C; IDS:UI-3280SE-M; IDS:UI-3281SE-C; IDS:UI-3281SE-M; IDS:UI-3282SE-C; IDS:UI-3282SE-M; IDS:UI-5280CP-C; IDS:UI-5280CP-M; IDS:UI-5280FA-C; IDS:UI-5280FA-M; IDS:UI-5280SE-C; IDS:UI-5280SE-M; IDS:UI-5281SE-C; IDS:UI-5281SE-M; IDS:UI-5282SE-C; IDS:UI-5282SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5280CP-C",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5280CP-M",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5280FA-C",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5280FA-M",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5280SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5280SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5281SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5281SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5282SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5282SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3280CP-C",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3280CP-M",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3280SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3280SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3281SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3281SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3282SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3282SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3280CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3280CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3280SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3280SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3281SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3281SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3282SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3282SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5280CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5280CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5280FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5280FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5280SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5280SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5281SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5281SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5282SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5282SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1936,
+    "res_h": 1216,
+    "res_text": "1936x1216",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 32,
+    "brands": "IDS",
+    "series": "GV-CP; GV-FA; GV-SE; U3-CP; U3-SE; UI-CP; UI-FA; UI-SE",
+    "camera_models": "IDS:GV-5260CP-C; IDS:GV-5260CP-M; IDS:GV-5260FA-C; IDS:GV-5260FA-M; IDS:GV-5260SE-C; IDS:GV-5260SE-M; IDS:GV-5261SE-C; IDS:GV-5261SE-M; IDS:GV-5262SE-C; IDS:GV-5262SE-M; IDS:U3-3260CP-C; IDS:U3-3260CP-M; IDS:U3-3260SE-C; IDS:U3-3260SE-M; IDS:U3-3261SE-C; IDS:U3-3261SE-M; IDS:U3-3262SE-C; IDS:U3-3262SE-M; IDS:UI-3260CP-C; IDS:UI-3260CP-M; IDS:UI-3260SE-C; IDS:UI-3260SE-M; IDS:UI-5260CP-C; IDS:UI-5260CP-M; IDS:UI-5260FA-C; IDS:UI-5260FA-M; IDS:UI-5260SE-C; IDS:UI-5260SE-M; IDS:UI-5261SE-C; IDS:UI-5261SE-M; IDS:UI-5262SE-C; IDS:UI-5262SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5260CP-C",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5260CP-M",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5260FA-C",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 46.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5260FA-M",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 46.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5260SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 46.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5260SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 46.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5261SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 46.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5261SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 46.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5262SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 46.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5262SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 46.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3260CP-C",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3260CP-M",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3260SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3260SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3261SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3261SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3262SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3262SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3260CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3260CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3260SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3260SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5260CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5260CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5260FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5260FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5260SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5260SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5261SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5261SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5262SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5262SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4112,
+    "res_h": 2176,
+    "res_text": "4112x2176",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.9",
+    "camera_count": 32,
+    "brands": "IDS",
+    "series": "GV-FA; GV-SE; U3-SE; UI-FA; UI-SE",
+    "camera_models": "IDS:GV-5290FA-C; IDS:GV-5290FA-M; IDS:GV-5290SE-C; IDS:GV-5290SE-M; IDS:GV-5291SE-C; IDS:GV-5291SE-M; IDS:GV-5292SE-C; IDS:GV-5292SE-M; IDS:GV-5480FA-C; IDS:GV-5480FA-M; IDS:U3-3290SE-C; IDS:U3-3290SE-M; IDS:U3-3291SE-C; IDS:U3-3291SE-M; IDS:U3-3292SE-C; IDS:U3-3292SE-M; IDS:UI-3290SE-C; IDS:UI-3290SE-M; IDS:UI-3291SE-C; IDS:UI-3291SE-M; IDS:UI-3292SE-C; IDS:UI-3292SE-M; IDS:UI-5290FA-C; IDS:UI-5290FA-M; IDS:UI-5290SE-C; IDS:UI-5290SE-M; IDS:UI-5291SE-C; IDS:UI-5291SE-M; IDS:UI-5292SE-C; IDS:UI-5292SE-M; IDS:UI-5480FA-C; IDS:UI-5480FA-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5290FA-C",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5290FA-M",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5290SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5290SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5291SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5291SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5292SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5292SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5480FA-C",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5480FA-M",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3290SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 33.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3290SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 33.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3291SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 33.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3291SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 33.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3292SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 33.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3292SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 33.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3290SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 33.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3290SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 33.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3291SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 33.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3291SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 33.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3292SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 33.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3292SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 33.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5290FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5290FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5290SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5290SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5291SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5291SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5292SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5292SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5480FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5480FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "MT9P031",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2588,
+    "res_h": 1940,
+    "res_text": "2588x1940",
+    "shutter_variants": "Rolling",
+    "color_variants": "Mono",
+    "mp_variants": "5.0",
+    "camera_count": 29,
+    "brands": "IDS",
+    "series": "GV-CP; GV-SE; U3-LE; U3-ML; UI-CP; UI-LE; UI-ML; UI-SE",
+    "camera_models": "IDS:GV-5480CP-M; IDS:GV-5480SE-M; IDS:GV-5481SE-M; IDS:GV-5482SE-M; IDS:U3-3480LE-M; IDS:U3-3480ML-M; IDS:U3-3481LE-M; IDS:U3-3482LE-M; IDS:UI-1480LE-M; IDS:UI-1480SE-M; IDS:UI-1481LE-M; IDS:UI-1482LE-M; IDS:UI-1490LE-M; IDS:UI-1491LE-M; IDS:UI-1492LE-M; IDS:UI-3480CP-M; IDS:UI-3480LE-M; IDS:UI-3480ML-M; IDS:UI-3481LE-M; IDS:UI-3482LE-M; IDS:UI-5480CP-M; IDS:UI-5480SE-M; IDS:UI-5481LE-M; IDS:UI-5481LE-M-MB; IDS:UI-5481SE-M; IDS:UI-5482LE-M; IDS:UI-5482SE-M; IDS:UI-5484LE-M; IDS:UI-5484LE-M-MB",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5480CP-M",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5480SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5481SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5482SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3480LE-M",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 12.5,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3480ML-M",
+        "series": "U3-ML",
+        "interface": "USB3",
+        "fps": 12.5,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3481LE-M",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 12.5,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3482LE-M",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 12.5,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1480LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 6.3,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1480SE-M",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 6.3,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1481LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 6.3,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1482LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 6.3,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1490LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 6.3,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1491LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 6.3,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1492LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 6.3,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3480CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3480LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 15.2,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3480ML-M",
+        "series": "UI-ML",
+        "interface": "USB3",
+        "fps": 15.2,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3481LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 15.2,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3482LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 15.2,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5480CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5480SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5481LE-M",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 14.1,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5481LE-M-MB",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 14.1,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5481SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5482LE-M",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 14.1,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5482SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5484LE-M",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 14.1,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5484LE-M-MB",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 14.1,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 28,
+    "brands": "IDS",
+    "series": "GV-FA; GV-SE; U3-SE; UI-FA; UI-SE",
+    "camera_models": "IDS:GV-5200FA-C; IDS:GV-5200FA-M; IDS:GV-5200SE-C; IDS:GV-5200SE-M; IDS:GV-5201SE-C; IDS:GV-5201SE-M; IDS:GV-5202SE-C; IDS:GV-5202SE-M; IDS:U3-3200SE-C; IDS:U3-3200SE-M; IDS:U3-3201SE-C; IDS:U3-3201SE-M; IDS:U3-3202SE-C; IDS:U3-3202SE-M; IDS:UI-3200SE-C; IDS:UI-3200SE-M; IDS:UI-3201SE-C; IDS:UI-3201SE-M; IDS:UI-3202SE-C; IDS:UI-3202SE-M; IDS:UI-5200FA-C; IDS:UI-5200FA-M; IDS:UI-5200SE-C; IDS:UI-5200SE-M; IDS:UI-5201SE-C; IDS:UI-5201SE-M; IDS:UI-5202SE-C; IDS:UI-5202SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5200FA-C",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5200FA-M",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5200SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5200SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5201SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5201SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5202SE-C",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5202SE-M",
+        "series": "GV-SE",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3200SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3200SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3201SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3201SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3202SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3202SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3200SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3200SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3201SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3201SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3202SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3202SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5200FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5200FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5200SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5200SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5201SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5201SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5202SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5202SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "MT9P006",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2588,
+    "res_h": 1940,
+    "res_text": "2588x1940",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "2.0",
+    "camera_count": 23,
+    "brands": "IDS",
+    "series": "GV-CP; GV-FA; U3-LE; U3-ML; UI-CP; UI-FA; UI-LE; UI-ML; UI-SE",
+    "camera_models": "IDS:GV-5580CP-C; IDS:GV-5580FA-C; IDS:U3-3580ML-C; IDS:U3-3850LE-C; IDS:U3-3851LE-C; IDS:U3-3852LE-C; IDS:UI-1580LE-C; IDS:UI-1580SE-C; IDS:UI-1581LE-C; IDS:UI-1582LE-C; IDS:UI-3580CP-C; IDS:UI-3580ML-C; IDS:UI-3850LE-C; IDS:UI-3851LE-C; IDS:UI-3852LE-C; IDS:UI-5580CP-C; IDS:UI-5580FA-C; IDS:UI-5581LE-C; IDS:UI-5581LE-C-MB; IDS:UI-5582LE-C; IDS:UI-5582LE-C-MB; IDS:UI-5584LE-C; IDS:UI-5584LE-C-MB",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5580CP-C",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5580FA-C",
+        "series": "GV-FA",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3580ML-C",
+        "series": "U3-ML",
+        "interface": "USB3",
+        "fps": 12.5,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3850LE-C",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 12.5,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3851LE-C",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 12.5,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3852LE-C",
+        "series": "U3-LE",
+        "interface": "USB3",
+        "fps": 12.5,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1580LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 18.3,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1580SE-C",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 6.3,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1581LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 18.3,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1582LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 18.3,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3580CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3580ML-C",
+        "series": "UI-ML",
+        "interface": "USB3",
+        "fps": 15.2,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3850LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 15.2,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3851LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 15.2,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3852LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 15.2,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5580CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5580FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5581LE-C",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 14.1,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5581LE-C-MB",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 14.1,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5582LE-C",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 14.1,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5582LE-C-MB",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 14.1,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5584LE-C",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 14.1,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5584LE-C-MB",
+        "series": "UI-LE",
+        "interface": "GigE",
+        "fps": 14.1,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1936,
+    "res_h": 1216,
+    "res_text": "1936x1216",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 16,
+    "brands": "IDS",
+    "series": "U3-CP; U3-SE; UI-CP; UI-SE",
+    "camera_models": "IDS:U3-3060CP-C; IDS:U3-3060CP-M; IDS:U3-3060SE-C; IDS:U3-3060SE-M; IDS:U3-3061SE-C; IDS:U3-3061SE-M; IDS:U3-3062SE-C; IDS:U3-3062SE-M; IDS:UI-3060CP-C; IDS:UI-3060CP-M; IDS:UI-3060SE-C; IDS:UI-3060SE-M; IDS:UI-3061SE-C; IDS:UI-3061SE-M; IDS:UI-3062SE-C; IDS:UI-3062SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "U3-3060CP-C",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 161.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3060CP-M",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 161.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3060SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 161.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3060SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 161.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3061SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 161.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3061SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 161.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3062SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 161.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3062SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 161.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3060CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 166.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3060CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 166.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3060SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 166.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3060SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 166.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3061SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 166.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3061SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 166.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3062SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 166.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3062SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 166.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 16,
+    "brands": "IDS",
+    "series": "U3-CP; U3-SE; UI-CP; UI-SE",
+    "camera_models": "IDS:U3-3080CP-C; IDS:U3-3080CP-M; IDS:U3-3080SE-C; IDS:U3-3080SE-M; IDS:U3-3081SE-C; IDS:U3-3081SE-M; IDS:U3-3082SE-C; IDS:U3-3082SE-M; IDS:UI-3080CP-C; IDS:UI-3080CP-M; IDS:UI-3080SE-C; IDS:UI-3080SE-M; IDS:UI-3081SE-C; IDS:UI-3081SE-M; IDS:UI-3082SE-C; IDS:UI-3082SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "U3-3080CP-C",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 78.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3080CP-M",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 78.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3080SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 78.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3080SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 78.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3081SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 78.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3081SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 78.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3082SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 78.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3082SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 78.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3080CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3080CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3080SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3080SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3081SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3081SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3082SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3082SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.2",
+    "camera_count": 16,
+    "brands": "IDS",
+    "series": "U3-CP; U3-SE; UI-CP; UI-SE",
+    "camera_models": "IDS:U3-3070CP-C; IDS:U3-3070CP-M; IDS:U3-3070SE-C; IDS:U3-3070SE-M; IDS:U3-3071SE-C; IDS:U3-3071SE-M; IDS:U3-3072SE-C; IDS:U3-3072SE-M; IDS:UI-3070CP-C; IDS:UI-3070CP-M; IDS:UI-3070SE-C; IDS:UI-3070SE-M; IDS:UI-3071SE-C; IDS:UI-3071SE-M; IDS:UI-3072SE-C; IDS:UI-3072SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "U3-3070CP-C",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 114.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3070CP-M",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 114.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3070SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 114.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3070SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 114.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3071SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 114.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3071SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 114.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3072SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 114.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3072SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 114.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3070CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 123.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3070CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 123.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3070SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 123.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3070SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 123.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3071SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 123.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3071SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 123.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3072SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 123.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3072SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 123.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "MT9V032",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": 6.0,
+    "res_w": 752,
+    "res_h": 480,
+    "res_text": "752x480",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.3",
+    "camera_count": 16,
+    "brands": "IDS",
+    "series": "UI-CP; UI-LE; UI-RE; UI-SE",
+    "camera_models": "IDS:UI-1220LE-C; IDS:UI-1220LE-M; IDS:UI-1220SE-C; IDS:UI-1220SE-M; IDS:UI-1221LE-C; IDS:UI-1221LE-M; IDS:UI-1222LE-C; IDS:UI-1222LE-M; IDS:UI-3220CP-C; IDS:UI-3220CP-M; IDS:UI-5220CP-C; IDS:UI-5220CP-M; IDS:UI-5220RE-C-PoE; IDS:UI-5220RE-M-PoE; IDS:UI-5220SE-C; IDS:UI-5220SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-1220LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 87.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1220LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 87.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1220SE-C",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 87.2,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1220SE-M",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 87.2,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1221LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 87.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1221LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 87.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1222LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 87.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1222LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 87.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3220CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 100.2,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3220CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 100.2,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5220CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 100.2,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5220CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 100.2,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5220RE-C-PoE",
+        "series": "UI-RE",
+        "interface": "GigE",
+        "fps": 100.2,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5220RE-M-PoE",
+        "series": "UI-RE",
+        "interface": "GigE",
+        "fps": 100.2,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5220SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 100.2,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5220SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 100.2,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4112,
+    "res_h": 3008,
+    "res_text": "4112x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 14,
+    "brands": "IDS",
+    "series": "U3-SE; UI-SE",
+    "camera_models": "IDS:U3-3000SE-C; IDS:U3-3000SE-M; IDS:U3-3001SE-C; IDS:U3-3001SE-M; IDS:U3-3002SE-C; IDS:U3-3002SE-M; IDS:UI-3000SE-C; IDS:UI-3000SE-M; IDS:UI-3001SE-C; IDS:UI-3001SE-M; IDS:UI-3002SE-C; IDS:UI-3002SE-M; IDS:UI-3040SE-C; IDS:UI-3040SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "U3-3000SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3000SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3001SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3001SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3002SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3002SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3000SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3000SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3001SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3001SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3002SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3002SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3040SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 243.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3040SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 243.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX255",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.45,
+    "res_w": 4112,
+    "res_h": 2176,
+    "res_text": "4112x2176",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.9",
+    "camera_count": 12,
+    "brands": "IDS",
+    "series": "U3-SE; UI-SE",
+    "camera_models": "IDS:U3-3090SE-C; IDS:U3-3090SE-M; IDS:U3-3091SE-C; IDS:U3-3091SE-M; IDS:U3-3092SE-C; IDS:U3-3092SE-M; IDS:UI-3090SE-C; IDS:UI-3090SE-M; IDS:UI-3091SE-C; IDS:UI-3091SE-M; IDS:UI-3092SE-C; IDS:UI-3092SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "U3-3090SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 44.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3090SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 44.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3091SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 44.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3091SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 44.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3092SE-C",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 44.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3092SE-M",
+        "series": "U3-SE",
+        "interface": "USB3",
+        "fps": 44.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3090SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3090SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3091SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3091SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3092SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3092SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON1300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 12,
+    "brands": "IDS",
+    "series": "UI-CP; UI-FA; UI-SE",
+    "camera_models": "IDS:UI-3140CP-C; IDS:UI-3140CP-M; IDS:UI-5140CP-C; IDS:UI-5140CP-M; IDS:UI-5140FA-C; IDS:UI-5140FA-M; IDS:UI-5140SE-C; IDS:UI-5140SE-M; IDS:UI-5141SE-C; IDS:UI-5141SE-M; IDS:UI-5142SE-C; IDS:UI-5142SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-3140CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 169.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3140CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 169.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5140CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 88.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5140CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 88.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5140FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 88.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5140FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 88.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5140SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 88.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5140SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 88.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5141SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 88.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5141SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 88.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5142SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 88.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5142SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 88.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON480",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3.6\"",
+    "pixel_um": 4.8,
+    "res_w": 808,
+    "res_h": 608,
+    "res_text": "808x608",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.5",
+    "camera_count": 12,
+    "brands": "IDS",
+    "series": "UI-LE",
+    "camera_models": "IDS:UI-3130LE-C; IDS:UI-3130LE-M; IDS:UI-3131LE-C; IDS:UI-3131LE-C-VU; IDS:UI-3131LE-M; IDS:UI-3131LE-M-VU; IDS:UI-3132LE-C; IDS:UI-3132LE-C-VU; IDS:UI-3132LE-M; IDS:UI-3132LE-M-VU; IDS:UI-3134LE-C; IDS:UI-3134LE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-3130LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3130LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3131LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3131LE-C-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3131LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3131LE-M-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3132LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3132LE-C-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3132LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3132LE-M-VU",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3134LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3134LE-M",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 135.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON500",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3.6\"",
+    "pixel_um": 4.8,
+    "res_w": 832,
+    "res_h": 632,
+    "res_text": "832x632",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.5",
+    "camera_count": 12,
+    "brands": "IDS",
+    "series": "UI-CP; UI-FA; UI-SE",
+    "camera_models": "IDS:UI-3130CP-C; IDS:UI-3130CP-M; IDS:UI-5130CP-C; IDS:UI-5130CP-M; IDS:UI-5130FA-C; IDS:UI-5130FA-M; IDS:UI-5130SE-C; IDS:UI-5130SE-M; IDS:UI-5131SE-C; IDS:UI-5131SE-M; IDS:UI-5132SE-C; IDS:UI-5132SE-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-3130CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 396.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3130CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 396.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5130CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 205.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5130CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 205.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5130FA-C",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 205.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5130FA-M",
+        "series": "UI-FA",
+        "interface": "GigE",
+        "fps": 205.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5130SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 205.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5130SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 205.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5131SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 205.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5131SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 205.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5132SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 205.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5132SE-M",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 205.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "4.1",
+    "camera_count": 10,
+    "brands": "IDS",
+    "series": "UI-CP; UI-SE",
+    "camera_models": "IDS:UI-3370CP-C; IDS:UI-3370CP-M; IDS:UI-3370SE-C; IDS:UI-3370SE-M; IDS:UI-3371SE-C; IDS:UI-3371SE-M; IDS:UI-3372SE-C; IDS:UI-3372SE-M; IDS:UI-5370CP-C; IDS:UI-5370CP-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-3370CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 80.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3370CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 80.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3370SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 80.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3370SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 80.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3371SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 80.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3371SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 80.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3372SE-C",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 80.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3372SE-M",
+        "series": "UI-SE",
+        "interface": "USB3",
+        "fps": 80.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5370CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 28.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5370CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 28.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "AR1820HS",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.3\"",
+    "pixel_um": 8.0,
+    "res_w": 4912,
+    "res_h": 3684,
+    "res_text": "4912x3684",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "18.0",
+    "camera_count": 8,
+    "brands": "IDS",
+    "series": "UI-CP; UI-LE",
+    "camera_models": "IDS:UI-3590CP-C; IDS:UI-3590LE-C; IDS:UI-3591LE-C; IDS:UI-3591LE-C-AF; IDS:UI-3592LE-C; IDS:UI-3592LE-C-AF; IDS:UI-3594LE-C; IDS:UI-3594LE-C-AF",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-3590CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 21.0,
+        "color": "Color",
+        "mp": 18.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3590LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 18.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3591LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 18.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3591LE-C-AF",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 18.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3592LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 18.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3592LE-C-AF",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 18.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3594LE-C",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 18.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3594LE-C-AF",
+        "series": "UI-LE",
+        "interface": "USB3",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 18.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "MT9D131",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": 2.8,
+    "res_w": 1600,
+    "res_h": 1200,
+    "res_text": "1600x1200",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "2.0",
+    "camera_count": 7,
+    "brands": "IDS",
+    "series": "UI-LE; UI-RE; UI-SE; UV-LE",
+    "camera_models": "IDS:UI-1550LE-C; IDS:UI-1550SE-C; IDS:UI-1551LE-C; IDS:UI-1552LE-C; IDS:UI-5550RE-C-PoE; IDS:UV-1551LE-C; IDS:UV-1552LE-C",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-1550LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 18.3,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1550SE-C",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 18.3,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1551LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 18.3,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1552LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 18.3,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5550RE-C-PoE",
+        "series": "UI-RE",
+        "interface": "GigE",
+        "fps": 23.8,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UV-1551LE-C",
+        "series": "UV-LE",
+        "interface": "USB2",
+        "fps": 18.3,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UV-1552LE-C",
+        "series": "UV-LE",
+        "interface": "USB2",
+        "fps": 18.3,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "MT9T001",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": 3.2,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "3.0",
+    "camera_count": 6,
+    "brands": "IDS",
+    "series": "UI-LE; UI-RE; UI-SE",
+    "camera_models": "IDS:UI-1460LE-C; IDS:UI-1460SE-C; IDS:UI-1461LE-C; IDS:UI-1462LE-C; IDS:UI-5460RE-C-PoE; IDS:UI-5460SE-C",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-1460LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 11.2,
+        "color": "Color",
+        "mp": 3.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1460SE-C",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 11.2,
+        "color": "Color",
+        "mp": 3.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1461LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 11.2,
+        "color": "Color",
+        "mp": 3.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1462LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 11.2,
+        "color": "Color",
+        "mp": 3.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5460RE-C-PoE",
+        "series": "UI-RE",
+        "interface": "GigE",
+        "fps": 15.7,
+        "color": "Color",
+        "mp": 3.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5460SE-C",
+        "series": "UI-SE",
+        "interface": "GigE",
+        "fps": 15.7,
+        "color": "Color",
+        "mp": 3.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "MT9M001",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 5.2,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Rolling",
+    "color_variants": "Mono",
+    "mp_variants": "1.3",
+    "camera_count": 5,
+    "brands": "IDS",
+    "series": "UI-LE; UI-RE; UI-SE",
+    "camera_models": "IDS:UI-1450LE-M; IDS:UI-1451LE-M; IDS:UI-1452LE-M; IDS:UI-1540SE-M; IDS:UI-5540RE-M-PoE",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-1450LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1451LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1452LE-M",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1540SE-M",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5540RE-M-PoE",
+        "series": "UI-RE",
+        "interface": "GigE",
+        "fps": 35.5,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "CMV2000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "2/3\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 1088,
+    "res_text": "2048x1088",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 4,
+    "brands": "IDS",
+    "series": "UI-CP",
+    "camera_models": "IDS:UI-3360CP-C; IDS:UI-3360CP-M; IDS:UI-5360CP-C; IDS:UI-5360CP-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-3360CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 152.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3360CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 152.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5360CP-C",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5360CP-M",
+        "series": "UI-CP",
+        "interface": "GigE",
+        "fps": 36.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 1.85,
+    "res_w": 4024,
+    "res_h": 3036,
+    "res_text": "4024x3036",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 4,
+    "brands": "IDS",
+    "series": "GV-CP; U3-CP",
+    "camera_models": "IDS:GV-5890CP-C; IDS:GV-5890CP-M; IDS:U3-3890CP-C; IDS:U3-3890CP-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "GV-5890CP-C",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "GV-5890CP-M",
+        "series": "GV-CP",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3890CP-C",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3890CP-M",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "MT9J003",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.3\"",
+    "pixel_um": 1.67,
+    "res_w": 3840,
+    "res_h": 2748,
+    "res_text": "3840x2748",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "11.0",
+    "camera_count": 4,
+    "brands": "IDS",
+    "series": "UI-RE; UI-SE",
+    "camera_models": "IDS:UI-1490SE-C; IDS:UI-1490SE-M; IDS:UI-5490RE-C-PoE; IDS:UI-5490RE-M-PoE",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-1490SE-C",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 3.2,
+        "color": "Color",
+        "mp": 11.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1490SE-M",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 3.2,
+        "color": "Mono",
+        "mp": 11.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5490RE-C-PoE",
+        "series": "UI-RE",
+        "interface": "GigE",
+        "fps": 6.1,
+        "color": "Color",
+        "mp": 11.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-5490RE-M-PoE",
+        "series": "UI-RE",
+        "interface": "GigE",
+        "fps": 6.1,
+        "color": "Mono",
+        "mp": 11.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "MT9M131",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": 3.6,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "1.3",
+    "camera_count": 4,
+    "brands": "IDS",
+    "series": "UI-LE; UI-SE",
+    "camera_models": "IDS:UI-1640LE-C; IDS:UI-1640SE-C; IDS:UI-1641LE-C; IDS:UI-1642LE-C",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-1640LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1640SE-C",
+        "series": "UI-SE",
+        "interface": "USB2",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1641LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-1642LE-C",
+        "series": "UI-LE",
+        "interface": "USB2",
+        "fps": 25.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.0",
+    "camera_count": 2,
+    "brands": "IDS",
+    "series": "U3-CP",
+    "camera_models": "IDS:U3-3800CP-C; IDS:U3-3800CP-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "U3-3800CP-C",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 19.5,
+        "color": "Color",
+        "mp": 20.0,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "U3-3800CP-M",
+        "series": "U3-CP",
+        "interface": "USB3",
+        "fps": 19.5,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON2000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.8,
+    "res_w": 1984,
+    "res_h": 1264,
+    "res_text": "1984x1264",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 2,
+    "brands": "IDS",
+    "series": "UI-CP",
+    "camera_models": "IDS:UI-3160CP-C; IDS:UI-3160CP-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-3160CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 169.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3160CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 169.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON5000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1\"",
+    "pixel_um": 4.8,
+    "res_w": 2592,
+    "res_h": 2048,
+    "res_text": "2592x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.1",
+    "camera_count": 2,
+    "brands": "IDS",
+    "series": "UI-CP",
+    "camera_models": "IDS:UI-3180CP-C; IDS:UI-3180CP-M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "IDS",
+        "model": "UI-3180CP-C",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 73.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": null
+      },
+      {
+        "brand": "IDS",
+        "model": "UI-3180CP-M",
+        "series": "UI-CP",
+        "interface": "USB3",
+        "fps": 73.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": null
+      }
+    ]
+  }
+]

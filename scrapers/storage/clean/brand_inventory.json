@@ -1,0 +1,506 @@
+[
+  {
+    "brand_key": "avt",
+    "kind": "area",
+    "file": "avt_cameras.json",
+    "count": 648
+  },
+  {
+    "brand_key": "ids",
+    "kind": "area",
+    "file": "ids_cameras.json",
+    "count": 648
+  },
+  {
+    "brand_key": "touptek",
+    "kind": "area",
+    "file": "touptek_cameras.json",
+    "count": 646
+  },
+  {
+    "brand_key": "hikrobot",
+    "kind": "area",
+    "file": "hikrobot_cameras.json",
+    "count": 627
+  },
+  {
+    "brand_key": "lucid",
+    "kind": "area",
+    "file": "lucid_cameras.json",
+    "count": 604
+  },
+  {
+    "brand_key": "omron",
+    "kind": "area",
+    "file": "omron_cameras.json",
+    "count": 598
+  },
+  {
+    "brand_key": "matrixvision",
+    "kind": "area",
+    "file": "matrixvision_cameras.json",
+    "count": 587
+  },
+  {
+    "brand_key": "basler",
+    "kind": "area",
+    "file": "basler_cameras.json",
+    "count": 464
+  },
+  {
+    "brand_key": "dahua",
+    "kind": "area",
+    "file": "dahua_cameras.json",
+    "count": 432
+  },
+  {
+    "brand_key": "daheng",
+    "kind": "area",
+    "file": "daheng_cameras.json",
+    "count": 333
+  },
+  {
+    "brand_key": "imagingsource",
+    "kind": "area",
+    "file": "imagingsource_cameras.json",
+    "count": 299
+  },
+  {
+    "brand_key": "mindvision",
+    "kind": "area",
+    "file": "mindvision_cameras.json",
+    "count": 283
+  },
+  {
+    "brand_key": "baumer",
+    "kind": "area",
+    "file": "baumer_cameras.json",
+    "count": 242
+  },
+  {
+    "brand_key": "pointgrey",
+    "kind": "area",
+    "file": "pointgrey_cameras.json",
+    "count": 210
+  },
+  {
+    "brand_key": "vieworks",
+    "kind": "area",
+    "file": "vieworks_cameras.json",
+    "count": 203
+  },
+  {
+    "brand_key": "itek",
+    "kind": "area",
+    "file": "itek_cameras.json",
+    "count": 197
+  },
+  {
+    "brand_key": "luster",
+    "kind": "area",
+    "file": "luster_cameras.json",
+    "count": 184
+  },
+  {
+    "brand_key": "dalsa",
+    "kind": "area",
+    "file": "dalsa_cameras.json",
+    "count": 176
+  },
+  {
+    "brand_key": "ximea",
+    "kind": "area",
+    "file": "ximea_cameras.json",
+    "count": 176
+  },
+  {
+    "brand_key": "svs",
+    "kind": "area",
+    "file": "svs_cameras.json",
+    "count": 163
+  },
+  {
+    "brand_key": "imperx",
+    "kind": "area",
+    "file": "imperx_cameras.json",
+    "count": 161
+  },
+  {
+    "brand_key": "microview",
+    "kind": "area",
+    "file": "microview_cameras.json",
+    "count": 160
+  },
+  {
+    "brand_key": "jai",
+    "kind": "area",
+    "file": "jai_cameras.json",
+    "count": 159
+  },
+  {
+    "brand_key": "bopixel",
+    "kind": "area",
+    "file": "bopixel_cameras.json",
+    "count": 137
+  },
+  {
+    "brand_key": "teli",
+    "kind": "area",
+    "file": "teli_cameras.json",
+    "count": 128
+  },
+  {
+    "brand_key": "emergent",
+    "kind": "area",
+    "file": "emergent_cameras.json",
+    "count": 117
+  },
+  {
+    "brand_key": "itek",
+    "kind": "linescan",
+    "file": "itek_linescan_cameras.json",
+    "count": 112
+  },
+  {
+    "brand_key": "photonfocus",
+    "kind": "area",
+    "file": "photonfocus_cameras.json",
+    "count": 100
+  },
+  {
+    "brand_key": "opt",
+    "kind": "area",
+    "file": "opt_cameras.json",
+    "count": 97
+  },
+  {
+    "brand_key": "artray",
+    "kind": "area",
+    "file": "artray_cameras.json",
+    "count": 96
+  },
+  {
+    "brand_key": "crevis",
+    "kind": "area",
+    "file": "crevis_cameras.json",
+    "count": 93
+  },
+  {
+    "brand_key": "cis",
+    "kind": "area",
+    "file": "cis_cameras.json",
+    "count": 89
+  },
+  {
+    "brand_key": "dalsa",
+    "kind": "linescan",
+    "file": "dalsa_linescan_cameras.json",
+    "count": 78
+  },
+  {
+    "brand_key": "mikrotron",
+    "kind": "area",
+    "file": "mikrotron_cameras.json",
+    "count": 76
+  },
+  {
+    "brand_key": "catchbest",
+    "kind": "area",
+    "file": "catchbest_cameras.json",
+    "count": 68
+  },
+  {
+    "brand_key": "vieworks",
+    "kind": "linescan",
+    "file": "vieworks_linescan_cameras.json",
+    "count": 66
+  },
+  {
+    "brand_key": "illunis",
+    "kind": "area",
+    "file": "illunis_cameras.json",
+    "count": 60
+  },
+  {
+    "brand_key": "adimec",
+    "kind": "area",
+    "file": "adimec_cameras.json",
+    "count": 54
+  },
+  {
+    "brand_key": "lumenera",
+    "kind": "area",
+    "file": "lumenera_cameras.json",
+    "count": 53
+  },
+  {
+    "brand_key": "hikrobot",
+    "kind": "linescan",
+    "file": "hikrobot_linescan_cameras.json",
+    "count": 50
+  },
+  {
+    "brand_key": "princeton",
+    "kind": "area",
+    "file": "princeton_cameras.json",
+    "count": 44
+  },
+  {
+    "brand_key": "jai",
+    "kind": "linescan",
+    "file": "jai_linescan_cameras.json",
+    "count": 43
+  },
+  {
+    "brand_key": "pco",
+    "kind": "area",
+    "file": "pco_cameras.json",
+    "count": 43
+  },
+  {
+    "brand_key": "revealer",
+    "kind": "area",
+    "file": "revealer_cameras.json",
+    "count": 43
+  },
+  {
+    "brand_key": "chromasens",
+    "kind": "linescan",
+    "file": "chromasens_linescan_cameras.json",
+    "count": 42
+  },
+  {
+    "brand_key": "ioindustries",
+    "kind": "area",
+    "file": "ioindustries_cameras.json",
+    "count": 42
+  },
+  {
+    "brand_key": "optronis",
+    "kind": "area",
+    "file": "optronis_cameras.json",
+    "count": 38
+  },
+  {
+    "brand_key": "e2v",
+    "kind": "linescan",
+    "file": "e2v_linescan_cameras.json",
+    "count": 37
+  },
+  {
+    "brand_key": "dahua",
+    "kind": "linescan",
+    "file": "dahua_linescan_cameras.json",
+    "count": 36
+  },
+  {
+    "brand_key": "phantom",
+    "kind": "area",
+    "file": "phantom_cameras.json",
+    "count": 35
+  },
+  {
+    "brand_key": "xenics",
+    "kind": "area",
+    "file": "xenics_cameras.json",
+    "count": 35
+  },
+  {
+    "brand_key": "sony",
+    "kind": "area",
+    "file": "sony_cameras.json",
+    "count": 33
+  },
+  {
+    "brand_key": "do3think",
+    "kind": "area",
+    "file": "do3think_cameras.json",
+    "count": 32
+  },
+  {
+    "brand_key": "sszn",
+    "kind": "area",
+    "file": "sszn_cameras.json",
+    "count": 32
+  },
+  {
+    "brand_key": "opt",
+    "kind": "linescan",
+    "file": "opt_linescan_cameras.json",
+    "count": 30
+  },
+  {
+    "brand_key": "basler",
+    "kind": "linescan",
+    "file": "basler_linescan_cameras.json",
+    "count": 27
+  },
+  {
+    "brand_key": "mindvision",
+    "kind": "linescan",
+    "file": "mindvision_linescan_cameras.json",
+    "count": 27
+  },
+  {
+    "brand_key": "ned",
+    "kind": "linescan",
+    "file": "ned_linescan_cameras.json",
+    "count": 25
+  },
+  {
+    "brand_key": "tucsen",
+    "kind": "area",
+    "file": "tucsen_cameras.json",
+    "count": 25
+  },
+  {
+    "brand_key": "photometrics",
+    "kind": "area",
+    "file": "photometrics_cameras.json",
+    "count": 23
+  },
+  {
+    "brand_key": "inovance",
+    "kind": "area",
+    "file": "inovance_cameras.json",
+    "count": 22
+  },
+  {
+    "brand_key": "photron",
+    "kind": "area",
+    "file": "photron_cameras.json",
+    "count": 22
+  },
+  {
+    "brand_key": "xenics",
+    "kind": "linescan",
+    "file": "xenics_linescan_cameras.json",
+    "count": 22
+  },
+  {
+    "brand_key": "andor",
+    "kind": "area",
+    "file": "andor_cameras.json",
+    "count": 21
+  },
+  {
+    "brand_key": "raptor",
+    "kind": "area",
+    "file": "raptor_cameras.json",
+    "count": 20
+  },
+  {
+    "brand_key": "hamamatsu",
+    "kind": "linescan",
+    "file": "hamamatsu_linescan_cameras.json",
+    "count": 19
+  },
+  {
+    "brand_key": "aos",
+    "kind": "area",
+    "file": "aos_cameras.json",
+    "count": 18
+  },
+  {
+    "brand_key": "idt",
+    "kind": "area",
+    "file": "idt_cameras.json",
+    "count": 18
+  },
+  {
+    "brand_key": "bluevision",
+    "kind": "linescan",
+    "file": "bluevision_linescan_cameras.json",
+    "count": 14
+  },
+  {
+    "brand_key": "brigates",
+    "kind": "linescan",
+    "file": "brigates_linescan_cameras.json",
+    "count": 14
+  },
+  {
+    "brand_key": "bluevision",
+    "kind": "area",
+    "file": "bluevision_cameras.json",
+    "count": 13
+  },
+  {
+    "brand_key": "do3think",
+    "kind": "linescan",
+    "file": "do3think_linescan_cameras.json",
+    "count": 13
+  },
+  {
+    "brand_key": "emergent",
+    "kind": "linescan",
+    "file": "emergent_linescan_cameras.json",
+    "count": 13
+  },
+  {
+    "brand_key": "bopixel",
+    "kind": "linescan",
+    "file": "bopixel_linescan_cameras.json",
+    "count": 12
+  },
+  {
+    "brand_key": "vrmagic",
+    "kind": "area",
+    "file": "vrmagic_cameras.json",
+    "count": 10
+  },
+  {
+    "brand_key": "nac",
+    "kind": "area",
+    "file": "nac_cameras.json",
+    "count": 9
+  },
+  {
+    "brand_key": "ixcameras",
+    "kind": "area",
+    "file": "ixcameras_cameras.json",
+    "count": 7
+  },
+  {
+    "brand_key": "tucsen",
+    "kind": "linescan",
+    "file": "tucsen_linescan_cameras.json",
+    "count": 7
+  },
+  {
+    "brand_key": "inovance",
+    "kind": "linescan",
+    "file": "inovance_linescan_cameras.json",
+    "count": 6
+  },
+  {
+    "brand_key": "artray",
+    "kind": "linescan",
+    "file": "artray_linescan_cameras.json",
+    "count": 5
+  },
+  {
+    "brand_key": "crevis",
+    "kind": "linescan",
+    "file": "crevis_linescan_cameras.json",
+    "count": 4
+  },
+  {
+    "brand_key": "nip",
+    "kind": "area",
+    "file": "nip_cameras.json",
+    "count": 4
+  },
+  {
+    "brand_key": "nip",
+    "kind": "linescan",
+    "file": "nip_linescan_cameras.json",
+    "count": 3
+  },
+  {
+    "brand_key": "hikrobot_v2",
+    "kind": "area",
+    "file": "hikrobot_v2_cameras.json",
+    "count": 0
+  }
+]

@@ -1,0 +1,2731 @@
+[
+  {
+    "sensor": "CMV2000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "2/3\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 1088,
+    "res_text": "2048x1088",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono; NIR",
+    "mp_variants": "2.0; 2.2",
+    "camera_count": 9,
+    "brands": "XIMEA",
+    "series": "xiQ; xiX",
+    "camera_models": "XIMEA:MQ022CG-CM; XIMEA:MQ022CG-CM-S7; XIMEA:MQ022MG-CM; XIMEA:MQ022MG-CM-S7; XIMEA:MQ022RG-CM; XIMEA:MQ022RG-CM-S7; XIMEA:MX022CG-CM-X2G2; XIMEA:MX022MG-CM-X2G2; XIMEA:MX022RG-CM-X2G2",
+    "sources": "offline_0531; ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MQ022CG-CM",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 170.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ022CG-CM-S7",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 169.0,
+        "color": "Color",
+        "mp": 2.2,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xiq-usb3-compact-cmos-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ022MG-CM",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 170.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ022MG-CM-S7",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 169.0,
+        "color": "Mono",
+        "mp": 2.2,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xiq-usb3-compact-cmos-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ022RG-CM",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 170.0,
+        "color": "NIR",
+        "mp": 2.0,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ022RG-CM-S7",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 169.0,
+        "color": "NIR",
+        "mp": 2.2,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xiq-usb3-compact-cmos-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX022CG-CM-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 338.0,
+        "color": "Color",
+        "mp": 2.2,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX022MG-CM-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 338.0,
+        "color": "Mono",
+        "mp": 2.2,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX022RG-CM-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 338.0,
+        "color": "NIR",
+        "mp": 2.2,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono; NIR",
+    "mp_variants": "4.0; 4.1",
+    "camera_count": 9,
+    "brands": "XIMEA",
+    "series": "xiQ; xiX",
+    "camera_models": "XIMEA:MQ042CG-CM; XIMEA:MQ042CG-CM-S7; XIMEA:MQ042MG-CM; XIMEA:MQ042MG-CM-S7; XIMEA:MQ042RG-CM; XIMEA:MQ042RG-CM-S7; XIMEA:MX042CG-CM-X2G2; XIMEA:MX042MG-CM-X2G2; XIMEA:MX042RG-CM-X2G2",
+    "sources": "offline_0531; ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MQ042CG-CM",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 4.0,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ042CG-CM-S7",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xiq-usb3-compact-cmos-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ042MG-CM",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ042MG-CM-S7",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xiq-usb3-compact-cmos-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ042RG-CM",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "NIR",
+        "mp": 4.0,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ042RG-CM-S7",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "NIR",
+        "mp": 4.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xiq-usb3-compact-cmos-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX042CG-CM-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 180.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX042MG-CM-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 180.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX042RG-CM-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 180.0,
+        "color": "NIR",
+        "mp": 4.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV12000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "APS-C",
+    "pixel_um": 5.5,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.5",
+    "camera_count": 6,
+    "brands": "XIMEA",
+    "series": "xiB; xiX",
+    "camera_models": "XIMEA:CB120CG-CM; XIMEA:CB120CG-CM-X8G3; XIMEA:CB120MG-CM; XIMEA:CB120MG-CM-X8G3; XIMEA:MX120CG-CM-X4G2; XIMEA:MX120MG-CM-X4G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "CB120CG-CM",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 138.0,
+        "color": "Color",
+        "mp": 12.5,
+        "url": "https://www.ximea.com/products/pci-express/xib-high-resolution-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB120CG-CM-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 335.0,
+        "color": "Color",
+        "mp": 12.5,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB120MG-CM",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 138.0,
+        "color": "Mono",
+        "mp": 12.5,
+        "url": "https://www.ximea.com/products/pci-express/xib-high-resolution-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB120MG-CM-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 335.0,
+        "color": "Mono",
+        "mp": 12.5,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX120CG-CM-X4G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 138.0,
+        "color": "Color",
+        "mp": 12.5,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX120MG-CM-X4G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 138.0,
+        "color": "Mono",
+        "mp": 12.5,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono; NIR",
+    "mp_variants": "26.2",
+    "camera_count": 6,
+    "brands": "XIMEA",
+    "series": "xiB; xiX",
+    "camera_models": "XIMEA:CB262CG-GP-X8G3; XIMEA:CB262MG-GP-X8G3; XIMEA:CB262RG-GP-X8G3; XIMEA:MX262CG-GP-X8G3-FF; XIMEA:MX262MG-GP-X8G3-FF; XIMEA:MX262RG-GP-X8G3-FF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "CB262CG-GP-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 26.2,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB262MG-GP-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 26.2,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB262RG-GP-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 150.0,
+        "color": "NIR",
+        "mp": 26.2,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX262CG-GP-X8G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 26.2,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX262MG-GP-X8G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 26.2,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX262RG-GP-X8G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 150.0,
+        "color": "NIR",
+        "mp": 26.2,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono; Polarization",
+    "mp_variants": "5.0",
+    "camera_count": 6,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC050CG-SY; XIMEA:MC050MG-SY; XIMEA:MC050YG-SY-UB; XIMEA:MC050ZG-SY-UB; XIMEA:MX050CG-SY-X2G2; XIMEA:MX050MG-SY-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC050CG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 76.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC050MG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 76.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC050YG-SY-UB",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 76.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC050ZG-SY-UB",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 76.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX050CG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 165.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX050MG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 165.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX530",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 4608,
+    "res_text": "5328x4608",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.5",
+    "camera_count": 6,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC245CG-SY-HDR; XIMEA:MC245MG-SY-HDR; XIMEA:MX245CG-SY-X2G2-FL-HDR; XIMEA:MX245CG-SY-X4G3-FF; XIMEA:MX245MG-SY-X2G2-FL-HDR; XIMEA:MX245MG-SY-X4G3-FF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC245CG-SY-HDR",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC245MG-SY-HDR",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX245CG-SY-X2G2-FL-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX245CG-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 107.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xtreme-high-speed-sony-pregius-s-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX245MG-SY-X2G2-FL-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX245MG-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 107.0,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xtreme-high-speed-sony-pregius-s-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX531",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4512,
+    "res_h": 4512,
+    "res_text": "4512x4512",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.3",
+    "camera_count": 6,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC203CG-SY-HDR; XIMEA:MC203MG-SY-HDR; XIMEA:MX203CG-SY-X2G2-FL-HDR; XIMEA:MX203CG-SY-X4G3-FF; XIMEA:MX203MG-SY-X2G2-FL-HDR; XIMEA:MX203MG-SY-X4G3-FF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC203CG-SY-HDR",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 20.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC203MG-SY-HDR",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 20.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX203CG-SY-X2G2-FL-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 20.3,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX203CG-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 110.0,
+        "color": "Color",
+        "mp": 20.3,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xtreme-high-speed-sony-pregius-s-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX203MG-SY-X2G2-FL-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 20.3,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX203MG-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 110.0,
+        "color": "Mono",
+        "mp": 20.3,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xtreme-high-speed-sony-pregius-s-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX532",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 3040,
+    "res_text": "5328x3040",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.1",
+    "camera_count": 6,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC161CG-SY-HDR; XIMEA:MC161MG-SY-HDR; XIMEA:MX161CG-SY-X2G2-FL-HDR; XIMEA:MX161CG-SY-X4G3-FF; XIMEA:MX161MG-SY-X2G2-FL-HDR; XIMEA:MX161MG-SY-X4G3-FF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC161CG-SY-HDR",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 16.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC161MG-SY-HDR",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 16.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX161CG-SY-X2G2-FL-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 45.0,
+        "color": "Color",
+        "mp": 16.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX161CG-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 160.0,
+        "color": "Color",
+        "mp": 16.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xtreme-high-speed-sony-pregius-s-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX161MG-SY-X2G2-FL-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 45.0,
+        "color": "Mono",
+        "mp": 16.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX161MG-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 160.0,
+        "color": "Mono",
+        "mp": 16.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xtreme-high-speed-sony-pregius-s-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON1300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono; NIR",
+    "mp_variants": "1.3",
+    "camera_count": 6,
+    "brands": "XIMEA",
+    "series": "xiQ",
+    "camera_models": "XIMEA:MQ013CG-ON; XIMEA:MQ013CG-ON-S7; XIMEA:MQ013MG-ON; XIMEA:MQ013MG-ON-S7; XIMEA:MQ013RG-ON; XIMEA:MQ013RG-ON-S7",
+    "sources": "offline_0531; ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MQ013CG-ON",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 210.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ013CG-ON-S7",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 210.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xiq-usb3-compact-cmos-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ013MG-ON",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 210.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ013MG-ON-S7",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 210.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xiq-usb3-compact-cmos-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ013RG-ON",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 210.0,
+        "color": "NIR",
+        "mp": 1.3,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ013RG-ON-S7",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 210.0,
+        "color": "NIR",
+        "mp": 1.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xiq-usb3-compact-cmos-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV20000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "35mm Full Frame",
+    "pixel_um": 6.4,
+    "res_w": 5120,
+    "res_h": 3840,
+    "res_text": "5120x3840",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "19.6",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiB; xiX",
+    "camera_models": "XIMEA:CB200CG-CM; XIMEA:CB200MG-CM; XIMEA:MX200CG-CM-X4G2; XIMEA:MX200MG-CM-X4G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "CB200CG-CM",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 19.6,
+        "url": "https://www.ximea.com/products/pci-express/xib-high-resolution-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB200MG-CM",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 19.6,
+        "url": "https://www.ximea.com/products/pci-express/xib-high-resolution-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX200CG-CM-X4G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 19.6,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX200MG-CM-X4G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 19.6,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV50000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "35mm Full Frame",
+    "pixel_um": 4.6,
+    "res_w": 7920,
+    "res_h": 6004,
+    "res_text": "7920x6004",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "47.5",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiB; xiX",
+    "camera_models": "XIMEA:CB500CG-CM; XIMEA:CB500MG-CM; XIMEA:MX500CG-CM-X4G2; XIMEA:MX500MG-CM-X4G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "CB500CG-CM",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 47.5,
+        "url": "https://www.ximea.com/products/pci-express/xib-high-resolution-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB500MG-CM",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 47.5,
+        "url": "https://www.ximea.com/products/pci-express/xib-high-resolution-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX500CG-CM-X4G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 47.5,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX500MG-CM-X4G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 47.5,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C560",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8",
+    "pixel_um": 5.3,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiQ",
+    "camera_models": "XIMEA:MQ013CG-E2; XIMEA:MQ013CG-E2-S7; XIMEA:MQ013MG-E2; XIMEA:MQ013MG-E2-S7",
+    "sources": "offline_0531; ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MQ013CG-E2",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ013CG-E2-S7",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 61.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xiq-usb3-compact-cmos-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ013MG-E2",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ013MG-E2-S7",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 61.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xiq-usb3-compact-cmos-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2.3\"",
+    "pixel_um": 3.2,
+    "res_w": 9344,
+    "res_h": 7000,
+    "res_text": "9344x7000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "65.4",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiB; xiX",
+    "camera_models": "XIMEA:CB654CG-GP-X8G3; XIMEA:CB654MG-GP-X8G3; XIMEA:MX654CG-GP-X8G3-FF; XIMEA:MX654MG-GP-X8G3-FF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "CB654CG-GP-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 65.4,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB654MG-GP-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 65.4,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX654CG-GP-X8G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 65.4,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX654MG-GP-X8G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 65.4,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1936,
+    "res_h": 1216,
+    "res_text": "1936x1216",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC023CG-SY; XIMEA:MC023MG-SY; XIMEA:MX023CG-SY-X2G2; XIMEA:MX023MG-SY-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC023CG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 163.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC023MG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 163.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX023CG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 166.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX023MG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 166.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2064,
+    "res_h": 1544,
+    "res_text": "2064x1544",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.1",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC031CG-SY; XIMEA:MC031MG-SY; XIMEA:MX031CG-SY-X2G2; XIMEA:MX031MG-SY-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC031CG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 121.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC031MG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 121.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX031CG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 218.0,
+        "color": "Color",
+        "mp": 3.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX031MG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 218.0,
+        "color": "Mono",
+        "mp": 3.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4112,
+    "res_h": 3008,
+    "res_text": "4112x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.3",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC124CG-SY; XIMEA:MC124MG-SY; XIMEA:MX124CG-SY-X2G2; XIMEA:MX124MG-SY-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC124CG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC124MG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX124CG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 69.0,
+        "color": "Color",
+        "mp": 12.3,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX124MG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 69.0,
+        "color": "Mono",
+        "mp": 12.3,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX255",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.45,
+    "res_w": 4112,
+    "res_h": 2176,
+    "res_text": "4112x2176",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.9",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC089CG-SY; XIMEA:MC089MG-SY; XIMEA:MX089CG-SY-X2G2; XIMEA:MX089MG-SY-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC089CG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 43.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC089MG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 43.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX089CG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 95.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX089MG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 95.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX535",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4128,
+    "res_h": 3008,
+    "res_text": "4128x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.4",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC124CG-SY-PG4-HDR; XIMEA:MC124MG-SY-PG4-HDR; XIMEA:MX124CG-SY-PG4-X2G2-HDR; XIMEA:MX124MG-SY-PG4-X2G2-HDR",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC124CG-SY-PG4-HDR",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC124MG-SY-PG4-HDR",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX124CG-SY-PG4-X2G2-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 61.0,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX124MG-SY-PG4-X2G2-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 61.0,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX536",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.74,
+    "res_w": 2856,
+    "res_h": 2848,
+    "res_text": "2856x2848",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.1",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC081CG-SY-PG4-HDR; XIMEA:MC081MG-SY-PG4-HDR; XIMEA:MX081CG-SY-PG4-X2G2-HDR; XIMEA:MX081MG-SY-PG4-X2G2-HDR",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC081CG-SY-PG4-HDR",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC081MG-SY-PG4-HDR",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 46.0,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX081CG-SY-PG4-X2G2-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 88.0,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX081MG-SY-PG4-X2G2-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 87.0,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX537",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2472,
+    "res_h": 2064,
+    "res_text": "2472x2064",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.1",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC051CG-SY-PG4-HDR; XIMEA:MC051MG-SY-PG4-HDR; XIMEA:MX051CG-SY-PG4-X2G2-HDR; XIMEA:MX051MG-SY-PG4-X2G2-HDR",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC051CG-SY-PG4-HDR",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC051MG-SY-PG4-HDR",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 72.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX051CG-SY-PG4-X2G2-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 133.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX051MG-SY-PG4-X2G2-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 133.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 4608,
+    "res_text": "5328x4608",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.5",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC245CG-SY; XIMEA:MC245MG-SY; XIMEA:MX245CG-SY-X2G2; XIMEA:MX245MG-SY-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC245CG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC245MG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX245CG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 24.5,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX245MG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 24.5,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX541",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4512,
+    "res_h": 4512,
+    "res_text": "4512x4512",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.3",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC203CG-SY; XIMEA:MC203MG-SY; XIMEA:MX203CG-SY-X2G2; XIMEA:MX203MG-SY-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC203CG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 20.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC203MG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 20.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX203CG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 20.3,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX203MG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 20.3,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX542",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 3040,
+    "res_text": "5328x3040",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.1",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC161CG-SY; XIMEA:MC161MG-SY; XIMEA:MX161CG-SY-X2G2; XIMEA:MX161MG-SY-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC161CG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 16.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC161MG-SY",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 16.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX161CG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 45.0,
+        "color": "Color",
+        "mp": 16.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX161MG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 45.0,
+        "color": "Mono",
+        "mp": 16.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX545",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.1\"",
+    "pixel_um": 2.74,
+    "res_w": 4128,
+    "res_h": 3008,
+    "res_text": "4128x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.4",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC124CG-SY-PG4; XIMEA:MC124MG-SY-PG4; XIMEA:MX124CG-SY-PG4-X2G2; XIMEA:MX124MG-SY-PG4-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC124CG-SY-PG4",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC124MG-SY-PG4",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX124CG-SY-PG4-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 61.0,
+        "color": "Color",
+        "mp": 12.4,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX124MG-SY-PG4-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 61.0,
+        "color": "Mono",
+        "mp": 12.4,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX546",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.74,
+    "res_w": 2856,
+    "res_h": 2848,
+    "res_text": "2856x2848",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.1",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC081CG-SY-PG4; XIMEA:MC081MG-SY-PG4; XIMEA:MX081CG-SY-PG4-X2G2; XIMEA:MX081MG-SY-PG4-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC081CG-SY-PG4",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC081MG-SY-PG4",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 45.0,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX081CG-SY-PG4-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 88.0,
+        "color": "Color",
+        "mp": 8.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX081MG-SY-PG4-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 88.0,
+        "color": "Mono",
+        "mp": 8.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX547",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2472,
+    "res_h": 2064,
+    "res_text": "2472x2064",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.1",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiC; xiX",
+    "camera_models": "XIMEA:MC051CG-SY-PG4; XIMEA:MC051MG-SY-PG4; XIMEA:MX051CG-SY-PG4-X2G2; XIMEA:MX051MG-SY-PG4-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MC051CG-SY-PG4",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MC051MG-SY-PG4",
+        "series": "xiC",
+        "interface": "USB3",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xic-sony-cmos-pregius-usb3-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX051CG-SY-PG4-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 124.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX051MG-SY-PG4-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 124.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9P031",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 4,
+    "brands": "XIMEA",
+    "series": "xiMU",
+    "camera_models": "XIMEA:MU9PC-MBRD; XIMEA:MU9PC-MH; XIMEA:MU9PM-MBRD; XIMEA:MU9PM-MH",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MU9PC-MBRD",
+        "series": "xiMU",
+        "interface": "USB3",
+        "fps": 4.6,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MU9PC-MH",
+        "series": "xiMU",
+        "interface": "USB3",
+        "fps": 4.6,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MU9PM-MBRD",
+        "series": "xiMU",
+        "interface": "USB3",
+        "fps": 4.6,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MU9PM-MH",
+        "series": "xiMU",
+        "interface": "USB3",
+        "fps": 4.6,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "AR2020",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 1.4,
+    "res_w": 5120,
+    "res_h": 3840,
+    "res_text": "5120x3840",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "19.6",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiMU",
+    "camera_models": "XIMEA:MU196CR-ON; XIMEA:MU196MR-ON",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MU196CR-ON",
+        "series": "xiMU",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 19.6,
+        "url": "https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MU196MR-ON",
+        "series": "xiMU",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 19.6,
+        "url": "https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV300",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1/3\"",
+    "pixel_um": 5.5,
+    "res_w": 644,
+    "res_h": 484,
+    "res_text": "644x484",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.3",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiQ",
+    "camera_models": "XIMEA:MQ003CG-CM; XIMEA:MQ003MG-CM",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MQ003CG-CM",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 500.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ003MG-CM",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 500.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": "https://www.ximea.com/products"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C661",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8",
+    "pixel_um": 5.3,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "NIR",
+    "mp_variants": "1.3",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiQ",
+    "camera_models": "XIMEA:MQ013RG-E2; XIMEA:MQ013RG-E2-S7",
+    "sources": "offline_0531; ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MQ013RG-E2",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "NIR",
+        "mp": 1.3,
+        "url": "https://www.ximea.com/products"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MQ013RG-E2-S7",
+        "series": "xiQ",
+        "interface": "USB3",
+        "fps": 61.0,
+        "color": "NIR",
+        "mp": 1.3,
+        "url": "https://www.ximea.com/products/usb-vision-industrial/xiq-usb3-compact-cmos-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4502",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.5,
+    "res_w": 2048,
+    "res_h": 1216,
+    "res_text": "2048x1216",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.4",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiB",
+    "camera_models": "XIMEA:CB024CG-GP-X8G3-SFF; XIMEA:CB024MG-GP-X8G3-SFF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "CB024CG-GP-X8G3-SFF",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 2570.0,
+        "color": "Color",
+        "mp": 2.4,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB024MG-GP-X8G3-SFF",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 2570.0,
+        "color": "Mono",
+        "mp": 2.4,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4510",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "4/3\"",
+    "pixel_um": 4.5,
+    "res_w": 4608,
+    "res_h": 2176,
+    "res_text": "4608x2176",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "10.0",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiB",
+    "camera_models": "XIMEA:CB100CG-GP-X8G3-SFF; XIMEA:CB100MG-GP-X8G3-SFF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "CB100CG-GP-X8G3-SFF",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 668.0,
+        "color": "Color",
+        "mp": 10.0,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB100MG-GP-X8G3-SFF",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 668.0,
+        "color": "Mono",
+        "mp": 10.0,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4521",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "APS-C",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 4096,
+    "res_text": "5120x4096",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.9",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiB",
+    "camera_models": "XIMEA:CB209CG-GP-X8G3-SFF; XIMEA:CB209MG-GP-X8G3-SFF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "CB209CG-GP-X8G3-SFF",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 325.0,
+        "color": "Color",
+        "mp": 20.9,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB209MG-GP-X8G3-SFF",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 325.0,
+        "color": "Mono",
+        "mp": 20.9,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX411",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "Medium format",
+    "pixel_um": 3.76,
+    "res_w": 14176,
+    "res_h": 10640,
+    "res_text": "14176x10640",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "150.8",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiX",
+    "camera_models": "XIMEA:MX1510CR-SY-X4G3-FF; XIMEA:MX1510MR-SY-X4G3-FF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MX1510CR-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 6.2,
+        "color": "Color",
+        "mp": 150.8,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xl-large-medium-format-sony-sensor-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX1510MR-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 6.2,
+        "color": "Mono",
+        "mp": 150.8,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xl-large-medium-format-sony-sensor-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX420",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 4.5,
+    "res_w": 3216,
+    "res_h": 2208,
+    "res_text": "3216x2208",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "7.1",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiX",
+    "camera_models": "XIMEA:MX071CG-SY-X2G2; XIMEA:MX071MG-SY-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MX071CG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 74.0,
+        "color": "Color",
+        "mp": 7.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX071MG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 7.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX421",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.5,
+    "res_w": 1944,
+    "res_h": 1472,
+    "res_text": "1944x1472",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.8",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiX",
+    "camera_models": "XIMEA:MX028CG-SY-X2G2; XIMEA:MX028MG-SY-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MX028CG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 174.0,
+        "color": "Color",
+        "mp": 2.8,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX028MG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 174.0,
+        "color": "Mono",
+        "mp": 2.8,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX425",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 9.0,
+    "res_w": 1608,
+    "res_h": 1104,
+    "res_text": "1608x1104",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.7",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiX",
+    "camera_models": "XIMEA:MX017CG-SY-X2G2; XIMEA:MX017MG-SY-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MX017CG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 257.0,
+        "color": "Color",
+        "mp": 1.7,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX017MG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 257.0,
+        "color": "Mono",
+        "mp": 1.7,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX426",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 9.0,
+    "res_w": 816,
+    "res_h": 624,
+    "res_text": "816x624",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.5",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiX",
+    "camera_models": "XIMEA:MX005CG-SY-X2G2; XIMEA:MX005MG-SY-X2G2",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MX005CG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 752.0,
+        "color": "Color",
+        "mp": 0.5,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX005MG-SY-X2G2",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 752.0,
+        "color": "Mono",
+        "mp": 0.5,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX455",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "35mm Full Frame",
+    "pixel_um": 3.76,
+    "res_w": 9568,
+    "res_h": 6380,
+    "res_text": "9568x6380",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "61.0",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiX",
+    "camera_models": "XIMEA:MX610CR-SY-X4G3-FF; XIMEA:MX610MR-SY-X4G3-FF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MX610CR-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 17.0,
+        "color": "Color",
+        "mp": 61.0,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xl-large-medium-format-sony-sensor-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX610MR-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 17.0,
+        "color": "Mono",
+        "mp": 61.0,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xl-large-medium-format-sony-sensor-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX461",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "Medium format",
+    "pixel_um": 3.76,
+    "res_w": 11648,
+    "res_h": 8742,
+    "res_text": "11648x8742",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "101.8",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiX",
+    "camera_models": "XIMEA:MX1018CR-SY-X4G3-FF; XIMEA:MX1018MR-SY-X4G3-FF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MX1018CR-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 8.7,
+        "color": "Color",
+        "mp": 101.8,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xl-large-medium-format-sony-sensor-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX1018MR-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 8.7,
+        "color": "Mono",
+        "mp": 101.8,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xl-large-medium-format-sony-sensor-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX568",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.74,
+    "res_w": 2472,
+    "res_h": 2064,
+    "res_text": "2472x2064",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.1",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiMU",
+    "camera_models": "XIMEA:MU051CG-SY; XIMEA:MU051MG-SY",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MU051CG-SY",
+        "series": "xiMU",
+        "interface": "USB3",
+        "fps": 48.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": "https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MU051MG-SY",
+        "series": "xiMU",
+        "interface": "USB3",
+        "fps": 48.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": "https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX661",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "3.6\"",
+    "pixel_um": 3.45,
+    "res_w": 13408,
+    "res_h": 9528,
+    "res_text": "13408x9528",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "127.7",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiX",
+    "camera_models": "XIMEA:MX1276CG-SY-X4G3-FF; XIMEA:MX1276MG-SY-X4G3-FF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MX1276CG-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 127.7,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xl-large-medium-format-sony-sensor-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX1276MG-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 20.0,
+        "color": "Mono",
+        "mp": 127.7,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xl-large-medium-format-sony-sensor-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX675",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.8\"",
+    "pixel_um": 2.0,
+    "res_w": 2592,
+    "res_h": 1960,
+    "res_text": "2592x1960",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiMU",
+    "camera_models": "XIMEA:MU050CR-SY; XIMEA:MU050MR-SY",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MU050CR-SY",
+        "series": "xiMU",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MU050MR-SY",
+        "series": "xiMU",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX811",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "4.1\"",
+    "pixel_um": 2.81,
+    "res_w": 19200,
+    "res_h": 12800,
+    "res_text": "19200x12800",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "245.7",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiX",
+    "camera_models": "XIMEA:MX2457CR-SY-X4G3-FF; XIMEA:MX2457MR-SY-X4G3-FF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MX2457CR-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 245.7,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xl-large-medium-format-sony-sensor-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "MX2457MR-SY-X4G3-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 245.7,
+        "url": "https://www.ximea.com/products/embedded-system/xix-xl-large-medium-format-sony-sensor-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "LUX13HS",
+    "chip_vendor_guess": "Luxima/Alexima",
+    "optical_format": "4/3\"",
+    "pixel_um": 13.7,
+    "res_w": 1280,
+    "res_h": 864,
+    "res_text": "1280x864",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.1",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiB",
+    "camera_models": "XIMEA:CB013CG-LX-X8G3; XIMEA:CB013MG-LX-X8G3",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "CB013CG-LX-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 3709.0,
+        "color": "Color",
+        "mp": 1.1,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB013MG-LX-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 3709.0,
+        "color": "Mono",
+        "mp": 1.1,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "LUX160",
+    "chip_vendor_guess": "Luxima/Alexima",
+    "optical_format": "4/3\"",
+    "pixel_um": 3.9,
+    "res_w": 4704,
+    "res_h": 3424,
+    "res_text": "4704x3424",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.1",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiB",
+    "camera_models": "XIMEA:CB160CG-LX-X8G3; XIMEA:CB160MG-LX-X8G3",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "CB160CG-LX-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 311.0,
+        "color": "Color",
+        "mp": 16.1,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB160MG-LX-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 311.0,
+        "color": "Mono",
+        "mp": 16.1,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "LUX19HS",
+    "chip_vendor_guess": "Luxima/Alexima",
+    "optical_format": "4/3\"",
+    "pixel_um": 10.0,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "XIMEA",
+    "series": "xiB",
+    "camera_models": "XIMEA:CB019CG-LX-X8G3; XIMEA:CB019MG-LX-X8G3",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "CB019CG-LX-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 2279.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      },
+      {
+        "brand": "XIMEA",
+        "model": "CB019MG-LX-X8G3",
+        "series": "xiB",
+        "interface": "PCIe",
+        "fps": 2279.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.ximea.com/products/pci-express/xib-64-high-speed-fast-industrial-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "AR1820HS",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.3\"",
+    "pixel_um": 1.25,
+    "res_w": 4896,
+    "res_h": 3680,
+    "res_text": "4896x3680",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "18.0",
+    "camera_count": 1,
+    "brands": "XIMEA",
+    "series": "xiMU",
+    "camera_models": "XIMEA:MU181CR-ON",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MU181CR-ON",
+        "series": "xiMU",
+        "interface": "USB3",
+        "fps": 21.0,
+        "color": "Color",
+        "mp": 18.0,
+        "url": "https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX487",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.74,
+    "res_w": 2856,
+    "res_h": 2848,
+    "res_text": "2856x2848",
+    "shutter_variants": "Global",
+    "color_variants": "UV",
+    "mp_variants": "8.1",
+    "camera_count": 1,
+    "brands": "XIMEA",
+    "series": "xiX",
+    "camera_models": "XIMEA:MX081UG-SY-X2G2-HDR",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MX081UG-SY-X2G2-HDR",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": 87.0,
+        "color": "UV",
+        "mp": 8.1,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX556",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 10.0,
+    "res_w": 640,
+    "res_h": 480,
+    "res_text": "640x480",
+    "shutter_variants": "Global",
+    "color_variants": "ToF",
+    "mp_variants": "0.3",
+    "camera_count": 1,
+    "brands": "XIMEA",
+    "series": "xiMU",
+    "camera_models": "XIMEA:MU003TG-SY-UC",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MU003TG-SY-UC",
+        "series": "xiMU",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "ToF",
+        "mp": 0.3,
+        "url": "https://www.ximea.com/products/miniature-compact/ximu-smallest-industrial-usb-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "e2v",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "2/3\"",
+    "pixel_um": 10.0,
+    "res_w": 832,
+    "res_h": 600,
+    "res_text": "832x600",
+    "shutter_variants": "Global",
+    "color_variants": "ToF",
+    "mp_variants": "0.4",
+    "camera_count": 1,
+    "brands": "XIMEA",
+    "series": "xiX",
+    "camera_models": "XIMEA:MX004TG-TD-X2G2-FF",
+    "sources": "ximea.com/family",
+    "cameras": [
+      {
+        "brand": "XIMEA",
+        "model": "MX004TG-TD-X2G2-FF",
+        "series": "xiX",
+        "interface": "PCIe",
+        "fps": null,
+        "color": "ToF",
+        "mp": 0.4,
+        "url": "https://www.ximea.com/products/embedded-system/xix-embedded-vision-multiple-cameras"
+      }
+    ]
+  }
+]

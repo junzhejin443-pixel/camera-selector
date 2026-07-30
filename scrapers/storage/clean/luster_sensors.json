@@ -1,0 +1,1873 @@
+[
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1\"",
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "25.0; 26.21",
+    "camera_count": 16,
+    "brands": "凌云光",
+    "series": "LBAS-10GigE; LBAS-CXP/CL; LBAS-GigE; LBAS-USB3",
+    "camera_models": "凌云光:LBAS-10G250-41C; 凌云光:LBAS-10G250-41C-M58; 凌云光:LBAS-10G250-41M; 凌云光:LBAS-10G250-41M-M58; 凌云光:LBAS-CX250-150C-01; 凌云光:LBAS-CX250-150M-01; 凌云光:LBAS-CX250-41C-C; 凌云光:LBAS-CX250-41M-C; 凌云光:LBAS-CX250-90C; 凌云光:LBAS-CX250-90M; 凌云光:LBAS-GE250-4C; 凌云光:LBAS-GE250-4M; 凌云光:LBAS-U3250-14C; 凌云光:LBAS-U3250-14M; 凌云光:LBAS-U3250Z-30C; 凌云光:LBAS-U3250Z-30M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G250-41C",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 41.5,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g250-41c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G250-41C-M58",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g250-41c-m-m58/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G250-41M",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 41.5,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g250-41c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G250-41M-M58",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g250-41c-m-m58/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CX250-150C-01",
+        "series": "LBAS-CXP/CL",
+        "interface": "CXP12",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cx250-150c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CX250-150M-01",
+        "series": "LBAS-CXP/CL",
+        "interface": "CXP12",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cx250-150c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CX250-41C-C",
+        "series": "LBAS-CXP/CL",
+        "interface": "CXP6",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cx250-41c-m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CX250-41M-C",
+        "series": "LBAS-CXP/CL",
+        "interface": "CXP6",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cx250-41c-m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CX250-90C",
+        "series": "LBAS-CXP/CL",
+        "interface": "CXP",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cx250-90c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CX250-90M",
+        "series": "LBAS-CXP/CL",
+        "interface": "CXP",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cx250-90c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE250-4C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 4.5,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge250-4m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE250-4M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 4.5,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge250-4m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U3250-14C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u3250-14c-m-2/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U3250-14M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u3250-14c-m-2/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U3250Z-30C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u3250z-30c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U3250Z-30M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u3250z-30c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "29.9 mm",
+    "pixel_um": 3.2,
+    "res_w": 9344,
+    "res_h": 7000,
+    "res_text": "9344x7000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "65.0; 65.41",
+    "camera_count": 9,
+    "brands": "凌云光",
+    "series": "LB6000; LBAS-10GigE",
+    "camera_models": "凌云光:LB6000-CX65-31C; 凌云光:LB6000-CX65-31M; 凌云光:LB6000-CX65-70C-80; 凌云光:LB6000-CX65-70M-80; 凌云光:LB6000-XG65-17M; 凌云光:LBAS-10G500-15C; 凌云光:LBAS-10G500-15M; 凌云光:LBAS-10G650-15C-M58; 凌云光:LBAS-10G650-15M-M58",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LB6000-CX65-31C",
+        "series": "LB6000",
+        "interface": "CXP",
+        "fps": 31.5,
+        "color": "Color",
+        "mp": 65.41,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-cx65-31c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LB6000-CX65-31M",
+        "series": "LB6000",
+        "interface": "CXP",
+        "fps": 31.5,
+        "color": "Mono",
+        "mp": 65.41,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-cx65-31c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LB6000-CX65-70C-80",
+        "series": "LB6000",
+        "interface": "CXP",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 65.41,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-cx65-70c-m-80/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LB6000-CX65-70M-80",
+        "series": "LB6000",
+        "interface": "CXP",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 65.41,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-cx65-70c-m-80/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LB6000-XG65-17M",
+        "series": "LB6000",
+        "interface": "10GigE",
+        "fps": 17.4,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-xg65-17m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G500-15C",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 17.2,
+        "color": "Color",
+        "mp": 65.41,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g500-15c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G500-15M",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 17.2,
+        "color": "Mono",
+        "mp": 65.41,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g500-15c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G650-15C-M58",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 17.2,
+        "color": "Color",
+        "mp": 65.41,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g650-15c-m-m58/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G650-15M-M58",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 17.2,
+        "color": "Mono",
+        "mp": 65.41,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g650-15c-m-m58/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 1.85,
+    "res_w": 4024,
+    "res_h": 3036,
+    "res_text": "4024x3036",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.14; 12.22",
+    "camera_count": 8,
+    "brands": "凌云光",
+    "series": "LBAS-GigE; LBAS-USB3",
+    "camera_models": "凌云光:LBAS-GE120-10C; 凌云光:LBAS-GE120-10M; 凌云光:LBAS-GE120E-10C; 凌云光:LBAS-GE120E-10M; 凌云光:LBAS-U3120-30C; 凌云光:LBAS-U3120-30M; 凌云光:LBAS-U3120E-29C; 凌云光:LBAS-U3120E-29M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE120-10C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 9.6,
+        "color": "Color",
+        "mp": 12.22,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge120-10m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE120-10M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 9.6,
+        "color": "Mono",
+        "mp": 12.22,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge120-10m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE120E-10C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 9.3,
+        "color": "Color",
+        "mp": 12.22,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge120e-10c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE120E-10M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 9.3,
+        "color": "Mono",
+        "mp": 12.22,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge120e-10c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U3120-30C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 31.9,
+        "color": "Color",
+        "mp": 12.14,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u3120-30m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U3120-30M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 31.9,
+        "color": "Mono",
+        "mp": 12.14,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u3120-30m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U3120E-29C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 29.2,
+        "color": "Color",
+        "mp": 12.22,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u3120e-29c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U3120E-29M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 29.2,
+        "color": "Mono",
+        "mp": 12.22,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u3120e-29c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "19.96; 20.0",
+    "camera_count": 7,
+    "brands": "凌云光",
+    "series": "LBAS-GigE; LBAS-USB3",
+    "camera_models": "凌云光:LBAS-GE200-5M; 凌云光:LBAS-GE200E-5C; 凌云光:LBAS-GE200E-5M; 凌云光:LBAS-GE200S-5C; 凌云光:LBAS-GE200S-5M; 凌云光:LBAS-U3200S-19C; 凌云光:LBAS-U3200S-19M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE200-5M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 5.0,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge200-5m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE200E-5C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge200e-5c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE200E-5M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge200e-5c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE200S-5C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge200s-5c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE200S-5M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge200s-5c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U3200S-19C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 19.2,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u3200s-19c-m-2/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U3200S-19M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 19.2,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u3200s-19c-m-2/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0; 12.29",
+    "camera_count": 7,
+    "brands": "凌云光",
+    "series": "LBAS-10GigE; LBAS-CXP/CL; Med-LBAS",
+    "camera_models": "凌云光:LBAS-10G120-68C-M58; 凌云光:LBAS-10G120-68M-M58; 凌云光:LBAS-CL120-50C; 凌云光:LBAS-CL120-50M; 凌云光:LBAS-CL120-68C; 凌云光:LBAS-CL120-68M; 凌云光:Med-LBAS-U3120-30C",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G120-68C-M58",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 68.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g120-68c-m-m58/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G120-68M-M58",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 68.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g120-68c-m-m58/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CL120-50C",
+        "series": "LBAS-CXP/CL",
+        "interface": "CL",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cl120-50c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CL120-50M",
+        "series": "LBAS-CXP/CL",
+        "interface": "CL",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cl120-50c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CL120-68C",
+        "series": "LBAS-CXP/CL",
+        "interface": "CL",
+        "fps": 50.9,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cl120-68c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CL120-68M",
+        "series": "LBAS-CXP/CL",
+        "interface": "CL",
+        "fps": 50.9,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cl120-68c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "Med-LBAS-U3120-30C",
+        "series": "Med-LBAS",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.lusterinc.com/area-scan-camera/med-lbas-u3120-30c/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX411",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "66.7 mm",
+    "pixel_um": 3.76,
+    "res_w": 14208,
+    "res_h": 10640,
+    "res_text": "14208x10640",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.5; 151.0; 151.17; 604.69",
+    "camera_count": 7,
+    "brands": "凌云光",
+    "series": "LB6000",
+    "camera_models": "凌云光:LB6000-10G151-6C; 凌云光:LB6000-10G151-6M; 凌云光:LB6000-CX151-06C-80; 凌云光:LB6000-CX151-06M-80; 凌云光:LB6000-CX151-6C; 凌云光:LB6000-CX151-6M; 凌云光:LB6000-CX600-1M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LB6000-10G151-6C",
+        "series": "LB6000",
+        "interface": "10GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 1.5,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-10g151-6c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LB6000-10G151-6M",
+        "series": "LB6000",
+        "interface": "10GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 1.5,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-10g151-6c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LB6000-CX151-06C-80",
+        "series": "LB6000",
+        "interface": "CXP6",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 151.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-cx151-06c-m-80/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LB6000-CX151-06M-80",
+        "series": "LB6000",
+        "interface": "CXP6",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 151.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-cx151-06c-m-80/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LB6000-CX151-6C",
+        "series": "LB6000",
+        "interface": "CXP",
+        "fps": 6.2,
+        "color": "Color",
+        "mp": 151.17,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-cx151-6c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LB6000-CX151-6M",
+        "series": "LB6000",
+        "interface": "CXP",
+        "fps": 6.2,
+        "color": "Mono",
+        "mp": 151.17,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-cx151-6c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LB6000-CX600-1M",
+        "series": "LB6000",
+        "interface": "CXP",
+        "fps": 1.45,
+        "color": "Mono",
+        "mp": 604.69,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-cx600-1m/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1/2\"",
+    "pixel_um": 2.5,
+    "res_w": 2592,
+    "res_h": 2160,
+    "res_text": "2592x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0; 5.62",
+    "camera_count": 6,
+    "brands": "凌云光",
+    "series": "LBAS-CXP/CL; LBAS-GigE; LBAS-USB3",
+    "camera_models": "凌云光:LBAS-CX50-213C; 凌云光:LBAS-CX50-213M; 凌云光:LBAS-GE50E-21C; 凌云光:LBAS-GE50E-21M; 凌云光:LBAS-U350E-59C; 凌云光:LBAS-U350E-59M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CX50-213C",
+        "series": "LBAS-CXP/CL",
+        "interface": "CXP6",
+        "fps": 213.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cx50-213c-m-3/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CX50-213M",
+        "series": "LBAS-CXP/CL",
+        "interface": "CXP6",
+        "fps": 213.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cx50-213c-m-3/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE50E-21C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 21.0,
+        "color": "Color",
+        "mp": 5.62,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge50e-21c-m-2/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE50E-21M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 21.0,
+        "color": "Mono",
+        "mp": 5.62,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge50e-21c-m-2/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U350E-59C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 59.8,
+        "color": "Color",
+        "mp": 5.62,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u350e-59c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U350E-59M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 59.8,
+        "color": "Mono",
+        "mp": 5.62,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u350e-59c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 2.4,
+    "res_w": 3072,
+    "res_h": 2048,
+    "res_text": "3072x2048",
+    "shutter_variants": "Global; Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.2; 6.29",
+    "camera_count": 6,
+    "brands": "凌云光",
+    "series": "LBAS-GigE; LBAS-USB3",
+    "camera_models": "凌云光:LBAS-GE60E-19C; 凌云光:LBAS-GE60E-19M; 凌云光:LBAS-U360-60C; 凌云光:LBAS-U360-60M; 凌云光:LBAS-U360S-59C-P; 凌云光:LBAS-U360S-59M-P",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE60E-19C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 19.1,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge60e-19c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE60E-19M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 19.1,
+        "color": "Mono",
+        "mp": 6.29,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge60e-19c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U360-60C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 59.6,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u360-60c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U360-60M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 59.6,
+        "color": "Mono",
+        "mp": 6.29,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u360-60c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U360S-59C-P",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 6.2,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u360s-59c-m-p/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U360S-59M-P",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 6.2,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u360s-59c-m-p/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2432,
+    "res_h": 2048,
+    "res_text": "2432x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "4.98; 5.0; 5.01",
+    "camera_count": 6,
+    "brands": "凌云光",
+    "series": "LBAS-CXP/CL; LBAS-USB3",
+    "camera_models": "凌云光:LBAS-CL50-140C; 凌云光:LBAS-CL50-140M; 凌云光:LBAS-U350-74C; 凌云光:LBAS-U350-74C-01; 凌云光:LBAS-U350-74M; 凌云光:LBAS-U350-74M-01",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CL50-140C",
+        "series": "LBAS-CXP/CL",
+        "interface": "CL",
+        "fps": 140.0,
+        "color": "Color",
+        "mp": 4.98,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cl50-140c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CL50-140M",
+        "series": "LBAS-CXP/CL",
+        "interface": "CL",
+        "fps": 140.0,
+        "color": "Mono",
+        "mp": 4.98,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cl50-140c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U350-74C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u350-74m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U350-74C-01",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u350-74c-m-01/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U350-74M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u350-74m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U350-74M-01",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u350-74c-m-01/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX342",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "22.3 mm",
+    "pixel_um": 3.45,
+    "res_w": 6464,
+    "res_h": 4852,
+    "res_text": "6464x4852",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "31.36",
+    "camera_count": 6,
+    "brands": "凌云光",
+    "series": "LBAS-10GigE; LBAS-GigE",
+    "camera_models": "凌云光:LBAS-10G310-17C; 凌云光:LBAS-10G310-17M; 凌云光:LBAS-GE310-3C; 凌云光:LBAS-GE310-3M; 凌云光:LBAS-GE310-4C-M58; 凌云光:LBAS-GE310-4M-M58",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G310-17C",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 17.2,
+        "color": "Color",
+        "mp": 31.36,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g310-17c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G310-17M",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 17.2,
+        "color": "Mono",
+        "mp": 31.36,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g310-17c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE310-3C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 3.9,
+        "color": "Color",
+        "mp": 31.36,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge310-3c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE310-3M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 3.9,
+        "color": "Mono",
+        "mp": 31.36,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge310-3c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE310-4C-M58",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 3.9,
+        "color": "Color",
+        "mp": 31.36,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge310-4c-m-m58/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE310-4M-M58",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 3.9,
+        "color": "Mono",
+        "mp": 31.36,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge310-4c-m-m58/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX430",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 9.0,
+    "res_w": 1624,
+    "res_h": 1240,
+    "res_text": "1624x1240",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0; 2.01",
+    "camera_count": 6,
+    "brands": "凌云光",
+    "series": "LBAS-GigE; LBAS-USB3",
+    "camera_models": "凌云光:LBAS-GE20-60C; 凌云光:LBAS-GE20-60M; 凌云光:LBAS-GE20S-60C; 凌云光:LBAS-GE20S-60M; 凌云光:LBAS-U320S-90C; 凌云光:LBAS-U320S-90M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE20-60C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.01,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge20-60m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE20-60M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.01,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge20-60m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE20S-60C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge20s-60c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE20S-60M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge20s-60c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U320S-90C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 2.01,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u320s-90c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U320S-90M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 2.01,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u320s-90c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0; 12.29",
+    "camera_count": 5,
+    "brands": "凌云光",
+    "series": "LBAS-CXP/CL; LBAS-GigE; LBAS-USB3",
+    "camera_models": "凌云光:LBAS-CL120-23M; 凌云光:LBAS-GE120-09C; 凌云光:LBAS-GE120-09M; 凌云光:LBAS-U3120-30C-01; 凌云光:LBAS-U3120-30M-01",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CL120-23M",
+        "series": "LBAS-CXP/CL",
+        "interface": "CL",
+        "fps": 23.4,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cl50-140c-m-2/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE120-09C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge120-09m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE120-09M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge120-09m-c/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U3120-30C-01",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 30.5,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u3120-30c-m-01/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U3120-30M-01",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 30.5,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u3120-30c-m-01/"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0521",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0; 5.04",
+    "camera_count": 4,
+    "brands": "凌云光",
+    "series": "LBAS-GigE",
+    "camera_models": "凌云光:LBAS-GE50E-23C; 凌云光:LBAS-GE50E-23M; 凌云光:LBAS-GE50R-24C; 凌云光:LBAS-GE50R-24M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE50E-23C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge50e-23c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE50E-23M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge50e-23c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE50R-24C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge50r-24c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE50R-24M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge50r-24c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX32103",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "46.6 mm",
+    "pixel_um": 3.2,
+    "res_w": 11276,
+    "res_h": 9200,
+    "res_text": "11276x9200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.03; 103.74",
+    "camera_count": 4,
+    "brands": "凌云光",
+    "series": "LB6000; LBAS-10GigE",
+    "camera_models": "凌云光:LB6000-10G103-11C; 凌云光:LB6000-10G103-11M; 凌云光:LBAS-10G1000-11C; 凌云光:LBAS-10G1000-11M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LB6000-10G103-11C",
+        "series": "LB6000",
+        "interface": "10GigE",
+        "fps": 11.0,
+        "color": "Color",
+        "mp": 1.03,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-10g103-11c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LB6000-10G103-11M",
+        "series": "LB6000",
+        "interface": "10GigE",
+        "fps": 11.0,
+        "color": "Mono",
+        "mp": 1.03,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-10g103-11c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G1000-11C",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 11.0,
+        "color": "Color",
+        "mp": 103.74,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g1000-11c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G1000-11M",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 11.0,
+        "color": "Mono",
+        "mp": 103.74,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g1000-11c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3412",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.4,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0; 12.58",
+    "camera_count": 4,
+    "brands": "凌云光",
+    "series": "LBAS-10GigE; LBAS-CXP/CL",
+    "camera_models": "凌云光:LBAS-10G120-92C; 凌云光:LBAS-10G120-92M; 凌云光:LBAS-10G120Z-65M; 凌云光:LBAS-CX120-95M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G120-92C",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 92.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g120-92c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G120-92M",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g120-92c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G120Z-65M",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 65.0,
+        "color": null,
+        "mp": 12.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g120z-65m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CX120-95M",
+        "series": "LBAS-CXP/CL",
+        "interface": "CXP",
+        "fps": 95.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cx120-95m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 4,
+    "brands": "凌云光",
+    "series": "LBAS-GigE; LBAS-USB3",
+    "camera_models": "凌云光:LBAS-GE23S-41C; 凌云光:LBAS-GE23S-41M; 凌云光:LBAS-U323-40C; 凌云光:LBAS-U323-40M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE23S-41C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge23s-41c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE23S-41M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge23s-41c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U323-40C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u323-40c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U323-40M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u323-40c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 4,
+    "brands": "凌云光",
+    "series": "LBAS-GigE; LBAS-USB3",
+    "camera_models": "凌云光:LBAS-GE50S-24C; 凌云光:LBAS-GE50S-24M; 凌云光:LBAS-U350S-60C; 凌云光:LBAS-U350S-60M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE50S-24C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 24.2,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge50s-24c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE50S-24M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 24.2,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge50s-24c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U350S-60C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u350s-60c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U350S-60M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u350s-60c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3249",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "22.4 mm",
+    "pixel_um": 3.2,
+    "res_w": 7008,
+    "res_h": 7000,
+    "res_text": "7008x7000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "50.0",
+    "camera_count": 2,
+    "brands": "凌云光",
+    "series": "LBAS-10GigE",
+    "camera_models": "凌云光:LBAS-10G500-15C-M58-01; 凌云光:LBAS-10G500-15M-M58-01",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G500-15C-M58-01",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 15.5,
+        "color": "Color",
+        "mp": 50.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g500-15c-m-m58-01/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G500-15M-M58-01",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 15.5,
+        "color": "Mono",
+        "mp": 50.0,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g500-15c-m-m58-01/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX4002",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 4.0,
+    "res_w": 2048,
+    "res_h": 1200,
+    "res_text": "2048x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.46",
+    "camera_count": 2,
+    "brands": "凌云光",
+    "series": "LBAS-GigE",
+    "camera_models": "凌云光:LBAS-GE20E-49C; 凌云光:LBAS-GE20E-49M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE20E-49C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 49.0,
+        "color": "Color",
+        "mp": 2.46,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge20e-49c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE20E-49M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 49.0,
+        "color": "Mono",
+        "mp": 2.46,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge20e-49c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "Gsprint4521",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "23.04 mm",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 4096,
+    "res_text": "5120x4096",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.97",
+    "camera_count": 2,
+    "brands": "凌云光",
+    "series": "LBAS-CXP/CL",
+    "camera_models": "凌云光:LBAS-CX210-222C; 凌云光:LBAS-CX210-222M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CX210-222C",
+        "series": "LBAS-CXP/CL",
+        "interface": "CXP",
+        "fps": 222.0,
+        "color": "Color",
+        "mp": 20.97,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cx210-222c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CX210-222M",
+        "series": "LBAS-CXP/CL",
+        "interface": "CXP",
+        "fps": 222.0,
+        "color": "Mono",
+        "mp": 20.97,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cx210-222c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.2",
+    "camera_count": 2,
+    "brands": "凌云光",
+    "series": "LBAS-GigE",
+    "camera_models": "凌云光:LBAS-GE32S-38C; 凌云光:LBAS-GE32S-38M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE32S-38C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge32s-38c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE32S-38M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge32s-38c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.56",
+    "camera_count": 2,
+    "brands": "凌云光",
+    "series": "LBAS-USB3",
+    "camera_models": "凌云光:LBAS-U316S-249C; 凌云光:LBAS-U316S-249M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U316S-249C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 249.1,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u316s-249c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U316S-249M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 249.1,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u316s-249c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX287",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 6.9,
+    "res_w": 720,
+    "res_h": 540,
+    "res_text": "720x540",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.39",
+    "camera_count": 2,
+    "brands": "凌云光",
+    "series": "LBAS-USB3",
+    "camera_models": "凌云光:LBAS-U304S-526C; 凌云光:LBAS-U304S-526M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U304S-526C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 526.5,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u304s-526c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U304S-526M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 526.5,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u304s-526c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX296",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.56",
+    "camera_count": 2,
+    "brands": "凌云光",
+    "series": "LBAS-GigE",
+    "camera_models": "凌云光:LBAS-GE16S-65C; 凌云光:LBAS-GE16S-65M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE16S-65C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 65.2,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge16s-65c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE16S-65M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 65.2,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge16s-65c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX297",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 69.0,
+    "res_w": 720,
+    "res_h": 540,
+    "res_text": "720x540",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.4",
+    "camera_count": 2,
+    "brands": "凌云光",
+    "series": "LBAS-GigE",
+    "camera_models": "凌云光:LBAS-GE04S-125C; 凌云光:LBAS-GE04S-125M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE04S-125C",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 125.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge04s-125c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-GE04S-125M",
+        "series": "LBAS-GigE",
+        "interface": "GigE",
+        "fps": 125.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-ge04s-125c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX421",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.5,
+    "res_w": 1936,
+    "res_h": 1464,
+    "res_text": "1936x1464",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.83",
+    "camera_count": 2,
+    "brands": "凌云光",
+    "series": "LBAS-USB3",
+    "camera_models": "凌云光:LBAS-U328S-132C; 凌云光:LBAS-U328S-132M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U328S-132C",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 132.2,
+        "color": "Color",
+        "mp": 2.83,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u328s-132c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-U328S-132M",
+        "series": "LBAS-USB3",
+        "interface": "USB3",
+        "fps": 132.2,
+        "color": "Mono",
+        "mp": 2.83,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-u328s-132c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX461",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "55 mm",
+    "pixel_um": 3.76,
+    "res_w": 11648,
+    "res_h": 8740,
+    "res_text": "11648x8740",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "101.8",
+    "camera_count": 2,
+    "brands": "凌云光",
+    "series": "LB6000",
+    "camera_models": "凌云光:LB6000-CL100-8C; 凌云光:LB6000-CL100-8M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LB6000-CL100-8C",
+        "series": "LB6000",
+        "interface": "CL",
+        "fps": 8.1,
+        "color": "Color",
+        "mp": 101.8,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-cl100-8c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LB6000-CL100-8M",
+        "series": "LB6000",
+        "interface": "CL",
+        "fps": 8.1,
+        "color": "Mono",
+        "mp": 101.8,
+        "url": "https://www.lusterinc.com/area-scan-camera/lb6000-cl100-8c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2\"",
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 4600,
+    "res_text": "5328x4600",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.51",
+    "camera_count": 2,
+    "brands": "凌云光",
+    "series": "LBAS-10GigE",
+    "camera_models": "凌云光:LBAS-10G240-35C; 凌云光:LBAS-10G240-35M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G240-35C",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 35.1,
+        "color": "Color",
+        "mp": 24.51,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g240-35c-m/"
+      },
+      {
+        "brand": "凌云光",
+        "model": "LBAS-10G240-35M",
+        "series": "LBAS-10GigE",
+        "interface": "10GigE",
+        "fps": 35.1,
+        "color": "Mono",
+        "mp": 24.51,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-10g240-35c-m/"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV12000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "22.5 mm",
+    "pixel_um": 5.5,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "12.58",
+    "camera_count": 1,
+    "brands": "凌云光",
+    "series": "LBAS-CXP/CL",
+    "camera_models": "凌云光:LBAS-CX120-188M",
+    "sources": "lusterinc.com WP API (area-scan-camera)",
+    "cameras": [
+      {
+        "brand": "凌云光",
+        "model": "LBAS-CX120-188M",
+        "series": "LBAS-CXP/CL",
+        "interface": "CXP",
+        "fps": 188.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.lusterinc.com/area-scan-camera/lbas-cx120-188m/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,3239 @@
+[
+  {
+    "sensor": "CMV2000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "2/3\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 1088,
+    "res_text": "2048x1088",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 18,
+    "brands": "Baumer",
+    "series": "HXC; HXG; LXC; LXG; MXGC; VLG",
+    "camera_models": "Baumer:HXC20; Baumer:HXC20C; Baumer:HXG20; Baumer:HXG20C; Baumer:LXC-20C; Baumer:LXC-20M; Baumer:LXG-20C; Baumer:LXG-20C.JP; Baumer:LXG-20C.P; Baumer:LXG-20M; Baumer:LXG-20M.3D; Baumer:LXG-20M.JP; Baumer:LXG-20M.PS; Baumer:MXGC20; Baumer:MXGC20C; Baumer:VLG-22C; Baumer:VLG-22C.I; Baumer:VLG-22M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "HXC20",
+        "series": "HXC",
+        "interface": "CL",
+        "fps": 337.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "HXC20C",
+        "series": "HXC",
+        "interface": "CL",
+        "fps": 337.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "HXG20",
+        "series": "HXG",
+        "interface": "2GigE",
+        "fps": 105.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "HXG20C",
+        "series": "HXG",
+        "interface": "2GigE",
+        "fps": 105.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXC-20C",
+        "series": "LXC",
+        "interface": "CL",
+        "fps": 337.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXC-20M",
+        "series": "LXC",
+        "interface": "CL",
+        "fps": 337.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-20C",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 111.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-20C.JP",
+        "series": "LXG",
+        "interface": "GigE",
+        "fps": 140.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-20C.P",
+        "series": "LXG",
+        "interface": "GigE",
+        "fps": 140.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-20M",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 111.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-20M.3D",
+        "series": "LXG",
+        "interface": "GigE",
+        "fps": 338.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-20M.JP",
+        "series": "LXG",
+        "interface": "GigE",
+        "fps": 140.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-20M.PS",
+        "series": "LXG",
+        "interface": "GigE",
+        "fps": 338.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "MXGC20",
+        "series": "MXGC",
+        "interface": "GigE",
+        "fps": 55.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "MXGC20C",
+        "series": "MXGC",
+        "interface": "GigE",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-22C",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-22C.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-22M",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 55.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "4.1",
+    "camera_count": 16,
+    "brands": "Baumer",
+    "series": "HXC; HXG; LXC; LXG; MXGC; VLG",
+    "camera_models": "Baumer:HXC40; Baumer:HXC40C; Baumer:HXG40; Baumer:HXG40C; Baumer:LXC-40C; Baumer:LXC-40M; Baumer:LXG-40C; Baumer:LXG-40M; Baumer:LXG-40M.JP; Baumer:LXG-40M.P; Baumer:MXGC40; Baumer:MXGC40C; Baumer:VLG-40C; Baumer:VLG-40C.I; Baumer:VLG-40M; Baumer:VLG-40M.I",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "HXC40",
+        "series": "HXC",
+        "interface": "CL",
+        "fps": 180.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "HXC40C",
+        "series": "HXC",
+        "interface": "CL",
+        "fps": 180.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "HXG40",
+        "series": "HXG",
+        "interface": "2GigE",
+        "fps": 56.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "HXG40C",
+        "series": "HXG",
+        "interface": "2GigE",
+        "fps": 56.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXC-40C",
+        "series": "LXC",
+        "interface": "CL",
+        "fps": 180.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXC-40M",
+        "series": "LXC",
+        "interface": "CL",
+        "fps": 180.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-40C",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 59.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-40M",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 59.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-40M.JP",
+        "series": "LXG",
+        "interface": "GigE",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-40M.P",
+        "series": "LXG",
+        "interface": "GigE",
+        "fps": 74.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "MXGC40",
+        "series": "MXGC",
+        "interface": "GigE",
+        "fps": 29.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "MXGC40C",
+        "series": "MXGC",
+        "interface": "GigE",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-40C",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-40C.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-40M",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 29.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-40M.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 29.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 12,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU",
+    "camera_models": "Baumer:VCXG-51C; Baumer:VCXG-51C.I; Baumer:VCXG-51C.I.PTP; Baumer:VCXG-51C.I.XT; Baumer:VCXG-51C.PTP; Baumer:VCXG-51M; Baumer:VCXG-51M.I; Baumer:VCXG-51M.I.PTP; Baumer:VCXG-51M.I.XT; Baumer:VCXG-51M.PTP; Baumer:VCXU-51C; Baumer:VCXU-51M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-51C",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-51C.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-51C.I.PTP",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-51C.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-51C.PTP",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-51M",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-51M.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-51M.I.PTP",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-51M.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-51M.PTP",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-51C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-51M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 35.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.2",
+    "camera_count": 12,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU",
+    "camera_models": "Baumer:VCXG-32C; Baumer:VCXG-32C.I; Baumer:VCXG-32C.I.PTP; Baumer:VCXG-32C.I.XT; Baumer:VCXG-32C.PTP; Baumer:VCXG-32M; Baumer:VCXG-32M.I; Baumer:VCXG-32M.I.PTP; Baumer:VCXG-32M.I.XT; Baumer:VCXG-32M.PTP; Baumer:VCXU-32C; Baumer:VCXU-32M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-32C",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-32C.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-32C.I.PTP",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-32C.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-32C.PTP",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-32M",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-32M.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-32M.I.PTP",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-32M.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-32M.PTP",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-32C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-32M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON1300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 10,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU; VEXG",
+    "camera_models": "Baumer:VCXG-13C; Baumer:VCXG-13C.I; Baumer:VCXG-13C.I.XT; Baumer:VCXG-13M; Baumer:VCXG-13M.I; Baumer:VCXG-13M.I.XT; Baumer:VCXU-13C; Baumer:VCXU-13M; Baumer:VEXG-13C; Baumer:VEXG-13M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-13C",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 94.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-13C.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 94.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-13C.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 94.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-13M",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 94.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-13M.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 94.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-13M.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 94.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-13C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 222.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-13M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 222.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VEXG-13C",
+        "series": "VEXG",
+        "interface": "GigE",
+        "fps": 61.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VEXG-13M",
+        "series": "VEXG",
+        "interface": "GigE",
+        "fps": 61.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON2000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.8,
+    "res_w": 1984,
+    "res_h": 1264,
+    "res_text": "1984x1264",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 10,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU; VEXG",
+    "camera_models": "Baumer:VCXG-25C; Baumer:VCXG-25C.I; Baumer:VCXG-25C.I.XT; Baumer:VCXG-25M; Baumer:VCXG-25M.I; Baumer:VCXG-25M.I.XT; Baumer:VCXU-25C; Baumer:VCXU-25M; Baumer:VEXG-25C; Baumer:VEXG-25M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-25C",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-25C.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-25C.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-25M",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-25M.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-25M.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-25C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 167.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-25M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 167.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VEXG-25C",
+        "series": "VEXG",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VEXG-25M",
+        "series": "VEXG",
+        "interface": "GigE",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "CMV12000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "APS-LIKE",
+    "pixel_um": 5.5,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 9,
+    "brands": "Baumer",
+    "series": "LXC; LXG; VQHT",
+    "camera_models": "Baumer:LXC-120C; Baumer:LXC-120M; Baumer:LXG-120C; Baumer:LXG-120M; Baumer:LXG-120M.3D; Baumer:LXG-120M.P; Baumer:LXG-120M.PS; Baumer:VQHT-120C.HS; Baumer:VQHT-120M.HS",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "LXC-120C",
+        "series": "LXC",
+        "interface": "CL",
+        "fps": 63.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXC-120M",
+        "series": "LXC",
+        "interface": "CL",
+        "fps": 63.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-120C",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-120M",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-120M.3D",
+        "series": "LXG",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-120M.P",
+        "series": "LXG",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-120M.PS",
+        "series": "LXG",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VQHT-120C.HS",
+        "series": "VQHT",
+        "interface": "10GigE",
+        "fps": 335.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VQHT-120M.HS",
+        "series": "VQHT",
+        "interface": "10GigE",
+        "fps": 335.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "ICX618",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/4\"",
+    "pixel_um": 5.6,
+    "res_w": 656,
+    "res_h": 492,
+    "res_text": "656x492",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.3",
+    "camera_count": 8,
+    "brands": "Baumer",
+    "series": "MXG; TXG; VLG",
+    "camera_models": "Baumer:MXG02; Baumer:MXG02C; Baumer:TXG02; Baumer:TXG02C; Baumer:VLG-02C; Baumer:VLG-02C.I; Baumer:VLG-02M; Baumer:VLG-02M.I",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "MXG02",
+        "series": "MXG",
+        "interface": "GigE",
+        "fps": 160.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "MXG02C",
+        "series": "MXG",
+        "interface": "GigE",
+        "fps": 160.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "TXG02",
+        "series": "TXG",
+        "interface": "2GigE",
+        "fps": 140.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "TXG02C",
+        "series": "TXG",
+        "interface": "2GigE",
+        "fps": 140.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-02C",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 160.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-02C.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 160.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-02M",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 160.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-02M.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 160.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1936,
+    "res_h": 1216,
+    "res_text": "1936x1216",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 8,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU; VLG",
+    "camera_models": "Baumer:VCXG-23C; Baumer:VCXG-23M; Baumer:VCXU-23C; Baumer:VCXU-23M; Baumer:VLG-23C; Baumer:VLG-23C.I; Baumer:VLG-23M; Baumer:VLG-23M.I",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-23C",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-23M",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-23C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 166.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-23M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 166.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-23C",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-23C.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-23M",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-23M.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 53.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 5.86,
+    "res_w": 1936,
+    "res_h": 1216,
+    "res_text": "1936x1216",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 8,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU; VEXU; VLG",
+    "camera_models": "Baumer:VCXG-24C; Baumer:VCXG-24M; Baumer:VCXU-24C; Baumer:VCXU-24M; Baumer:VEXU-24C; Baumer:VEXU-24M; Baumer:VLG-24C; Baumer:VLG-24M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-24C",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-24M",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-24C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 38.5,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-24M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 38.5,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VEXU-24C",
+        "series": "VEXU",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VEXU-24M",
+        "series": "VEXU",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-24C",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-24M",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.6",
+    "camera_count": 8,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU",
+    "camera_models": "Baumer:VCXG-15C; Baumer:VCXG-15C.I; Baumer:VCXG-15C.I.XT; Baumer:VCXG-15M; Baumer:VCXG-15M.I; Baumer:VCXG-15M.I.XT; Baumer:VCXU-15C; Baumer:VCXU-15M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-15C",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-15C.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-15C.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-15M",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-15M.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-15M.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 79.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-15C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 224.0,
+        "color": "Color",
+        "mp": 1.6,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-15M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 224.0,
+        "color": "Mono",
+        "mp": 1.6,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 8,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU",
+    "camera_models": "Baumer:VCXG-124C; Baumer:VCXG-124C.I; Baumer:VCXG-124C.I.XT; Baumer:VCXG-124M; Baumer:VCXG-124M.I; Baumer:VCXG-124M.I.XT; Baumer:VCXU-124C; Baumer:VCXU-124M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-124C",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-124C.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-124C.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-124M",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-124M.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-124M.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-124C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-124M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 29.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON5000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1\"",
+    "pixel_um": 4.8,
+    "res_w": 2592,
+    "res_h": 2048,
+    "res_text": "2592x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.1",
+    "camera_count": 8,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU",
+    "camera_models": "Baumer:VCXG-53C; Baumer:VCXG-53C.I; Baumer:VCXG-53C.I.XT; Baumer:VCXG-53M; Baumer:VCXG-53M.I; Baumer:VCXG-53M.I.XT; Baumer:VCXU-53C; Baumer:VCXU-53M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-53C",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-53C.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-53C.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-53M",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-53M.I",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-53M.I.XT",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-53C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 73.0,
+        "color": "Color",
+        "mp": 5.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-53M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 73.0,
+        "color": "Mono",
+        "mp": 5.1,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000 V3",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "4.1",
+    "camera_count": 6,
+    "brands": "Baumer",
+    "series": "MXGC; VLG",
+    "camera_models": "Baumer:MXGC40.2; Baumer:MXGC40.2C; Baumer:VLG-40C.2; Baumer:VLG-40C.2.I; Baumer:VLG-40M.2; Baumer:VLG-40M.2.I",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "MXGC40.2",
+        "series": "MXGC",
+        "interface": "GigE",
+        "fps": 29.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "MXGC40.2C",
+        "series": "MXGC",
+        "interface": "GigE",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-40C.2",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-40C.2.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-40M.2",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 29.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-40M.2.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 29.0,
+        "color": "Mono",
+        "mp": 4.1,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "ICX274",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 4.4,
+    "res_w": 1624,
+    "res_h": 1234,
+    "res_text": "1624x1234",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 6,
+    "brands": "Baumer",
+    "series": "MXG; VLG",
+    "camera_models": "Baumer:MXG20; Baumer:MXG20C; Baumer:VLG-20C; Baumer:VLG-20C.I; Baumer:VLG-20M; Baumer:VLG-20M.I",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "MXG20",
+        "series": "MXG",
+        "interface": "GigE",
+        "fps": 27.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "MXG20C",
+        "series": "MXG",
+        "interface": "GigE",
+        "fps": 27.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-20C",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 27.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-20C.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 27.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-20M",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 27.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-20M.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 27.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "ICX445",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3\"",
+    "pixel_um": 3.75,
+    "res_w": 1292,
+    "res_h": 964,
+    "res_text": "1292x964",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 6,
+    "brands": "Baumer",
+    "series": "MXG; VLG",
+    "camera_models": "Baumer:MXG12; Baumer:MXG12C; Baumer:VLG-12C; Baumer:VLG-12C.I; Baumer:VLG-12M; Baumer:VLG-12M.I",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "MXG12",
+        "series": "MXG",
+        "interface": "GigE",
+        "fps": 42.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "MXG12C",
+        "series": "MXG",
+        "interface": "GigE",
+        "fps": 42.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-12C",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 42.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-12C.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 42.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-12M",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 42.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-12M.I",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 42.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 6,
+    "brands": "Baumer",
+    "series": "VCXU; VLXT",
+    "camera_models": "Baumer:VCXU-50C; Baumer:VCXU-50M; Baumer:VLXT-50C.FO; Baumer:VLXT-50C.I; Baumer:VLXT-50M.FO; Baumer:VLXT-50M.I",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXU-50C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-50M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLXT-50C.FO",
+        "series": "VLXT",
+        "interface": "10GigE-Fiber",
+        "fps": 163.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLXT-50C.I",
+        "series": "VLXT",
+        "interface": "10GigE",
+        "fps": 163.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLXT-50M.FO",
+        "series": "VLXT",
+        "interface": "10GigE-Fiber",
+        "fps": 163.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLXT-50M.I",
+        "series": "VLXT",
+        "interface": "10GigE",
+        "fps": 163.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/4\"",
+    "pixel_um": 4.8,
+    "res_w": 672,
+    "res_h": 512,
+    "res_text": "672x512",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.3",
+    "camera_count": 6,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU; VEXG",
+    "camera_models": "Baumer:VCXG-02C; Baumer:VCXG-02M; Baumer:VCXU-02C; Baumer:VCXU-02M; Baumer:VEXG-02C; Baumer:VEXG-02M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-02C",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 403.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-02M",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 403.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-02C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 891.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-02M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 891.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VEXG-02C",
+        "series": "VEXG",
+        "interface": "GigE",
+        "fps": 217.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VEXG-02M",
+        "series": "VEXG",
+        "interface": "GigE",
+        "fps": 217.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "CMV20000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "41mm",
+    "pixel_um": 6.4,
+    "res_w": 5120,
+    "res_h": 3840,
+    "res_text": "5120x3840",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.0",
+    "camera_count": 5,
+    "brands": "Baumer",
+    "series": "LXC; LXG",
+    "camera_models": "Baumer:LXC-200C; Baumer:LXC-200M; Baumer:LXG-200C; Baumer:LXG-200M; Baumer:LXG-200M.P",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "LXC-200C",
+        "series": "LXC",
+        "interface": "CL",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXC-200M",
+        "series": "LXC",
+        "interface": "CL",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-200C",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-200M",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-200M.P",
+        "series": "LXG",
+        "interface": "GigE",
+        "fps": 16.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8\"",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.2",
+    "camera_count": 5,
+    "brands": "Baumer",
+    "series": "VCXU; VLXT",
+    "camera_models": "Baumer:VCXU-31C; Baumer:VCXU-31M; Baumer:VLXT-31C.I; Baumer:VLXT-31M.FO; Baumer:VLXT-31M.I",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXU-31C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-31M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLXT-31C.I",
+        "series": "VLXT",
+        "interface": "10GigE",
+        "fps": 215.0,
+        "color": "Color",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLXT-31M.FO",
+        "series": "VLXT",
+        "interface": "10GigE-Fiber",
+        "fps": 217.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLXT-31M.I",
+        "series": "VLXT",
+        "interface": "10GigE",
+        "fps": 215.0,
+        "color": "Mono",
+        "mp": 3.2,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4112,
+    "res_h": 3008,
+    "res_text": "4112x3008",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 5,
+    "brands": "Baumer",
+    "series": "VCXU; VLXT",
+    "camera_models": "Baumer:VCXU-123C; Baumer:VCXU-123M; Baumer:VLXT-123C.I; Baumer:VLXT-123M.FO; Baumer:VLXT-123M.I",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXU-123C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-123M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 29.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLXT-123C.I",
+        "series": "VLXT",
+        "interface": "10GigE",
+        "fps": 69.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLXT-123M.FO",
+        "series": "VLXT",
+        "interface": "10GigE-Fiber",
+        "fps": 69.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLXT-123M.I",
+        "series": "VLXT",
+        "interface": "10GigE",
+        "fps": 69.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON-25K",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "35mm",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "25.0",
+    "camera_count": 5,
+    "brands": "Baumer",
+    "series": "LXC; LXG",
+    "camera_models": "Baumer:LXC-250C; Baumer:LXC-250M; Baumer:LXG-250C; Baumer:LXG-250M; Baumer:LXG-250M.JP",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "LXC-250C",
+        "series": "LXC",
+        "interface": "CL",
+        "fps": 32.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXC-250M",
+        "series": "LXC",
+        "interface": "CL",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-250C",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-250M",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-250M.JP",
+        "series": "LXG",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "CMV300",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1/3\"",
+    "pixel_um": 5.5,
+    "res_w": 644,
+    "res_h": 484,
+    "res_text": "644x484",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.3",
+    "camera_count": 4,
+    "brands": "Baumer",
+    "series": "MXGC; VLG",
+    "camera_models": "Baumer:MXGC03; Baumer:MXGC03C; Baumer:VLG-03C; Baumer:VLG-03M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "MXGC03",
+        "series": "MXGC",
+        "interface": "GigE",
+        "fps": 376.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "MXGC03C",
+        "series": "MXGC",
+        "interface": "GigE",
+        "fps": 376.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-03C",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 376.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLG-03M",
+        "series": "VLG",
+        "interface": "GigE",
+        "fps": 376.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "CMV50000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "35mm",
+    "pixel_um": 4.6,
+    "res_w": 7920,
+    "res_h": 6004,
+    "res_text": "7920x6004",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "50.0",
+    "camera_count": 4,
+    "brands": "Baumer",
+    "series": "LXC; LXG",
+    "camera_models": "Baumer:LXC-500C; Baumer:LXC-500M; Baumer:LXG-500C; Baumer:LXG-500M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "LXC-500C",
+        "series": "LXC",
+        "interface": "CL",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 50.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXC-500M",
+        "series": "LXC",
+        "interface": "CL",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 50.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-500C",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 5.0,
+        "color": "Color",
+        "mp": 50.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-500M",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 5.0,
+        "color": "Mono",
+        "mp": 50.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2\"",
+    "pixel_um": 2.4,
+    "res_w": 3088,
+    "res_h": 2064,
+    "res_text": "3088x2064",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.3",
+    "camera_count": 4,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU",
+    "camera_models": "Baumer:VCXG-65C.R; Baumer:VCXG-65M.R; Baumer:VCXU-65C.R; Baumer:VCXU-65M.R",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-65C.R",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-65M.R",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-65C.R",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Color",
+        "mp": 6.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-65M.R",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 47.0,
+        "color": "Mono",
+        "mp": 6.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.0",
+    "camera_count": 4,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU",
+    "camera_models": "Baumer:VCXG-201C.R; Baumer:VCXG-201M.R; Baumer:VCXU-201C.R; Baumer:VCXU-201M.R",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-201C.R",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-201M.R",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-201C.R",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-201M.R",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7\"",
+    "pixel_um": 1.85,
+    "res_w": 4024,
+    "res_h": 3036,
+    "res_text": "4024x3036",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 4,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU",
+    "camera_models": "Baumer:VCXG-125C.R; Baumer:VCXG-125M.R; Baumer:VCXU-125C.R; Baumer:VCXU-125M.R",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-125C.R",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-125M.R",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-125C.R",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-125M.R",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 29.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX255",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.45,
+    "res_w": 4112,
+    "res_h": 2176,
+    "res_text": "4112x2176",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.9",
+    "camera_count": 4,
+    "brands": "Baumer",
+    "series": "VCXU; VLXT",
+    "camera_models": "Baumer:VCXU-90C; Baumer:VCXU-90M; Baumer:VLXT-90C.I; Baumer:VLXT-90M.I",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXU-90C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 42.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-90M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 42.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLXT-90C.I",
+        "series": "VLXT",
+        "interface": "10GigE",
+        "fps": 95.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VLXT-90M.I",
+        "series": "VLXT",
+        "interface": "10GigE",
+        "fps": 95.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1\"",
+    "pixel_um": 3.45,
+    "res_w": 4112,
+    "res_h": 2176,
+    "res_text": "4112x2176",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.9",
+    "camera_count": 4,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU",
+    "camera_models": "Baumer:VCXG-91C; Baumer:VCXG-91M; Baumer:VCXU-91C; Baumer:VCXU-91M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-91C",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-91M",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-91C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 39.0,
+        "color": "Color",
+        "mp": 8.9,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-91M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 39.0,
+        "color": "Mono",
+        "mp": 8.9,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX287",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9\"",
+    "pixel_um": 6.9,
+    "res_w": 728,
+    "res_h": 544,
+    "res_text": "728x544",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.4",
+    "camera_count": 4,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU",
+    "camera_models": "Baumer:VCXG-04C; Baumer:VCXG-04M; Baumer:VCXU-04C; Baumer:VCXU-04M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-04C",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 318.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-04M",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 318.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-04C",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 430.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-04M",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 430.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX290",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 2.9,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 4,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU",
+    "camera_models": "Baumer:VCXG-22C.R; Baumer:VCXG-22M.R; Baumer:VCXU-22C.R; Baumer:VCXU-22M.R",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-22C.R",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 58.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXG-22M.R",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 58.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-22C.R",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 138.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-22M.R",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 138.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "CMV2000 NIR",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "2/3\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 1088,
+    "res_text": "2048x1088",
+    "shutter_variants": "Global",
+    "color_variants": "NIR",
+    "mp_variants": "2.0",
+    "camera_count": 3,
+    "brands": "Baumer",
+    "series": "HXC; HXG; LXG",
+    "camera_models": "Baumer:HXC20NIR; Baumer:HXG20NIR; Baumer:LXG-20NIR",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "HXC20NIR",
+        "series": "HXC",
+        "interface": "CL",
+        "fps": 337.0,
+        "color": "NIR",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "HXG20NIR",
+        "series": "HXG",
+        "interface": "2GigE",
+        "fps": 105.0,
+        "color": "NIR",
+        "mp": 2.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-20NIR",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 111.0,
+        "color": "NIR",
+        "mp": 2.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000 NIR",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "NIR",
+    "mp_variants": "4.0",
+    "camera_count": 3,
+    "brands": "Baumer",
+    "series": "HXC; HXG; LXG",
+    "camera_models": "Baumer:HXC40NIR; Baumer:HXG40NIR; Baumer:LXG-40NIR",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "HXC40NIR",
+        "series": "HXC",
+        "interface": "CL",
+        "fps": 180.0,
+        "color": "NIR",
+        "mp": 4.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "HXG40NIR",
+        "series": "HXG",
+        "interface": "2GigE",
+        "fps": 56.0,
+        "color": "NIR",
+        "mp": 4.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-40NIR",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 59.0,
+        "color": "NIR",
+        "mp": 4.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "CMV8000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "4/3\"",
+    "pixel_um": 5.5,
+    "res_w": 3360,
+    "res_h": 2496,
+    "res_text": "3360x2496",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.0",
+    "camera_count": 2,
+    "brands": "Baumer",
+    "series": "LXG",
+    "camera_models": "Baumer:LXG-80C; Baumer:LXG-80M",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "LXG-80C",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 29.0,
+        "color": "Color",
+        "mp": 8.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "LXG-80M",
+        "series": "LXG",
+        "interface": "2GigE",
+        "fps": 29.0,
+        "color": "Mono",
+        "mp": 8.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "ICX424",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/3\"",
+    "pixel_um": 7.4,
+    "res_w": 656,
+    "res_h": 494,
+    "res_text": "656x494",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.3",
+    "camera_count": 2,
+    "brands": "Baumer",
+    "series": "TXG",
+    "camera_models": "Baumer:TXG03; Baumer:TXG03C",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "TXG03",
+        "series": "TXG",
+        "interface": "2GigE",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 0.3,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "TXG03C",
+        "series": "TXG",
+        "interface": "2GigE",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 0.3,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250MZR",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Polarization",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "Baumer",
+    "series": "VCXG; VCXU",
+    "camera_models": "Baumer:VCXG-50MP; Baumer:VCXU-50MP",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VCXG-50MP",
+        "series": "VCXG",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VCXU-50MP",
+        "series": "VCXU",
+        "interface": "USB3",
+        "fps": 73.0,
+        "color": "Polarization",
+        "mp": 5.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "MT9J003",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.3\"",
+    "pixel_um": 1.67,
+    "res_w": 3840,
+    "res_h": 2748,
+    "res_text": "3840x2748",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "10.6",
+    "camera_count": 2,
+    "brands": "Baumer",
+    "series": "VEXG",
+    "camera_models": "Baumer:VEXG-100C.R; Baumer:VEXG-100M.R",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VEXG-100C.R",
+        "series": "VEXG",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": "Color",
+        "mp": 10.6,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VEXG-100M.R",
+        "series": "VEXG",
+        "interface": "GigE",
+        "fps": 7.0,
+        "color": "Mono",
+        "mp": 10.6,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "MT9P031",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5\"",
+    "pixel_um": 2.2,
+    "res_w": 2588,
+    "res_h": 1940,
+    "res_text": "2588x1940",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "Baumer",
+    "series": "VEXG",
+    "camera_models": "Baumer:VEXG-52C.R; Baumer:VEXG-52M.R",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "VEXG-52C.R",
+        "series": "VEXG",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": null
+      },
+      {
+        "brand": "Baumer",
+        "model": "VEXG-52M.R",
+        "series": "VEXG",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "ICX694",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 4.54,
+    "res_w": 2750,
+    "res_h": 2200,
+    "res_text": "2750x2200",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "6.0",
+    "camera_count": 1,
+    "brands": "Baumer",
+    "series": "PXU",
+    "camera_models": "Baumer:PXU-60M.Q",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "PXU-60M.Q",
+        "series": "PXU",
+        "interface": "USB3",
+        "fps": 25.0,
+        "color": "Mono",
+        "mp": 6.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "ICX834",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 3.1,
+    "res_w": 4240,
+    "res_h": 2824,
+    "res_text": "4240x2824",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "12.0",
+    "camera_count": 1,
+    "brands": "Baumer",
+    "series": "PXU",
+    "camera_models": "Baumer:PXU-120M.Q",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "PXU-120M.Q",
+        "series": "PXU",
+        "interface": "USB3",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-01050",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "1/2\"",
+    "pixel_um": 5.5,
+    "res_w": 1024,
+    "res_h": 1024,
+    "res_text": "1024x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "1.0",
+    "camera_count": 1,
+    "brands": "Baumer",
+    "series": "SXG",
+    "camera_models": "Baumer:SXG10",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "SXG10",
+        "series": "SXG",
+        "interface": "2GigE",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 1.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-02050",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "2/3\"",
+    "pixel_um": 5.5,
+    "res_w": 1600,
+    "res_h": 1200,
+    "res_text": "1600x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "2.0",
+    "camera_count": 1,
+    "brands": "Baumer",
+    "series": "SXG",
+    "camera_models": "Baumer:SXG20",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "SXG20",
+        "series": "SXG",
+        "interface": "2GigE",
+        "fps": 68.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": null
+      }
+    ]
+  },
+  {
+    "sensor": "KAI-08050",
+    "chip_vendor_guess": "onsemi/KAI",
+    "optical_format": "4/3\"",
+    "pixel_um": 5.5,
+    "res_w": 3296,
+    "res_h": 2472,
+    "res_text": "3296x2472",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "8.0",
+    "camera_count": 1,
+    "brands": "Baumer",
+    "series": "SXG",
+    "camera_models": "Baumer:SXG80",
+    "sources": "面阵对比分析表0531.xlsx#总表",
+    "cameras": [
+      {
+        "brand": "Baumer",
+        "model": "SXG80",
+        "series": "SXG",
+        "interface": "2GigE",
+        "fps": 16.0,
+        "color": "Mono",
+        "mp": 8.0,
+        "url": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,1002 @@
+[
+  {
+    "sensor": "AR0135CS",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": 3.75,
+    "res_w": 1290,
+    "res_h": 960,
+    "res_text": "1290x960",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.2",
+    "camera_count": 6,
+    "brands": "凯视佳",
+    "series": "MG; MU3C; MUC",
+    "camera_models": "凯视佳:MGC120C; 凯视佳:MGC120M; 凯视佳:MU3C120C; 凯视佳:MU3C120M; 凯视佳:MUC120C; 凯视佳:MUC120M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MGC120C",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.2,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MGC120M",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.2,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3C120C",
+        "series": "MU3C",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.2,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3C120M",
+        "series": "MU3C",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.2,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MUC120C",
+        "series": "MUC",
+        "interface": "USB2",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 1.2,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MUC120M",
+        "series": "MUC",
+        "interface": "USB2",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 1.2,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9P031",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5",
+    "pixel_um": 2.2,
+    "res_w": 2588,
+    "res_h": 1940,
+    "res_text": "2588x1940",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 6,
+    "brands": "凯视佳",
+    "series": "MG; MU3C; MUC",
+    "camera_models": "凯视佳:MGC500C; 凯视佳:MGC500M; 凯视佳:MU3C500C; 凯视佳:MU3C500M; 凯视佳:MUC500C; 凯视佳:MUC500M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MGC500C",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MGC500M",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3C500C",
+        "series": "MU3C",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3C500M",
+        "series": "MU3C",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MUC500C",
+        "series": "MUC",
+        "interface": "USB2",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MUC500M",
+        "series": "MUC",
+        "interface": "USB2",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C560",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8",
+    "pixel_um": 5.3,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 4,
+    "brands": "凯视佳",
+    "series": "MG; MU3E",
+    "camera_models": "凯视佳:MGE130C; 凯视佳:MGEE30M; 凯视佳:MU3E130C; 凯视佳:MU3E130M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MGE130C",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MGEE30M",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3E130C",
+        "series": "MU3E",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3E130M",
+        "series": "MU3E",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "EV76C570",
+    "chip_vendor_guess": "Teledyne e2v",
+    "optical_format": "1/1.8",
+    "pixel_um": 4.5,
+    "res_w": 1600,
+    "res_h": 1200,
+    "res_text": "1600x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 4,
+    "brands": "凯视佳",
+    "series": "MG; MU3E",
+    "camera_models": "凯视佳:MGE200C; 凯视佳:MGE200M; 凯视佳:MU3E200C; 凯视佳:MU3E200M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MGE200C",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MGE200M",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3E200C",
+        "series": "MU3E",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3E200M",
+        "series": "MU3E",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2",
+    "pixel_um": 5.86,
+    "res_w": 1936,
+    "res_h": 1216,
+    "res_text": "1936x1216",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 4,
+    "brands": "凯视佳",
+    "series": "MU3HS; MU3S",
+    "camera_models": "凯视佳:MU3HS230C; 凯视佳:MU3HS230M; 凯视佳:MU3S230C; 凯视佳:MU3S230M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MU3HS230C",
+        "series": "MU3HS",
+        "interface": "USB3",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3HS230M",
+        "series": "MU3HS",
+        "interface": "USB3",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3S230C",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 80.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3S230M",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 80.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2",
+    "pixel_um": 2.4,
+    "res_w": 3088,
+    "res_h": 2064,
+    "res_text": "3088x2064",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.0",
+    "camera_count": 4,
+    "brands": "凯视佳",
+    "series": "MG; MU3S",
+    "camera_models": "凯视佳:MGS640C; 凯视佳:MGS640M; 凯视佳:MU3S640C; 凯视佳:MU3S641M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MGS640C",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Color",
+        "mp": 6.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MGS640M",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 15.0,
+        "color": "Mono",
+        "mp": 6.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3S640C",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 6.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3S641M",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 6.0,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "ISG1307",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1/2\"",
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 4,
+    "brands": "凯视佳",
+    "series": "MG; MU3I",
+    "camera_models": "凯视佳:MGI130C; 凯视佳:MGI130M; 凯视佳:MU3I130C; 凯视佳:MU3I130M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MGI130C",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 70.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MGI130M",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 70.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3I130C",
+        "series": "MU3I",
+        "interface": "USB3",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3I130M",
+        "series": "MU3I",
+        "interface": "USB3",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "ISG4006",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "4.0",
+    "camera_count": 4,
+    "brands": "凯视佳",
+    "series": "MG; MU3HI",
+    "camera_models": "凯视佳:MGI401C; 凯视佳:MGI401M; 凯视佳:MU3HI401C; 凯视佳:MU3HI401M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MGI401C",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 21.0,
+        "color": "Color",
+        "mp": 4.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MGI401M",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 21.0,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3HI401C",
+        "series": "MU3HI",
+        "interface": "USB3",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 4.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3HI401M",
+        "series": "MU3HI",
+        "interface": "USB3",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9F002",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.3",
+    "pixel_um": 1.4,
+    "res_w": 4608,
+    "res_h": 3288,
+    "res_text": "4608x3288",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "14.0",
+    "camera_count": 4,
+    "brands": "凯视佳",
+    "series": "MG; MU3C",
+    "camera_models": "凯视佳:MGC1400C; 凯视佳:MGC1400M; 凯视佳:MU3C1400C; 凯视佳:MU3C1400M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MGC1400C",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 14.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MGC1400M",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 14.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3C1400C",
+        "series": "MU3C",
+        "interface": "USB3",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 14.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3C1400M",
+        "series": "MU3C",
+        "interface": "USB3",
+        "fps": 12.0,
+        "color": "Mono",
+        "mp": 14.0,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX287",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9",
+    "pixel_um": 6.9,
+    "res_w": 728,
+    "res_h": 544,
+    "res_text": "728x544",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.4",
+    "camera_count": 3,
+    "brands": "凯视佳",
+    "series": "MG; MU3S",
+    "camera_models": "凯视佳:MGS40C; 凯视佳:MGS40M; 凯视佳:MU3S40M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MGS40C",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 230.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MGS40M",
+        "series": "MG",
+        "interface": "GigE",
+        "fps": 230.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3S40M",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 328.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.0",
+    "camera_count": 2,
+    "brands": "凯视佳",
+    "series": "MU3HS",
+    "camera_models": "凯视佳:MU3HS2000C; 凯视佳:MU3HS2001M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MU3HS2000C",
+        "series": "MU3HS",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 20.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3HS2001M",
+        "series": "MU3HS",
+        "interface": "USB3",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 20.0,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7",
+    "pixel_um": 1.85,
+    "res_w": 4024,
+    "res_h": 3036,
+    "res_text": "4024x3036",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "凯视佳",
+    "series": "MU3S",
+    "camera_models": "凯视佳:MU3S1200C; 凯视佳:MU3S1201M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MU3S1200C",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3S1201M",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2",
+    "pixel_um": 5.86,
+    "res_w": 1936,
+    "res_h": 1216,
+    "res_text": "1936x1216",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 2,
+    "brands": "凯视佳",
+    "series": "MU3S",
+    "camera_models": "凯视佳:MU3S231C; 凯视佳:MU3S231M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MU3S231C",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3S231M",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "凯视佳",
+    "series": "MU3HS",
+    "camera_models": "凯视佳:MU3HS500C; 凯视佳:MU3HS500M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MU3HS500C",
+        "series": "MU3HS",
+        "interface": "USB3",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3HS500M",
+        "series": "MU3HS",
+        "interface": "USB3",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2464,
+    "res_h": 2056,
+    "res_text": "2464x2056",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 2,
+    "brands": "凯视佳",
+    "series": "MU3S",
+    "camera_models": "凯视佳:MU3S500C; 凯视佳:MU3S500M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MU3S500C",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3S500M",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.0",
+    "camera_count": 2,
+    "brands": "凯视佳",
+    "series": "MU3S",
+    "camera_models": "凯视佳:MU3S321C; 凯视佳:MU3S321M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MU3S321C",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 3.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3S321M",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 3.0,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX290",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 2.9,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 2,
+    "brands": "凯视佳",
+    "series": "MU3S",
+    "camera_models": "凯视佳:MU3S210C; 凯视佳:MU3S210M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MU3S210C",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MU3S210M",
+        "series": "MU3S",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9M001",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/1.8",
+    "pixel_um": 5.2,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 2,
+    "brands": "凯视佳",
+    "series": "MUC",
+    "camera_models": "凯视佳:MUC130C; 凯视佳:MUC130M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MUC130C",
+        "series": "MUC",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MUC130M",
+        "series": "MUC",
+        "interface": "USB2",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9V034",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3\"",
+    "pixel_um": 6.0,
+    "res_w": 752,
+    "res_h": 480,
+    "res_text": "752x480",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.4",
+    "camera_count": 2,
+    "brands": "凯视佳",
+    "series": "MUC",
+    "camera_models": "凯视佳:MUC36C; 凯视佳:MUC36M",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MUC36C",
+        "series": "MUC",
+        "interface": "USB2",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 0.4,
+        "url": "http://www.catchbest.com/product/"
+      },
+      {
+        "brand": "凯视佳",
+        "model": "MUC36M",
+        "series": "MUC",
+        "interface": "USB2",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 0.4,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9T031",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": 3.2,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color",
+    "mp_variants": "3.0",
+    "camera_count": 1,
+    "brands": "凯视佳",
+    "series": "MUC",
+    "camera_models": "凯视佳:MUC320C",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "凯视佳",
+        "model": "MUC320C",
+        "series": "MUC",
+        "interface": "USB2",
+        "fps": 12.0,
+        "color": "Color",
+        "mp": 3.0,
+        "url": "http://www.catchbest.com/product/"
+      }
+    ]
+  }
+]

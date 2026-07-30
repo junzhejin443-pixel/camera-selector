@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Scraped bulk / backups (keep clean catalog only)
+scrapers/storage/raw/
+scrapers/storage/clean_backup*/
+scrapers/storage/clean/_backup*/
+scrapers/storage/clean/*.xlsx
+scrapers/storage/clean/*.csv
+
+# One-off temp / probe artifacts
+_tmp*
+*.tmp
+*.log
+*.pdf
+*.bak
+*.bak_*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local Excel exports (regenerate: python -m scrapers.lib.build_master_catalog)
+*.xlsx

@@ -1,0 +1,443 @@
+[
+  {
+    "sensor": "GL3504",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.5,
+    "res_w": 2048,
+    "res_h": 1,
+    "res_text": "2 k",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "",
+    "camera_count": 12,
+    "brands": "Basler",
+    "series": "racer 2",
+    "camera_models": "Basler:r2L2048-172cm; Basler:r2L2048-172g5m; Basler:r2L2048-29gc; Basler:r2L2048-58gm; Basler:r2L2048-62cc; Basler:r2L2048-62g5c; Basler:r2L4096-14gc; Basler:r2L4096-29gm; Basler:r2L4096-42cc; Basler:r2L4096-42g5c; Basler:r2L4096-84cm; Basler:r2L4096-84g5m",
+    "sources": "baslerweb.com/api/magento/products category_id=194",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "r2L2048-172cm",
+        "series": "racer 2",
+        "interface": "CXP12",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l2048-172cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L2048-172g5m",
+        "series": "racer 2",
+        "interface": "5GigE",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l2048-172g5m/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L2048-29gc",
+        "series": "racer 2",
+        "interface": "GigE",
+        "fps": null,
+        "color": "Color",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l2048-29gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L2048-58gm",
+        "series": "racer 2",
+        "interface": "GigE",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l2048-58gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L2048-62cc",
+        "series": "racer 2",
+        "interface": "CXP12",
+        "fps": null,
+        "color": "Color",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l2048-62cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L2048-62g5c",
+        "series": "racer 2",
+        "interface": "5GigE",
+        "fps": null,
+        "color": "Color",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l2048-62g5c/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L4096-14gc",
+        "series": "racer 2",
+        "interface": "GigE",
+        "fps": null,
+        "color": "Color",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l4096-14gc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L4096-29gm",
+        "series": "racer 2",
+        "interface": "GigE",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l4096-29gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L4096-42cc",
+        "series": "racer 2",
+        "interface": "CXP12",
+        "fps": null,
+        "color": "Color",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l4096-42cc/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L4096-42g5c",
+        "series": "racer 2",
+        "interface": "5GigE",
+        "fps": null,
+        "color": "Color",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l4096-42g5c/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L4096-84cm",
+        "series": "racer 2",
+        "interface": "CXP12",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l4096-84cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L4096-84g5m",
+        "series": "racer 2",
+        "interface": "5GigE",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l4096-84g5m/"
+      }
+    ]
+  },
+  {
+    "sensor": "DR-12k-3.5",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.5,
+    "res_w": 12288,
+    "res_h": 1,
+    "res_text": "12 k",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "racer",
+    "camera_models": "Basler:raL12288-66km; Basler:raL12288-8gm",
+    "sources": "baslerweb.com/api/magento/products category_id=194",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "raL12288-66km",
+        "series": "racer",
+        "interface": "CL",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/ral12288-66km/"
+      },
+      {
+        "brand": "Basler",
+        "model": "raL12288-8gm",
+        "series": "racer",
+        "interface": "GigE",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/ral12288-8gm/"
+      }
+    ]
+  },
+  {
+    "sensor": "DR-2k-7",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 7.0,
+    "res_w": 2048,
+    "res_h": 1,
+    "res_text": "2 k",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "racer",
+    "camera_models": "Basler:raL2048-48gm; Basler:raL2048-80km",
+    "sources": "baslerweb.com/api/magento/products category_id=194",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "raL2048-48gm",
+        "series": "racer",
+        "interface": "GigE",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/ral2048-48gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "raL2048-80km",
+        "series": "racer",
+        "interface": "CL",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/ral2048-80km/"
+      }
+    ]
+  },
+  {
+    "sensor": "DR-4k-7",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 7.0,
+    "res_w": 4096,
+    "res_h": 1,
+    "res_text": "4 k",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "racer",
+    "camera_models": "Basler:raL4096-24gm; Basler:raL4096-80km",
+    "sources": "baslerweb.com/api/magento/products category_id=194",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "raL4096-24gm",
+        "series": "racer",
+        "interface": "GigE",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/ral4096-24gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "raL4096-80km",
+        "series": "racer",
+        "interface": "CL",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/ral4096-80km/"
+      }
+    ]
+  },
+  {
+    "sensor": "DR-6k-7",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 7.0,
+    "res_w": 6144,
+    "res_h": 1,
+    "res_text": "6 k",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "racer",
+    "camera_models": "Basler:raL6144-16gm; Basler:raL6144-80km",
+    "sources": "baslerweb.com/api/magento/products category_id=194",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "raL6144-16gm",
+        "series": "racer",
+        "interface": "GigE",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/ral6144-16gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "raL6144-80km",
+        "series": "racer",
+        "interface": "CL",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/ral6144-80km/"
+      }
+    ]
+  },
+  {
+    "sensor": "DR-8k-3.5",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.5,
+    "res_w": 8192,
+    "res_h": 1,
+    "res_text": "8 k",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "racer",
+    "camera_models": "Basler:raL8192-12gm; Basler:raL8192-80km",
+    "sources": "baslerweb.com/api/magento/products category_id=194",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "raL8192-12gm",
+        "series": "racer",
+        "interface": "GigE",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/ral8192-12gm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "raL8192-80km",
+        "series": "racer",
+        "interface": "CL",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/ral8192-80km/"
+      }
+    ]
+  },
+  {
+    "sensor": "GL3516",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.5,
+    "res_w": 16384,
+    "res_h": 1,
+    "res_text": "16 k",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "racer 2",
+    "camera_models": "Basler:r2L16384-120cm; Basler:r2L16384-60cc",
+    "sources": "baslerweb.com/api/magento/products category_id=194",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "r2L16384-120cm",
+        "series": "racer 2",
+        "interface": "CXP12",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l16384-120cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L16384-60cc",
+        "series": "racer 2",
+        "interface": "CXP12",
+        "fps": null,
+        "color": "Color",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l16384-60cc/"
+      }
+    ]
+  },
+  {
+    "sensor": "GL7008",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 7.0,
+    "res_w": 8192,
+    "res_h": 1,
+    "res_text": "8 k",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "",
+    "camera_count": 2,
+    "brands": "Basler",
+    "series": "racer 2",
+    "camera_models": "Basler:r2L8192-240cm; Basler:r2L8192-80cc",
+    "sources": "baslerweb.com/api/magento/products category_id=194",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "r2L8192-240cm",
+        "series": "racer 2",
+        "interface": "CXP12",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l8192-240cm/"
+      },
+      {
+        "brand": "Basler",
+        "model": "r2L8192-80cc",
+        "series": "racer 2",
+        "interface": "CXP12",
+        "fps": null,
+        "color": "Color",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2l8192-80cc/"
+      }
+    ]
+  },
+  {
+    "sensor": "GLT5016BSI",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 5.0,
+    "res_w": 16384,
+    "res_h": 256,
+    "res_text": "16384x256",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "",
+    "camera_count": 1,
+    "brands": "Basler",
+    "series": "racer 2 TDI",
+    "camera_models": "Basler:r2T16416-500cm",
+    "sources": "baslerweb.com/api/magento/products category_id=194",
+    "cameras": [
+      {
+        "brand": "Basler",
+        "model": "r2T16416-500cm",
+        "series": "racer 2 TDI",
+        "interface": "CXP-over-Fiber",
+        "fps": null,
+        "color": "Mono",
+        "mp": null,
+        "url": "https://www.baslerweb.com/en/shop/r2t16416-500cm/"
+      }
+    ]
+  }
+]

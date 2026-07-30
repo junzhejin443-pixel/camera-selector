@@ -1,0 +1,952 @@
+[
+  {
+    "sensor": "LUX13HS",
+    "chip_vendor_guess": "Luxima/Alexima",
+    "optical_format": "4/3\"",
+    "pixel_um": 13.7,
+    "res_w": 1280,
+    "res_h": 864,
+    "res_text": "1280x864",
+    "shutter_variants": "Global",
+    "color_variants": "ALL; Color; Mono",
+    "mp_variants": "1.1",
+    "camera_count": 20,
+    "brands": "Mikrotron",
+    "series": "CAMMC; CoaXPress-12; Creation CoaXPress-12",
+    "camera_models": "Mikrotron:CAMMC1166; Mikrotron:CAMMC1167; Mikrotron:CAMMC1186; Mikrotron:CAMMC1187; Mikrotron:EoSens1.1CCX12-CM; Mikrotron:EoSens1.1CCX12-FM; Mikrotron:EoSens1.1MCX12-CM; Mikrotron:EoSens1.1MCX12-FM; Mikrotron:EoSensCreation1.1CCX12-CM2; Mikrotron:EoSensCreation1.1CCX12-CMD2; Mikrotron:EoSensCreation1.1CCX12-CMF2; Mikrotron:EoSensCreation1.1CCX12-FM2; Mikrotron:EoSensCreation1.1CCX12-FMD2; Mikrotron:EoSensCreation1.1CCX12-FMF2; Mikrotron:EoSensCreation1.1MCX12-CM2; Mikrotron:EoSensCreation1.1MCX12-CMD2; Mikrotron:EoSensCreation1.1MCX12-CMF2; Mikrotron:EoSensCreation1.1MCX12-FM2; Mikrotron:EoSensCreation1.1MCX12-FMD2; Mikrotron:EoSensCreation1.1MCX12-FMF2",
+    "sources": "alliedvision.com/cameradata (EoSens/Mikrotron); offline_0531",
+    "cameras": [
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC1166",
+        "series": "CAMMC",
+        "interface": "CXP",
+        "fps": 4165.0,
+        "color": "ALL",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC1167",
+        "series": "CAMMC",
+        "interface": "CXP",
+        "fps": 4165.0,
+        "color": "ALL",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC1186",
+        "series": "CAMMC",
+        "interface": "CXP",
+        "fps": 2050.0,
+        "color": "ALL",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC1187",
+        "series": "CAMMC",
+        "interface": "CXP",
+        "fps": 2050.0,
+        "color": "ALL",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens1.1CCX12-CM",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Color",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2102"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens1.1CCX12-FM",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Color",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2103"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens1.1MCX12-CM",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Mono",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2100"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens1.1MCX12-FM",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Mono",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2101"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation1.1CCX12-CM2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Color",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation1.1CCX12-CMD2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Color",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation1.1CCX12-CMF2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Color",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation1.1CCX12-FM2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Color",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation1.1CCX12-FMD2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Color",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation1.1CCX12-FMF2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Color",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation1.1MCX12-CM2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Mono",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation1.1MCX12-CMD2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Mono",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation1.1MCX12-CMF2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Mono",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation1.1MCX12-FM2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Mono",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation1.1MCX12-FMD2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Mono",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation1.1MCX12-FMF2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 3674.0,
+        "color": "Mono",
+        "mp": 1.1,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "LUX19HS",
+    "chip_vendor_guess": "Luxima/Alexima",
+    "optical_format": "4/3\"",
+    "pixel_um": 10.0,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Global",
+    "color_variants": "ALL; Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 18,
+    "brands": "Mikrotron",
+    "series": "CAMMC; CoaXPress-12; Creation CoaXPress-12",
+    "camera_models": "Mikrotron:CAMMC2066; Mikrotron:CAMMC2067; Mikrotron:EoSens2.0CCX12-CM; Mikrotron:EoSens2.0CCX12-FM; Mikrotron:EoSens2.0MCX12-CM; Mikrotron:EoSens2.0MCX12-FM; Mikrotron:EoSensCreation2.0CCX12-CM2; Mikrotron:EoSensCreation2.0CCX12-CMD2; Mikrotron:EoSensCreation2.0CCX12-CMF2; Mikrotron:EoSensCreation2.0CCX12-FM2; Mikrotron:EoSensCreation2.0CCX12-FMD2; Mikrotron:EoSensCreation2.0CCX12-FMF2; Mikrotron:EoSensCreation2.0MCX12-CM2; Mikrotron:EoSensCreation2.0MCX12-CMD2; Mikrotron:EoSensCreation2.0MCX12-CMF2; Mikrotron:EoSensCreation2.0MCX12-FM2; Mikrotron:EoSensCreation2.0MCX12-FMD2; Mikrotron:EoSensCreation2.0MCX12-FMF2",
+    "sources": "alliedvision.com/cameradata (EoSens/Mikrotron); offline_0531",
+    "cameras": [
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC2066",
+        "series": "CAMMC",
+        "interface": "CXP",
+        "fps": 2220.0,
+        "color": "ALL",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC2067",
+        "series": "CAMMC",
+        "interface": "CXP",
+        "fps": 2220.0,
+        "color": "ALL",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens2.0CCX12-CM",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2098"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens2.0CCX12-FM",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2099"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens2.0MCX12-CM",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2096"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens2.0MCX12-FM",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2097"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation2.0CCX12-CM2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation2.0CCX12-CMD2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation2.0CCX12-CMF2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation2.0CCX12-FM2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation2.0CCX12-FMD2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation2.0CCX12-FMF2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation2.0MCX12-CM2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation2.0MCX12-CMD2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation2.0MCX12-CMF2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation2.0MCX12-FM2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation2.0MCX12-FMD2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSensCreation2.0MCX12-FMF2",
+        "series": "Creation CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 2247.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "LUPA3000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1\"",
+    "pixel_um": 8.0,
+    "res_w": 1696,
+    "res_h": 1710,
+    "res_text": "1696x1710",
+    "shutter_variants": "Global",
+    "color_variants": "ALL; Color; Mono",
+    "mp_variants": "3.0",
+    "camera_count": 10,
+    "brands": "Mikrotron",
+    "series": "CAMMC; Camera Link; CoaXPress-6",
+    "camera_models": "Mikrotron:CAMMC3010; Mikrotron:CAMMC3011; Mikrotron:CAMMC3052; Mikrotron:CAMMC3053; Mikrotron:CAMMC3086; Mikrotron:CAMMC3087; Mikrotron:EoSens3.0MCL-CM; Mikrotron:EoSens3.0MCL-FM; Mikrotron:EoSens3.0MCX5-CM; Mikrotron:EoSens3.0MCX5-FM",
+    "sources": "alliedvision.com/cameradata (EoSens/Mikrotron); offline_0531",
+    "cameras": [
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC3010",
+        "series": "CAMMC",
+        "interface": "CL",
+        "fps": 285.0,
+        "color": "Mono",
+        "mp": 3.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC3011",
+        "series": "CAMMC",
+        "interface": "CL",
+        "fps": 285.0,
+        "color": "Color",
+        "mp": 3.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC3052",
+        "series": "CAMMC",
+        "interface": "CXP-over-Fiber",
+        "fps": 566.0,
+        "color": "Mono",
+        "mp": 3.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC3053",
+        "series": "CAMMC",
+        "interface": "CXP-over-Fiber",
+        "fps": 566.0,
+        "color": "Color",
+        "mp": 3.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC3086",
+        "series": "CAMMC",
+        "interface": "CXP",
+        "fps": 566.0,
+        "color": "ALL",
+        "mp": 3.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC3087",
+        "series": "CAMMC",
+        "interface": "CXP",
+        "fps": 566.0,
+        "color": "ALL",
+        "mp": 3.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens3.0MCL-CM",
+        "series": "Camera Link",
+        "interface": "CL",
+        "fps": 285.0,
+        "color": "Mono",
+        "mp": 3.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/camera-link/view/2106"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens3.0MCL-FM",
+        "series": "Camera Link",
+        "interface": "CL",
+        "fps": 285.0,
+        "color": "Mono",
+        "mp": 3.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/camera-link/view/2107"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens3.0MCX5-CM",
+        "series": "CoaXPress-6",
+        "interface": "CXP6",
+        "fps": 566.0,
+        "color": "Mono",
+        "mp": 3.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/eosens-coaxpress-6/view/2094"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens3.0MCX5-FM",
+        "series": "CoaXPress-6",
+        "interface": "CXP6",
+        "fps": 566.0,
+        "color": "Mono",
+        "mp": 3.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/eosens-coaxpress-6/view/2095"
+      }
+    ]
+  },
+  {
+    "sensor": "AM41",
+    "chip_vendor_guess": "Alexima",
+    "optical_format": "4/3\"",
+    "pixel_um": 7.0,
+    "res_w": 2336,
+    "res_h": 1728,
+    "res_text": "2336x1728",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "4.0",
+    "camera_count": 6,
+    "brands": "Mikrotron",
+    "series": "CAMMC; CoaXPress-6",
+    "camera_models": "Mikrotron:CAMMC4052; Mikrotron:CAMMC4053; Mikrotron:CAMMC4086; Mikrotron:CAMMC4087; Mikrotron:EoSens4.0MCX6-CM; Mikrotron:EoSens4.0MCX6-FM",
+    "sources": "alliedvision.com/cameradata (EoSens/Mikrotron); offline_0531",
+    "cameras": [
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC4052",
+        "series": "CAMMC",
+        "interface": "CXP-over-Fiber",
+        "fps": 563.0,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC4053",
+        "series": "CAMMC",
+        "interface": "CXP-over-Fiber",
+        "fps": 563.0,
+        "color": "Color",
+        "mp": 4.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC4086",
+        "series": "CAMMC",
+        "interface": "CXP",
+        "fps": 563.0,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC4087",
+        "series": "CAMMC",
+        "interface": "CXP",
+        "fps": 563.0,
+        "color": "Color",
+        "mp": 4.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens4.0MCX6-CM",
+        "series": "CoaXPress-6",
+        "interface": "CXP6",
+        "fps": 563.0,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/eosens-coaxpress-6/view/2090"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens4.0MCX6-FM",
+        "series": "CoaXPress-6",
+        "interface": "CXP6",
+        "fps": 563.0,
+        "color": "Mono",
+        "mp": 4.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/eosens-coaxpress-6/view/2091"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4521",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "29.5mm",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 4096,
+    "res_text": "5120x4096",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "21.0",
+    "camera_count": 6,
+    "brands": "Mikrotron",
+    "series": "CoaXPress-12",
+    "camera_models": "Mikrotron:EoSens21CCX12-FF; Mikrotron:EoSens21CCX12-FM; Mikrotron:EoSens21CCX12-M58; Mikrotron:EoSens21MCX12-FF; Mikrotron:EoSens21MCX12-FM; Mikrotron:EoSens21MCX12-M58",
+    "sources": "alliedvision.com/cameradata (EoSens/Mikrotron)",
+    "cameras": [
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens21CCX12-FF",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 230.0,
+        "color": "Color",
+        "mp": 21.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2217"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens21CCX12-FM",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 230.0,
+        "color": "Color",
+        "mp": 21.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2089"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens21CCX12-M58",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 230.0,
+        "color": "Color",
+        "mp": 21.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2215"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens21MCX12-FF",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 230.0,
+        "color": "Mono",
+        "mp": 21.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2216"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens21MCX12-FM",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 230.0,
+        "color": "Mono",
+        "mp": 21.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2088"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens21MCX12-M58",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 230.0,
+        "color": "Mono",
+        "mp": 21.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2214"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4510",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "4/3\"",
+    "pixel_um": 4.5,
+    "res_w": 4608,
+    "res_h": 2176,
+    "res_text": "4608x2176",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "10.0",
+    "camera_count": 4,
+    "brands": "Mikrotron",
+    "series": "CoaXPress-12",
+    "camera_models": "Mikrotron:EoSens10CCX12-FM; Mikrotron:EoSens10CCX12-M42; Mikrotron:EoSens10MCX12-FM; Mikrotron:EoSens10MCX12-M42",
+    "sources": "alliedvision.com/cameradata (EoSens/Mikrotron)",
+    "cameras": [
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens10CCX12-FM",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 482.0,
+        "color": "Color",
+        "mp": 10.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2157"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens10CCX12-M42",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 482.0,
+        "color": "Color",
+        "mp": 10.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2237"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens10MCX12-FM",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 482.0,
+        "color": "Mono",
+        "mp": 10.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2156"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens10MCX12-M42",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 482.0,
+        "color": "Mono",
+        "mp": 10.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2236"
+      }
+    ]
+  },
+  {
+    "sensor": "LUPA1300-2",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1\"",
+    "pixel_um": 14.0,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.3",
+    "camera_count": 4,
+    "brands": "Mikrotron",
+    "series": "CAMMC; Camera Link",
+    "camera_models": "Mikrotron:CAMMC1362; Mikrotron:CAMMC1363; Mikrotron:EoSens1.3MCL-CM; Mikrotron:EoSens1.3MCL-FM",
+    "sources": "alliedvision.com/cameradata (EoSens/Mikrotron); offline_0531",
+    "cameras": [
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC1362",
+        "series": "CAMMC",
+        "interface": "CL",
+        "fps": 506.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC1363",
+        "series": "CAMMC",
+        "interface": "CL",
+        "fps": 506.0,
+        "color": "Color",
+        "mp": 1.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens1.3MCL-CM",
+        "series": "Camera Link",
+        "interface": "CL",
+        "fps": 506.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/camera-link/view/2104"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens1.3MCL-FM",
+        "series": "Camera Link",
+        "interface": "CL",
+        "fps": 506.0,
+        "color": "Mono",
+        "mp": 1.3,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/camera-link/view/2105"
+      }
+    ]
+  },
+  {
+    "sensor": "LUX9506",
+    "chip_vendor_guess": "Luxima/Alexima",
+    "optical_format": "2\"",
+    "pixel_um": 6.5,
+    "res_w": 4096,
+    "res_h": 2304,
+    "res_text": "4096x2304",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "9.5",
+    "camera_count": 4,
+    "brands": "Mikrotron",
+    "series": "CoaXPress-12",
+    "camera_models": "Mikrotron:EoSens9.5CCX12-FF; Mikrotron:EoSens9.5CCX12-M58; Mikrotron:EoSens9.5MCX12-FF; Mikrotron:EoSens9.5MCX12-M58",
+    "sources": "alliedvision.com/cameradata (EoSens/Mikrotron)",
+    "cameras": [
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens9.5CCX12-FF",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 503.0,
+        "color": "Color",
+        "mp": 9.5,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2231"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens9.5CCX12-M58",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 503.0,
+        "color": "Color",
+        "mp": 9.5,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2229"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens9.5MCX12-FF",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 503.0,
+        "color": "Mono",
+        "mp": 9.5,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2230"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "EoSens9.5MCX12-M58",
+        "series": "CoaXPress-12",
+        "interface": "CXP12",
+        "fps": 503.0,
+        "color": "Mono",
+        "mp": 9.5,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras/coaxpress12/view/2228"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON-12K",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "4/3\"",
+    "pixel_um": 4.5,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "Global",
+    "color_variants": "ALL",
+    "mp_variants": "12.0",
+    "camera_count": 2,
+    "brands": "Mikrotron",
+    "series": "CAMMC",
+    "camera_models": "Mikrotron:CAMMC1288; Mikrotron:CAMMC1289",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC1288",
+        "series": "CAMMC",
+        "interface": "CXP",
+        "fps": 160.0,
+        "color": "ALL",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC1289",
+        "series": "CAMMC",
+        "interface": "CXP",
+        "fps": 160.0,
+        "color": "ALL",
+        "mp": 12.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON-25K",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "35mm",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "ALL",
+    "mp_variants": "25.0",
+    "camera_count": 2,
+    "brands": "Mikrotron",
+    "series": "CAMMC",
+    "camera_models": "Mikrotron:CAMMC2518; Mikrotron:CAMMC2519",
+    "sources": "offline_0531",
+    "cameras": [
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC2518",
+        "series": "CAMMC",
+        "interface": "CL",
+        "fps": 31.0,
+        "color": "ALL",
+        "mp": 25.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      },
+      {
+        "brand": "Mikrotron",
+        "model": "CAMMC2519",
+        "series": "CAMMC",
+        "interface": "CL",
+        "fps": 31.0,
+        "color": "ALL",
+        "mp": 25.0,
+        "url": "https://www.alliedvision.com/en/products/area-scan-cameras/eosens-cameras"
+      }
+    ]
+  }
+]

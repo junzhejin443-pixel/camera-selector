@@ -1,0 +1,5329 @@
+[
+  {
+    "sensor": "SS",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1/2.7\"",
+    "pixel_um": 6.9,
+    "res_w": 720,
+    "res_h": 544,
+    "res_text": "720x544",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.39; 1.31; 1.57; 1.92; 3.15; 5.01",
+    "camera_count": 29,
+    "brands": "大华/华睿",
+    "series": "A; AB; AE; APro",
+    "camera_models": "大华/华睿:A3138CG000; 大华/华睿:A3138CG006-300; 大华/华睿:A3138CU000; 大华/华睿:A3138MG000; 大华/华睿:A3138MG006-28; 大华/华睿:A3138MG006-300; 大华/华睿:A3138MG006-337; 大华/华睿:A3138MU000; 大华/华睿:AB3138CU000; 大华/华睿:AB3138MU000; 大华/华睿:AE3138CG000; 大华/华睿:AE3138CG010; 大华/华睿:AE3138CG010-NOPOE; 大华/华睿:AE3138MG000; 大华/华睿:AE3138MG010; 大华/华睿:AE3138MG010-NOPOE; 大华/华睿:AE5048CG000; 大华/华睿:AE5048MG000; 大华/华睿:AE5168CG000; 大华/华睿:AE5168MG000; 大华/华睿:AE5208CG000; 大华/华睿:AE5208MG000; 大华/华睿:AE5508CG010; 大华/华睿:AH3138CU000; 大华/华睿:AH3138MU000; 大华/华睿:AH5308CG000; 大华/华睿:AH5308MG000; 大华/华睿:AH5508CG000; 大华/华睿:AH5508MG000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A3138CG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4530"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3138CG006-300",
+        "series": "A",
+        "interface": null,
+        "fps": 92.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4931"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3138CU000",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 201.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=161"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3138MG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4529"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3138MG006-28",
+        "series": "A",
+        "interface": null,
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4776"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3138MG006-300",
+        "series": "A",
+        "interface": null,
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4644"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3138MG006-337",
+        "series": "A",
+        "interface": null,
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4606"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3138MU000",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 201.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=141"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB3138CU000",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 201.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4019"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB3138MU000",
+        "series": "AB",
+        "interface": "USB3.0",
+        "fps": 201.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=233"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3138CG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5261"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3138CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4588"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3138CG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4641"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3138MG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5260"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3138MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4589"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3138MG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4642"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5048CG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 308.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5324"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5048MG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 308.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5323"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5168CG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Color",
+        "mp": 1.57,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5326"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5168MG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Mono",
+        "mp": 1.57,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5325"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5208CG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 62.9,
+        "color": "Color",
+        "mp": 1.92,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5351"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5208MG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 62.9,
+        "color": "Mono",
+        "mp": 1.92,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5350"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5508CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5851"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3138CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 240.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5904"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3138MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 240.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5903"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5308CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5541"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5308MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5540"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5508CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5385"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5508MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5384"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1",
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "26.21",
+    "camera_count": 22,
+    "brands": "大华/华睿",
+    "series": "A; APro; AX",
+    "camera_models": "大华/华睿:A9B57CP050; 大华/华睿:A9B57CP340; 大华/华睿:A9B57CX200; 大华/华睿:A9B57CX250; 大华/华睿:A9B57CX703; 大华/华睿:A9B57MP050; 大华/华睿:A9B57MP340; 大华/华睿:A9B57MX200; 大华/华睿:A9B57MX250; 大华/华睿:A9B57MX703; 大华/华睿:AH52507CU000; 大华/华睿:AH52507MU000; 大华/华睿:AH5B57CG200; 大华/华睿:AH5B57MG200; 大华/华睿:AH5B57MP000; 大华/华睿:AX0257MP2-100; 大华/华睿:AX0257MP4-100; 大华/华睿:AX0257MP4-150; 大华/华睿:AX5B57CT200; 大华/华睿:AX5B57CT250; 大华/华睿:AX5B57MT200; 大华/华睿:AX5B57MT250",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A9B57CP050",
+        "series": "A",
+        "interface": "CXP",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=431"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A9B57CP340",
+        "series": "A",
+        "interface": "CXP",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5515"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A9B57CX200",
+        "series": "A",
+        "interface": "CXP-6",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4471"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A9B57CX250",
+        "series": "A",
+        "interface": "CXP-6",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=426"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A9B57CX703",
+        "series": "A",
+        "interface": "CXP-6",
+        "fps": 41.8,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4542"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A9B57MP050",
+        "series": "A",
+        "interface": "CXP",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=429"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A9B57MP340",
+        "series": "A",
+        "interface": "CXP",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3984"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A9B57MX200",
+        "series": "A",
+        "interface": "CXP-6",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4470"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A9B57MX250",
+        "series": "A",
+        "interface": "CXP-6",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=428"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A9B57MX703",
+        "series": "A",
+        "interface": "CXP-6",
+        "fps": 42.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4410"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH52507CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 14.7,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5478"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH52507MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 14.7,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5477"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5B57CG200",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 4.5,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5431"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5B57MG200",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 4.5,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5430"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5B57MP000",
+        "series": "APro",
+        "interface": "CXP",
+        "fps": 41.85,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5700"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX0257MP2-100",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 89.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5618"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX0257MP4-100",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5353"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX0257MP4-150",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5354"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5B57CT200",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4490"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5B57CT250",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 41.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3981"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5B57MT200",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4484"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5B57MT250",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 41.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3978"
+      }
+    ]
+  },
+  {
+    "sensor": "HR",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 6.9,
+    "res_w": 720,
+    "res_h": 540,
+    "res_text": "720x540",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.39; 1.56; 2.01; 10.08; 12.39",
+    "camera_count": 18,
+    "brands": "大华/华睿",
+    "series": "APro",
+    "camera_models": "大华/华睿:AH3A29CG000; 大华/华睿:AH3A29CU000; 大华/华睿:AH3A29MG000; 大华/华睿:AH3A29MU000; 大华/华睿:AH5049CU000; 大华/华睿:AH5049MU000; 大华/华睿:AH5169CG000; 大华/华睿:AH5169CU000; 大华/华睿:AH5169MG000; 大华/华睿:AH5169MU000; 大华/华睿:AH5209CG000; 大华/华睿:AH5209CU000; 大华/华睿:AH5209MG000; 大华/华睿:AH5209MU000; 大华/华睿:AH5A09CG200; 大华/华睿:AH5A09CU200; 大华/华睿:AH5A09MG200; 大华/华睿:AH5A09MU200",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AH3A29CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 9.7,
+        "color": "Color",
+        "mp": 12.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5909"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3A29CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 31.2,
+        "color": "Color",
+        "mp": 12.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5907"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3A29MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 9.7,
+        "color": "Mono",
+        "mp": 12.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5908"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3A29MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 31.2,
+        "color": "Mono",
+        "mp": 12.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5906"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5049CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 525.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5877"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5049MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 525.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5876"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5169CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 78.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5885"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5169CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 249.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5879"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5169MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 78.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5884"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5169MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 249.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5878"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5209CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5887"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5209CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 180.0,
+        "color": "Color",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5881"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5209MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5886"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5209MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 180.0,
+        "color": "Mono",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5880"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5A09CG200",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 11.9,
+        "color": "Color",
+        "mp": 10.08,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5577"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5A09CU200",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 38.4,
+        "color": "Color",
+        "mp": 10.08,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5579"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5A09MG200",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 11.9,
+        "color": "Mono",
+        "mp": 10.08,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5576"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5A09MU200",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 38.4,
+        "color": "Mono",
+        "mp": 10.08,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5578"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX178",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2",
+    "pixel_um": 2.4,
+    "res_w": 3072,
+    "res_h": 2048,
+    "res_text": "3072x2048",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "6.29",
+    "camera_count": 17,
+    "brands": "大华/华睿",
+    "series": "A; AB; AE; APro",
+    "camera_models": "大华/华睿:A3600CG18; 大华/华睿:A3600MG18; 大华/华睿:AB3600CG000; 大华/华睿:AB3600CU000; 大华/华睿:AB3600CU010; 大华/华睿:AB3600MG000; 大华/华睿:AB3600MU000; 大华/华睿:AE3600CG000; 大华/华睿:AE3600CG010; 大华/华睿:AE3600CG010-NOPOE; 大华/华睿:AE3600MG000; 大华/华睿:AE3600MG010; 大华/华睿:AE3600MG010-NOPOE; 大华/华睿:AH3600CG000; 大华/华睿:AH3600CU000; 大华/华睿:AH3600MG000; 大华/华睿:AH3600MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A3600CG18",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4435"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3600MG18",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4432"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB3600CG000",
+        "series": "AB",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=451"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB3600CU000",
+        "series": "AB",
+        "interface": "USB3.0",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3936"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB3600CU010",
+        "series": "AB",
+        "interface": "USB3.0",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=238"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB3600MG000",
+        "series": "AB",
+        "interface": "GigE",
+        "fps": 18.0,
+        "color": "Mono",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=217"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB3600MU000",
+        "series": "AB",
+        "interface": "USB3.0",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=235"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3600CG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 19.2,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4708"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3600CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4510"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3600CG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 19.0,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4573"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3600MG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 19.2,
+        "color": "Mono",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4707"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3600MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4505"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3600MG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 19.0,
+        "color": "Mono",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4572"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3600CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 19.2,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5359"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3600CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5374"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3600MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 19.2,
+        "color": "Mono",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5288"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3600MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 6.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5373"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX264",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 17,
+    "brands": "大华/华睿",
+    "series": "A; AE; APro",
+    "camera_models": "大华/华睿:A7500CG20; 大华/华睿:A7500CU35; 大华/华睿:A7500MG20; 大华/华睿:A7500MK402; 大华/华睿:A7500MU35; 大华/华睿:AE0500GCS; 大华/华睿:AE0500GMS; 大华/华睿:AE7500CG000; 大华/华睿:AE7500CG010; 大华/华睿:AE7500CG010-NOPOE; 大华/华睿:AE7500MG000; 大华/华睿:AE7500MG010; 大华/华睿:AE7500MG010-NOPOE; 大华/华睿:AH7500CG000; 大华/华睿:AH7500CU000; 大华/华睿:AH7500MG000; 大华/华睿:AH7500MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7500CG20",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4434"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7500CU35",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 68.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=154"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7500MG20",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4423"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7500MK402",
+        "series": "A",
+        "interface": "CameraLink",
+        "fps": 37.2,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3946"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7500MU35",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 68.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=132"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE0500GCS",
+        "series": "AE",
+        "interface": "FAKRA接口",
+        "fps": 68.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5824"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE0500GMS",
+        "series": "AE",
+        "interface": "FAKRA接口",
+        "fps": 68.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5823"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7500CG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4706"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7500CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4506"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7500CG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4574"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7500MG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4705"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7500MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4507"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7500MG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4577"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7500CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5286"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7500CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 68.2,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5372"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7500MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 24.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4860"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7500MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 68.2,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5371"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX226",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7",
+    "pixel_um": 1.85,
+    "res_w": 4000,
+    "res_h": 3000,
+    "res_text": "4000x3000",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.0; 12.22",
+    "camera_count": 16,
+    "brands": "大华/华睿",
+    "series": "A; AB; AE; APro",
+    "camera_models": "大华/华睿:A3A20CG8; 大华/华睿:A3A20MG8; 大华/华睿:A3A20MU24; 大华/华睿:AB3A20CU000; 大华/华睿:AB3A20MG000; 大华/华睿:AB3A20MU000; 大华/华睿:AE3A20CG000; 大华/华睿:AE3A20CG010; 大华/华睿:AE3A20CG010-NOPOE; 大华/华睿:AE3A20MG000; 大华/华睿:AE3A20MG010; 大华/华睿:AE3A20MG010-NOPOE; 大华/华睿:AH3A20CG000; 大华/华睿:AH3A20CU000; 大华/华睿:AH3A20MG000; 大华/华睿:AH3A20MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A3A20CG8",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4433"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3A20MG8",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4436"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3A20MU24",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=118"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB3A20CU000",
+        "series": "AB",
+        "interface": "USB3.0",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=237"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB3A20MG000",
+        "series": "AB",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4617"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB3A20MU000",
+        "series": "AB",
+        "interface": "USB3.0",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=236"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3A20CG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 9.8,
+        "color": "Color",
+        "mp": 12.22,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4710"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3A20CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4508"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3A20CG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Color",
+        "mp": 12.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4568"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3A20MG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 9.8,
+        "color": "Mono",
+        "mp": 12.22,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4709"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3A20MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4509"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3A20MG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 12.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4571"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3A20CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 9.7,
+        "color": "Color",
+        "mp": 12.22,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5524"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3A20CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 31.7,
+        "color": "Color",
+        "mp": 12.22,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5376"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3A20MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 9.7,
+        "color": "Mono",
+        "mp": 12.22,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5525"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3A20MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 31.7,
+        "color": "Mono",
+        "mp": 12.22,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5375"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX304",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.29",
+    "camera_count": 15,
+    "brands": "大华/华睿",
+    "series": "A; AB; AE; APro",
+    "camera_models": "大华/华睿:A7A20CG9; 大华/华睿:A7A20CK401; 大华/华睿:A7A20CU201; 大华/华睿:A7A20MG9; 大华/华睿:A7A20MK401; 大华/华睿:A7A20MU201; 大华/华睿:AB7A20CU000; 大华/华睿:AB7A20MU000; 大华/华睿:AB7A20MU102; 大华/华睿:AE1200GCS; 大华/华睿:AE1200GMS; 大华/华睿:AH7A20CG000; 大华/华睿:AH7A20CU000; 大华/华睿:AH7A20MG000; 大华/华睿:AH7A20MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7A20CG9",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=92"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7A20CK401",
+        "series": "A",
+        "interface": "CameraLink",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4378"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7A20CU201",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 30.5,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=159"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7A20MG9",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=98"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7A20MK401",
+        "series": "A",
+        "interface": "CameraLink",
+        "fps": 20.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3944"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7A20MU201",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 30.5,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=138"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7A20CU000",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 23.4,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5698"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7A20MU000",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 23.4,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5699"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7A20MU102",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 23.4,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4474"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE1200GCS",
+        "series": "AE",
+        "interface": "FAKRA接口",
+        "fps": 30.2,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5826"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE1200GMS",
+        "series": "AE",
+        "interface": "FAKRA接口",
+        "fps": 30.2,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5825"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7A20CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 9.9,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5296"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7A20CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 30.2,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5380"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7A20MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 9.9,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5295"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7A20MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 30.2,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5379"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX273",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.56",
+    "camera_count": 14,
+    "brands": "大华/华睿",
+    "series": "A; AB; AE; APro",
+    "camera_models": "大华/华睿:A7160CG000; 大华/华睿:A7160MG000; 大华/华睿:AB7160CU000; 大华/华睿:AB7160CU102; 大华/华睿:AB7160MU000; 大华/华睿:AB7160MU102; 大华/华睿:AE7160CG010; 大华/华睿:AE7160CG010-NOPOE; 大华/华睿:AE7160MG010; 大华/华睿:AE7160MG010-NOPOE; 大华/华睿:AH7160CG000; 大华/华睿:AH7160CU000; 大华/华睿:AH7160MG000; 大华/华睿:AH7160MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7160CG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=91"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7160MG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4538"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7160CU000",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 249.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4631"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7160CU102",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 249.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4477"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7160MU000",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 249.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4632"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7160MU102",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 249.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4473"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7160CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4554"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7160CG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4570"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7160MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4555"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7160MG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4569"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7160CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5292"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7160CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 249.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5392"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7160MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 77.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5291"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7160MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 249.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5383"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON 1300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2\"",
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.31",
+    "camera_count": 13,
+    "brands": "大华/华睿",
+    "series": "A; AB; 面阵",
+    "camera_models": "大华/华睿:13CG-E; 大华/华睿:13MG; 大华/华睿:13MG-E; 大华/华睿:A5131CG100; 大华/华睿:A5131CG75; 大华/华睿:A5131CU210; 大华/华睿:A5131MG100; 大华/华睿:A5131MG75; 大华/华睿:A5131MU001; 大华/华睿:A5131MU210; 大华/华睿:AB3131MG023; 大华/华睿:AB5131CU000; 大华/华睿:AB5131MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "13CG-E",
+        "series": "面阵",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=60"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "13MG",
+        "series": "面阵",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=102"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "13MG-E",
+        "series": "面阵",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=64"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5131CG100",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5694"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5131CG75",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=74"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5131CU210",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 208.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=144"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5131MG100",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5680"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5131MG75",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=73"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5131MU001",
+        "series": "A",
+        "interface": "USB3",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4327"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5131MU210",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 208.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=123"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB3131MG023",
+        "series": "AB",
+        "interface": "GigE",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=218"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB5131CU000",
+        "series": "AB",
+        "interface": "USB3.0",
+        "fps": 208.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3935"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB5131MU000",
+        "series": "AB",
+        "interface": "USB3.0",
+        "fps": 208.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=234"
+      }
+    ]
+  },
+  {
+    "sensor": "AR0521",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.5",
+    "pixel_um": 2.2,
+    "res_w": 2592,
+    "res_h": 1944,
+    "res_text": "2592x1944",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.04",
+    "camera_count": 12,
+    "brands": "大华/华睿",
+    "series": "A; AE",
+    "camera_models": "大华/华睿:A3504CG000; 大华/华睿:A3504CG100; 大华/华睿:A3504CU000; 大华/华睿:A3504MG000; 大华/华睿:A3504MG100; 大华/华睿:A3504MU000; 大华/华睿:AE3504CG000; 大华/华睿:AE3504CG010; 大华/华睿:AE3504CG010-NOPOE; 大华/华睿:AE3504MG000; 大华/华睿:AE3504MG010; 大华/华睿:AE3504MG010-NOPOE",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A3504CG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4531"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3504CG100",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 23.9,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5684"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3504CU000",
+        "series": "A",
+        "interface": "USB3",
+        "fps": 48.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3926"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3504MG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4429"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3504MG100",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 23.9,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5683"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3504MU000",
+        "series": "A",
+        "interface": "USB3",
+        "fps": 48.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3925"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3504CG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5259"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3504CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4511"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3504CG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.04,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4567"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3504MG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5258"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3504MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4500"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3504MG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.04,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4566"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX183",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1\"",
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "Rolling",
+    "color_variants": "Color; Mono",
+    "mp_variants": "19.96",
+    "camera_count": 12,
+    "brands": "大华/华睿",
+    "series": "A; AE; APro",
+    "camera_models": "大华/华睿:A3B00CG000; 大华/华睿:A3B00MG000; 大华/华睿:AE2000RCS; 大华/华睿:AE2000RMS; 大华/华睿:AE3B00CG010; 大华/华睿:AE3B00CG010-NOPOE; 大华/华睿:AE3B00MG010; 大华/华睿:AE3B00MG010-NOPOE; 大华/华睿:AH3B00CG000; 大华/华睿:AH3B00CU000; 大华/华睿:AH3B00MG000; 大华/华睿:AH3B00MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A3B00CG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4536"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3B00MG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4537"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE2000RCS",
+        "series": "AE",
+        "interface": "FAKRA接口",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5828"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE2000RMS",
+        "series": "AE",
+        "interface": "FAKRA接口",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5827"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3B00CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4528"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3B00CG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4639"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3B00MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4494"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3B00MG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4565"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B00CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5302"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B00CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 19.1,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5389"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B00MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5301"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B00MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 19.1,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5388"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX287",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9",
+    "pixel_um": 6.9,
+    "res_w": 720,
+    "res_h": 540,
+    "res_text": "720x540",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.39",
+    "camera_count": 12,
+    "brands": "大华/华睿",
+    "series": "A; AE; APro",
+    "camera_models": "大华/华睿:A7040CG000; 大华/华睿:A7040CK402; 大华/华睿:A7040MG000; 大华/华睿:A7040MK402; 大华/华睿:AE7040CG010; 大华/华睿:AE7040CG010-NOPOE; 大华/华睿:AE7040MG010; 大华/华睿:AE7040MG010-NOPOE; 大华/华睿:AH7040CG000; 大华/华睿:AH7040CU000; 大华/华睿:AH7040MG000; 大华/华睿:AH7040MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7040CG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 300.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4548"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7040CK402",
+        "series": "A",
+        "interface": "CameraLink",
+        "fps": 349.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3955"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7040MG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 300.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4549"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7040MK402",
+        "series": "A",
+        "interface": "CameraLink",
+        "fps": 349.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3954"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7040CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 300.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4552"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7040CG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 300.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4587"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7040MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 300.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4553"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7040MG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 300.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4586"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7040CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 310.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5290"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7040CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 525.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5382"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7040MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 310.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5289"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7040MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 525.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5381"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2.3",
+    "pixel_um": 3.2,
+    "res_w": 9280,
+    "res_h": 6992,
+    "res_text": "9280x6992",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "64.89; 65.41",
+    "camera_count": 11,
+    "brands": "大华/华睿",
+    "series": "AX",
+    "camera_models": "大华/华睿:AX0657MP4-150; 大华/华睿:AX5F57CG250; 大华/华睿:AX5F57CK250; 大华/华睿:AX5F57CP050; 大华/华睿:AX5F57CT250; 大华/华睿:AX5F57CX250; 大华/华睿:AX5F57MG250; 大华/华睿:AX5F57MK250; 大华/华睿:AX5F57MP050; 大华/华睿:AX5F57MT250; 大华/华睿:AX5F57MX250",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AX0657MP4-150",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 65.41,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5355"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5F57CG250",
+        "series": "AX",
+        "interface": "GigE",
+        "fps": 1.7,
+        "color": "Color",
+        "mp": 65.41,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3975"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5F57CK250",
+        "series": "AX",
+        "interface": "CameraLink",
+        "fps": 12.5,
+        "color": "Color",
+        "mp": 64.89,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3990"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5F57CP050",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 65.41,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4008"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5F57CT250",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 17.4,
+        "color": "Color",
+        "mp": 65.41,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=111"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5F57CX250",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 31.0,
+        "color": "Color",
+        "mp": 65.41,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4006"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5F57MG250",
+        "series": "AX",
+        "interface": "GigE",
+        "fps": 1.7,
+        "color": "Mono",
+        "mp": 65.41,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=115"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5F57MK250",
+        "series": "AX",
+        "interface": "CameraLink",
+        "fps": 12.5,
+        "color": "Mono",
+        "mp": 64.89,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=112"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5F57MP050",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 65.41,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=439"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5F57MT250",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 17.4,
+        "color": "Mono",
+        "mp": 65.41,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=116"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5F57MX250",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 31.0,
+        "color": "Mono",
+        "mp": 65.41,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=425"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX430",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.7",
+    "pixel_um": 4.5,
+    "res_w": 1624,
+    "res_h": 1240,
+    "res_text": "1624x1240",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.01",
+    "camera_count": 11,
+    "brands": "大华/华睿",
+    "series": "A; AE; APro",
+    "camera_models": "大华/华睿:A5200CG000; 大华/华睿:A5200MG000; 大华/华睿:A5200MU000; 大华/华睿:AE5200CG010; 大华/华睿:AE5200CG010-NOPOE; 大华/华睿:AE5200MG010; 大华/华睿:AE5200MG010-NOPOE; 大华/华睿:AH5200CG000; 大华/华睿:AH5200CU000; 大华/华睿:AH5200MG000; 大华/华睿:AH5200MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A5200CG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4450"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5200MG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4451"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5200MU000",
+        "series": "A",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Mono",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3927"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5200CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4560"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5200CG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4584"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5200MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4561"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5200MG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4585"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5200CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5304"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5200CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Color",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5391"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5200MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5303"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5200MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 89.0,
+        "color": "Mono",
+        "mp": 2.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5390"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX265",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.15",
+    "camera_count": 9,
+    "brands": "大华/华睿",
+    "series": "A; AE; APro",
+    "camera_models": "大华/华睿:A7300CG30; 大华/华睿:A7300CU001; 大华/华睿:A7300MG30; 大华/华睿:AE7300CG010; 大华/华睿:AE7300CG010-NOPOE; 大华/华睿:AE7300MG010; 大华/华睿:AE7300MG010-NOPOE; 大华/华睿:AH7300CG000; 大华/华睿:AH7300MG000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7300CG30",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4534"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7300CU001",
+        "series": "A",
+        "interface": "USB3",
+        "fps": 55.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4497"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7300MG30",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4535"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7300CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4558"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7300CG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4582"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7300MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4559"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7300MG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4583"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7300CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5539"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7300MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5538"
+      }
+    ]
+  },
+  {
+    "sensor": "定制",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 2.5,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.58; 46.33; 46.72; 49.06",
+    "camera_count": 9,
+    "brands": "大华/华睿",
+    "series": "A; AX",
+    "camera_models": "大华/华睿:A9A27CX703; 大华/华睿:A9A27MX703; 大华/华睿:AX5E07CG250; 大华/华睿:AX5E07CK250; 大华/华睿:AX5E07CT250; 大华/华睿:AX5E07MG250; 大华/华睿:AX5E07MK250; 大华/华睿:AX5E07MT250; 大华/华睿:AX5E07MX250",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A9A27CX703",
+        "series": "A",
+        "interface": "CXP-6",
+        "fps": 85.0,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5044"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A9A27MX703",
+        "series": "A",
+        "interface": "CXP-6",
+        "fps": 85.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4521"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5E07CG250",
+        "series": "AX",
+        "interface": "GigE",
+        "fps": 2.6,
+        "color": "Color",
+        "mp": 46.72,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4002"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5E07CK250",
+        "series": "AX",
+        "interface": "CameraLink",
+        "fps": 17.5,
+        "color": "Color",
+        "mp": 46.33,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4001"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5E07CT250",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 17.4,
+        "color": "Color",
+        "mp": 49.06,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4491"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5E07MG250",
+        "series": "AX",
+        "interface": "GigE",
+        "fps": 2.6,
+        "color": "Mono",
+        "mp": 46.72,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=110"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5E07MK250",
+        "series": "AX",
+        "interface": "CameraLink",
+        "fps": 17.5,
+        "color": "Mono",
+        "mp": 46.33,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=113"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5E07MT250",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 17.4,
+        "color": "Mono",
+        "mp": 49.06,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4485"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5E07MX250",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 44.0,
+        "color": "Mono",
+        "mp": 46.72,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3977"
+      }
+    ]
+  },
+  {
+    "sensor": "/",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.31; 2.46; 5.01",
+    "camera_count": 8,
+    "brands": "大华/华睿",
+    "series": "AE; APro",
+    "camera_models": "大华/华睿:AE3139CG010; 大华/华睿:AE3139MG010; 大华/华睿:AE5137MG010; 大华/华睿:AE5207MG010; 大华/华睿:AE5508CG000; 大华/华睿:AE5508MG000; 大华/华睿:AH5508CU000; 大华/华睿:AH5508MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AE3139CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4501"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3139MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4502"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5137MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4424"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5207MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "Mono",
+        "mp": 2.46,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4409"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5508CG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5257"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5508MG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 23.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5256"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5508CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5424"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5508MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5423"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV12000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "APS-LIKE",
+    "pixel_um": 5.5,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.58",
+    "camera_count": 8,
+    "brands": "大华/华睿",
+    "series": "AX; 面阵",
+    "camera_models": "大华/华睿:AX5A22CX050; 大华/华睿:AX5A22CX060; 大华/华睿:AX5A22CX340; 大华/华睿:AX5A22MP050; 大华/华睿:AX5A22MX050; 大华/华睿:AX5A22MX060; 大华/华睿:AX5A22MX340; 大华/华睿:MV-AX5A22CX050",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AX5A22CX050",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 188.0,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3982"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5A22CX060",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 188.0,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3986"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5A22CX340",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 188.0,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3983"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5A22MP050",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 330.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3991"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5A22MX050",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 188.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=435"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5A22MX060",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 188.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=434"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5A22MX340",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 188.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=437"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "MV-AX5A22CX050",
+        "series": "面阵",
+        "interface": "CXP-6",
+        "fps": 188.0,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5687"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2424",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": null,
+    "pixel_um": 2.4,
+    "res_w": 5472,
+    "res_h": 3648,
+    "res_text": "5472x3648",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "19.96; 24.64",
+    "camera_count": 8,
+    "brands": "大华/华睿",
+    "series": "APro",
+    "camera_models": "大华/华睿:AH3B07CG000; 大华/华睿:AH3B07CU000; 大华/华睿:AH3B07MG000; 大华/华睿:AH3B07MU000; 大华/华睿:AH3B47CG000; 大华/华睿:AH3B47CU000; 大华/华睿:AH3B47MG000; 大华/华睿:AH3B47MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B07CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5873"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B07CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 19.2,
+        "color": "Color",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5875"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B07MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 6.0,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5872"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B07MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 19.2,
+        "color": "Mono",
+        "mp": 19.96,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5874"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B47CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 4.9,
+        "color": "Color",
+        "mp": 24.64,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5869"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B47CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 15.4,
+        "color": "Color",
+        "mp": 24.64,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5871"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B47MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 4.9,
+        "color": "Mono",
+        "mp": 24.64,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5868"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B47MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 15.4,
+        "color": "Mono",
+        "mp": 24.64,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5870"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX249",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 8,
+    "brands": "大华/华睿",
+    "series": "A; AE; APro",
+    "camera_models": "大华/华睿:A7200CG30; 大华/华睿:A7200CU001; 大华/华睿:A7200MG30; 大华/华睿:A7200MU001; 大华/华睿:AE7200CG010; 大华/华睿:AE7200MG010; 大华/华睿:AH7200CG000; 大华/华睿:AH7200MG000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7200CG30",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=96"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7200CU001",
+        "series": "A",
+        "interface": "USB3",
+        "fps": 38.7,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4357"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7200MG30",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=86"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7200MU001",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 38.7,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=136"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7200CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4556"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7200MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 38.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4557"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7200CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 40.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5682"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7200MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 40.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5681"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3412",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1.1''",
+    "pixel_um": 3.4,
+    "res_w": 4096,
+    "res_h": 3008,
+    "res_text": "4096x3008",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.32; 12.58",
+    "camera_count": 7,
+    "brands": "大华/华睿",
+    "series": "APro; AX",
+    "camera_models": "大华/华睿:AH5A27CG000; 大华/华睿:AH5A27CU000; 大华/华睿:AH5A27MG000; 大华/华睿:AH5A27MU000; 大华/华睿:AX0127MP1-000; 大华/华睿:AX0127MP2-000; 大华/华睿:AX0127MX2-000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AH5A27CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 9.6,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5554"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5A27CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 30.7,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5794"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5A27MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 9.6,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5553"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5A27MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 30.7,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5793"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX0127MP1-000",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 94.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5363"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX0127MP2-000",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 151.0,
+        "color": "Mono",
+        "mp": 12.32,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5736"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX0127MX2-000",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 94.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5362"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX252",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.8",
+    "pixel_um": 3.45,
+    "res_w": 2048,
+    "res_h": 1536,
+    "res_text": "2048x1536",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "3.15",
+    "camera_count": 7,
+    "brands": "大华/华睿",
+    "series": "A; AB",
+    "camera_models": "大华/华睿:A7300CU90; 大华/华睿:A7300MK200; 大华/华睿:A7300MU90; 大华/华睿:AB7300CU000; 大华/华睿:AB7300CU102; 大华/华睿:AB7300MU000; 大华/华睿:AB7300MU102",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7300CU90",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=152"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7300MK200",
+        "series": "A",
+        "interface": "CameraLink",
+        "fps": 188.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=170"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7300MU90",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=130"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7300CU000",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4857"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7300CU102",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4475"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7300MU000",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4858"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7300MU102",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 3.15,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3706"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX267",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "8.85",
+    "camera_count": 7,
+    "brands": "大华/华睿",
+    "series": "A; APro",
+    "camera_models": "大华/华睿:A7900CG13; 大华/华睿:A7900MG13; 大华/华睿:A7900MU201; 大华/华睿:AH7900CG000; 大华/华睿:AH7900CU000; 大华/华睿:AH7900MG000; 大华/华睿:AH7900MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7900CG13",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Color",
+        "mp": 8.85,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=87"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7900MG13",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=97"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7900MU201",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 32.0,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=139"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7900CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 13.7,
+        "color": "Color",
+        "mp": 8.85,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5294"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7900CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 41.6,
+        "color": "Color",
+        "mp": 8.85,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5378"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7900MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 13.7,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5293"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7900MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 41.6,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5377"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX4002",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1/1.7''",
+    "pixel_um": 4.0,
+    "res_w": 2048,
+    "res_h": 1200,
+    "res_text": "2048x1200",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.46",
+    "camera_count": 6,
+    "brands": "大华/华睿",
+    "series": "AE; APro",
+    "camera_models": "大华/华睿:AE5207CG000; 大华/华睿:AE5207MG000; 大华/华睿:AH5207CG000; 大华/华睿:AH5207CU000; 大华/华睿:AH5207MG000; 大华/华睿:AH5207MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AE5207CG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "Color",
+        "mp": 2.46,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5328"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5207MG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "Mono",
+        "mp": 2.46,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5327"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5207CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 49.0,
+        "color": "Color",
+        "mp": 2.46,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5387"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5207CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 2.46,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5370"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5207MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 49.0,
+        "color": "Mono",
+        "mp": 2.46,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5386"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5207MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 2.46,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5369"
+      }
+    ]
+  },
+  {
+    "sensor": "Gpixel",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "26.21",
+    "camera_count": 6,
+    "brands": "大华/华睿",
+    "series": "A; APro",
+    "camera_models": "大华/华睿:A5B57CG200; 大华/华睿:A5B57CU200; 大华/华睿:A5B57MG200; 大华/华睿:A5B57MK200; 大华/华睿:A5B57MU200; 大华/华睿:AH5B57MV200",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A5B57CG200",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=82"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5B57CU200",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 14.0,
+        "color": "Color",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3740"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5B57MG200",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 4.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=57"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5B57MK200",
+        "series": "A",
+        "interface": "CameraLink",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3951"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5B57MU200",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 14.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=140"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5B57MV200",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 26.21,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5429"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX174",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1.2",
+    "pixel_um": 5.86,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 6,
+    "brands": "大华/华睿",
+    "series": "A; AB",
+    "camera_models": "大华/华睿:A7200CU130; 大华/华睿:A7200MU130; 大华/华睿:AB7200CU000; 大华/华睿:AB7200CU102; 大华/华睿:AB7200MU000; 大华/华睿:AB7200MU102",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7200CU130",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 164.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=151"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7200MU130",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 164.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=129"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7200CU000",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 164.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4634"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7200CU102",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 164.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4476"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7200MU000",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 164.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4635"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB7200MU102",
+        "series": "AB",
+        "interface": "USB3",
+        "fps": 164.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4472"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX250",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.45,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 6,
+    "brands": "大华/华睿",
+    "series": "A; APro",
+    "camera_models": "大华/华睿:A7500CK200; 大华/华睿:A7500CU75; 大华/华睿:A7500MK200; 大华/华睿:A7500MU75; 大华/华睿:AH7500CU075; 大华/华睿:AH7500MU075",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7500CK200",
+        "series": "A",
+        "interface": "CameraLink",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=171"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7500CU75",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 75.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=149"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7500MK200",
+        "series": "A",
+        "interface": "CameraLink",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=169"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7500MU75",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 75.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=128"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7500CU075",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 75.2,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5783"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7500MU075",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 75.2,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5782"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX296",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9",
+    "pixel_um": 3.45,
+    "res_w": 1440,
+    "res_h": 1080,
+    "res_text": "1440x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.56",
+    "camera_count": 6,
+    "brands": "大华/华睿",
+    "series": "A; AE; APro",
+    "camera_models": "大华/华睿:A7160CG011; 大华/华睿:A7160MG001; 大华/华睿:AE7160CG001; 大华/华睿:AE7160MG001; 大华/华睿:AH7160CG001; 大华/华睿:AH7160MG001",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7160CG011",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 64.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4540"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7160MG001",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 65.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4626"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7160CG001",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 65.0,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5103"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7160MG001",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 65.0,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5102"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7160CG001",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 65.2,
+        "color": "Color",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5537"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7160MG001",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 65.2,
+        "color": "Mono",
+        "mp": 1.56,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5536"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX3405",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.4,
+    "res_w": 2448,
+    "res_h": 2048,
+    "res_text": "2448x2048",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.01",
+    "camera_count": 5,
+    "brands": "大华/华睿",
+    "series": "APro; AX",
+    "camera_models": "大华/华睿:AH5507CG000; 大华/华睿:AH5507CU000; 大华/华睿:AH5507MG000; 大华/华睿:AH5507MU000; 大华/华睿:AX0057MX1-000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AH5507CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 24.2,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5915"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5507CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": "Color",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5917"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5507MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 24.2,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5914"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH5507MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 77.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5916"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX0057MX1-000",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 118.0,
+        "color": "Mono",
+        "mp": 5.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5361"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX297",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.9",
+    "pixel_um": 6.9,
+    "res_w": 720,
+    "res_h": 520,
+    "res_text": "720x520",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.37; 0.39",
+    "camera_count": 5,
+    "brands": "大华/华睿",
+    "series": "A; AE; APro",
+    "camera_models": "大华/华睿:A7040MG001; 大华/华睿:AE7040CG001; 大华/华睿:AE7040MG001; 大华/华睿:AH7040CG001; 大华/华睿:AH7040MG001",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7040MG001",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 123.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4633"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7040CG001",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 123.0,
+        "color": "Color",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5104"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7040MG001",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 123.0,
+        "color": "Mono",
+        "mp": 0.39,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5105"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7040CG001",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 125.2,
+        "color": "Color",
+        "mp": 0.37,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5507"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7040MG001",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 125.2,
+        "color": "Mono",
+        "mp": 0.37,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5506"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX411",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "66.7mm",
+    "pixel_um": 3.76,
+    "res_w": 14160,
+    "res_h": 10640,
+    "res_text": "14160x10640",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "150.66; 151.0; 604.01",
+    "camera_count": 5,
+    "brands": "大华/华睿",
+    "series": "AX",
+    "camera_models": "大华/华睿:AX7Q00MK470; 大华/华睿:AX7Q10CX470; 大华/华睿:AX7Q10MX470; 大华/华睿:AX7Q10MX670E; 大华/华睿:AX7Q10MX770",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AX7Q00MK470",
+        "series": "AX",
+        "interface": "CameraLink",
+        "fps": 5.1,
+        "color": "Mono",
+        "mp": 150.66,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3989"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX7Q10CX470",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 6.1,
+        "color": "Color",
+        "mp": 151.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4003"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX7Q10MX470",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 6.1,
+        "color": "Mono",
+        "mp": 151.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=432"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX7Q10MX670E",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 1.55,
+        "color": "Mono",
+        "mp": 604.01,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5734"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX7Q10MX770",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 6.2,
+        "color": "Mono",
+        "mp": 151.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3715"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON 2000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.8,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 5,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A5201CG50; 大华/华睿:A5201CU150; 大华/华睿:A5201MG50; 大华/华睿:A5201MG50-NIR; 大华/华睿:A5201MU150",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A5201CG50",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=80"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5201CU150",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=145"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5201MG50",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=56"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5201MG50-NIR",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 50.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4398"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5201MU150",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=124"
+      }
+    ]
+  },
+  {
+    "sensor": "-",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 4.0,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.31; 2.46",
+    "camera_count": 4,
+    "brands": "大华/华睿",
+    "series": "AE",
+    "camera_models": "大华/华睿:AE5137CG010; 大华/华睿:AE5207CG010; 大华/华睿:AE5207CG010-NOPOE; 大华/华睿:AE5207MG010-NOPOE",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AE5137CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4704"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5207CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "Color",
+        "mp": 2.46,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4625"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5207CG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "Color",
+        "mp": 2.46,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4640"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE5207MG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 48.0,
+        "color": "Mono",
+        "mp": 2.46,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4580"
+      }
+    ]
+  },
+  {
+    "sensor": "AR2020",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/1.8''",
+    "pixel_um": 1.4,
+    "res_w": 5120,
+    "res_h": 3840,
+    "res_text": "5120x3840",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "19.66",
+    "camera_count": 4,
+    "brands": "大华/华睿",
+    "series": "APro",
+    "camera_models": "大华/华睿:AH3B01CG000; 大华/华睿:AH3B01CU000; 大华/华睿:AH3B01MG000; 大华/华睿:AH3B01MU000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B01CG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Color",
+        "mp": 19.66,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5471"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B01CU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 19.6,
+        "color": "Color",
+        "mp": 19.66,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5527"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B01MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Mono",
+        "mp": 19.66,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5470"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH3B01MU000",
+        "series": "APro",
+        "interface": "USB3",
+        "fps": 19.6,
+        "color": "Mono",
+        "mp": 19.66,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5526"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX32152",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "53.0 mm × 29.4 mm",
+    "pixel_um": 3.2,
+    "res_w": 16544,
+    "res_h": 9200,
+    "res_text": "16544x9200",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "152.2",
+    "camera_count": 4,
+    "brands": "大华/华睿",
+    "series": "AX",
+    "camera_models": "大华/华睿:AX7Q27CP470; 大华/华睿:AX7Q27CT470; 大华/华睿:AX7Q27MP470; 大华/华睿:AX7Q27MT470",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AX7Q27CP470",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 16.0,
+        "color": "Color",
+        "mp": 152.2,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4935"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX7Q27CT470",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 7.76,
+        "color": "Color",
+        "mp": 152.2,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4753"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX7Q27MP470",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 16.0,
+        "color": "Mono",
+        "mp": 152.2,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4749"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX7Q27MT470",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 7.76,
+        "color": "Mono",
+        "mp": 152.2,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4752"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX253",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1",
+    "pixel_um": 3.45,
+    "res_w": 4096,
+    "res_h": 3000,
+    "res_text": "4096x3000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.29",
+    "camera_count": 4,
+    "brands": "大华/华睿",
+    "series": "A; AX",
+    "camera_models": "大华/华睿:A7A20CU30; 大华/华睿:A7A20MU30; 大华/华睿:AX7A20CT250; 大华/华睿:AX7A20MT250",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7A20CU30",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 30.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=155"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7A20MU30",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 30.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=133"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX7A20CT250",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 68.0,
+        "color": "Color",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3974"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX7A20MT250",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 68.0,
+        "color": "Mono",
+        "mp": 12.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4004"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX342",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "APS-C",
+    "pixel_um": 3.45,
+    "res_w": 6240,
+    "res_h": 4848,
+    "res_text": "6240x4848",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "30.25; 31.36",
+    "camera_count": 4,
+    "brands": "大华/华睿",
+    "series": "AX",
+    "camera_models": "大华/华睿:AX7C10CG250; 大华/华睿:AX7C10CK250; 大华/华睿:AX7C10MG250; 大华/华睿:AX7C10MK250",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AX7C10CG250",
+        "series": "AX",
+        "interface": "GigE",
+        "fps": 3.6,
+        "color": "Color",
+        "mp": 31.36,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=120"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX7C10CK250",
+        "series": "AX",
+        "interface": "CameraLink",
+        "fps": 24.8,
+        "color": "Color",
+        "mp": 30.25,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3880"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX7C10MG250",
+        "series": "AX",
+        "interface": "GigE",
+        "fps": 3.6,
+        "color": "Mono",
+        "mp": 31.36,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=119"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX7C10MK250",
+        "series": "AX",
+        "interface": "CameraLink",
+        "fps": 24.8,
+        "color": "Mono",
+        "mp": 30.25,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3980"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON 300",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/4\"",
+    "pixel_um": 4.8,
+    "res_w": 640,
+    "res_h": 480,
+    "res_text": "640x480",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.31",
+    "camera_count": 4,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A5031CG300; 大华/华睿:A5031CU815; 大华/华睿:A5031MG300; 大华/华睿:A5031MU815",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A5031CG300",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 300.0,
+        "color": "Color",
+        "mp": 0.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=79"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5031CU815",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 815.0,
+        "color": "Color",
+        "mp": 0.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=143"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5031MG300",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 300.0,
+        "color": "Mono",
+        "mp": 0.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=78"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5031MU815",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 815.0,
+        "color": "Mono",
+        "mp": 0.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=122"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON 500",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3.6",
+    "pixel_um": 4.8,
+    "res_w": 800,
+    "res_h": 600,
+    "res_text": "800x600",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.48",
+    "camera_count": 4,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A5051CG200; 大华/华睿:A5051CU545; 大华/华睿:A5051MG200; 大华/华睿:A5051MU545",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A5051CG200",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 200.0,
+        "color": "Color",
+        "mp": 0.48,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=76"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5051CU545",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 545.0,
+        "color": "Color",
+        "mp": 0.48,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=142"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5051MG200",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 200.0,
+        "color": "Mono",
+        "mp": 0.48,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=75"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5051MU545",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 545.0,
+        "color": "Mono",
+        "mp": 0.48,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=121"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON 5000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1\"",
+    "pixel_um": 4.8,
+    "res_w": 2592,
+    "res_h": 2048,
+    "res_text": "2592x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.31",
+    "camera_count": 4,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A5501CG20; 大华/华睿:A5501CU60; 大华/华睿:A5501MG20; 大华/华睿:A5501MU60",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A5501CG20",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": "Color",
+        "mp": 5.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=77"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5501CU60",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 60.0,
+        "color": "Color",
+        "mp": 5.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=146"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5501MG20",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 20.0,
+        "color": "Mono",
+        "mp": 5.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=215"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5501MU60",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 60.0,
+        "color": "Mono",
+        "mp": 5.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=125"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS12000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "1\"",
+    "pixel_um": 3.2,
+    "res_w": 4096,
+    "res_h": 3072,
+    "res_text": "4096x3072",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "12.58",
+    "camera_count": 4,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A7A21CG200; 大华/华睿:A7A21MG200; 大华/华睿:A7A21MK200; 大华/华睿:A7A21MU200",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7A21CG200",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Color",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3969"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7A21MG200",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 9.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3968"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7A21MK200",
+        "series": "A",
+        "interface": "CameraLink",
+        "fps": 56.0,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3957"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A7A21MU200",
+        "series": "A",
+        "interface": "USB3",
+        "fps": 28.6,
+        "color": "Mono",
+        "mp": 12.58,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4014"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS5000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": "2/3\"",
+    "pixel_um": 3.2,
+    "res_w": 2592,
+    "res_h": 2048,
+    "res_text": "2592x2048",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.31",
+    "camera_count": 4,
+    "brands": "大华/华睿",
+    "series": "AE",
+    "camera_models": "大华/华睿:AE7501CG010; 大华/华睿:AE7501CG010-NOPOE; 大华/华睿:AE7501MG010; 大华/华睿:AE7501MG010-NOPOE",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AE7501CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4503"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7501CG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Color",
+        "mp": 5.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4578"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7501MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4504"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7501MG010-NOPOE",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 22.0,
+        "color": "Mono",
+        "mp": 5.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4579"
+      }
+    ]
+  },
+  {
+    "sensor": "--",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.31",
+    "camera_count": 2,
+    "brands": "大华/华睿",
+    "series": "AE",
+    "camera_models": "大华/华睿:AE3139CG000; 大华/华睿:AE3139MG000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AE3139CG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5263"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE3139MG000",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5262"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2509",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "2/3\"",
+    "pixel_um": 2.5,
+    "res_w": 4192,
+    "res_h": 2160,
+    "res_text": "4192x2160",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "9.05; 9.07",
+    "camera_count": 2,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A5907MG200; 大华/华睿:A9907MX703",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A5907MG200",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 11.0,
+        "color": "Mono",
+        "mp": 9.07,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4017"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A9907MX703",
+        "series": "A",
+        "interface": "CXP-6",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 9.05,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4520"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2518",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1\"",
+    "pixel_um": 2.5,
+    "res_w": 4496,
+    "res_h": 4096,
+    "res_text": "4496x4096",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "18.42",
+    "camera_count": 2,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A9A87CX703; 大华/华睿:A9A87MX703",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A9A87CX703",
+        "series": "A",
+        "interface": "CXP-6",
+        "fps": 64.0,
+        "color": "Color",
+        "mp": 18.42,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5511"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A9A87MX703",
+        "series": "A",
+        "interface": "CXP-6",
+        "fps": 64.0,
+        "color": "Mono",
+        "mp": 18.42,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4522"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX32103",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "46.6 mm",
+    "pixel_um": 3.2,
+    "res_w": 11264,
+    "res_h": 9200,
+    "res_text": "11264x9200",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "103.63",
+    "camera_count": 2,
+    "brands": "大华/华睿",
+    "series": "AX",
+    "camera_models": "大华/华睿:AX1037MP4-450; 大华/华睿:AX5K37MT250",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AX1037MP4-450",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 24.8,
+        "color": "Mono",
+        "mp": 103.63,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5737"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX5K37MT250",
+        "series": "AX",
+        "interface": "10GigE",
+        "fps": 11.25,
+        "color": "Mono",
+        "mp": 103.63,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4479"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX392",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2.3",
+    "pixel_um": 3.45,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 2,
+    "brands": "大华/华睿",
+    "series": "AE",
+    "camera_models": "大华/华睿:AE7230CG010; 大华/华睿:AE7230MG010",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AE7230CG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5753"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AE7230MG010",
+        "series": "AE",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5754"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX540",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.2",
+    "pixel_um": 2.74,
+    "res_w": 5328,
+    "res_h": 4608,
+    "res_text": "5328x4608",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "24.55",
+    "camera_count": 2,
+    "brands": "大华/华睿",
+    "series": "APro",
+    "camera_models": "大华/华睿:AH7B4ACG000; 大华/华睿:AH7B4AMG000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AH7B4ACG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 4.9,
+        "color": "Color",
+        "mp": 24.55,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5349"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7B4AMG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 4.9,
+        "color": "Mono",
+        "mp": 24.55,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5348"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX541",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1.1",
+    "pixel_um": 2.74,
+    "res_w": 4504,
+    "res_h": 4504,
+    "res_text": "4504x4504",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "20.29",
+    "camera_count": 2,
+    "brands": "大华/华睿",
+    "series": "APro",
+    "camera_models": "大华/华睿:AH7B0ACG000; 大华/华睿:AH7B0AMG000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AH7B0ACG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Color",
+        "mp": 20.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5347"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AH7B0AMG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 5.9,
+        "color": "Mono",
+        "mp": 20.29,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5346"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX811",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "64.84 mm",
+    "pixel_um": 2.81,
+    "res_w": 19200,
+    "res_h": 12800,
+    "res_text": "19200x12800",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "245.76",
+    "camera_count": 2,
+    "brands": "大华/华睿",
+    "series": "AX",
+    "camera_models": "大华/华睿:AX2450CP4-670-F; 大华/华睿:AX2450MP4-670-F",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AX2450CP4-670-F",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 12.4,
+        "color": "Color",
+        "mp": 245.76,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5595"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AX2450MP4-670-F",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 12.4,
+        "color": "Mono",
+        "mp": 245.76,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5594"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON 480",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3.6",
+    "pixel_um": 4.8,
+    "res_w": 800,
+    "res_h": 600,
+    "res_text": "800x600",
+    "shutter_variants": "Global",
+    "color_variants": "Mono",
+    "mp_variants": "0.48",
+    "camera_count": 2,
+    "brands": "大华/华睿",
+    "series": "AB; 面阵",
+    "camera_models": "大华/华睿:05MG; 大华/华睿:AB3051MG023",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "05MG",
+        "series": "面阵",
+        "interface": "GigE",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 0.48,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=214"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "AB3051MG023",
+        "series": "AB",
+        "interface": "GigE",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 0.48,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=452"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON2000",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "2/3\"",
+    "pixel_um": 4.8,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.3",
+    "camera_count": 2,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A5201CK402; 大华/华睿:A5201MK402",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A5201CK402",
+        "series": "A",
+        "interface": "CameraLink",
+        "fps": 37.8,
+        "color": "Color",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3943"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A5201MK402",
+        "series": "A",
+        "interface": "CameraLink",
+        "fps": 25.4,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3942"
+      }
+    ]
+  },
+  {
+    "sensor": "PYTHON480",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/3.6",
+    "pixel_um": 4.8,
+    "res_w": 800,
+    "res_h": 600,
+    "res_text": "800x600",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "0.48",
+    "camera_count": 2,
+    "brands": "大华/华睿",
+    "series": "面阵",
+    "camera_models": "大华/华睿:05CG-E; 大华/华睿:05MG-E",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "05CG-E",
+        "series": "面阵",
+        "interface": "GigE",
+        "fps": 120.0,
+        "color": "Color",
+        "mp": 0.48,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=62"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "05MG-E",
+        "series": "面阵",
+        "interface": "GigE",
+        "fps": 120.0,
+        "color": "Mono",
+        "mp": 0.48,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3923"
+      }
+    ]
+  },
+  {
+    "sensor": "—",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 4.8,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.31",
+    "camera_count": 2,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A3139CG000; 大华/华睿:A3139MG000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A3139CG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Color",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4413"
+      },
+      {
+        "brand": "大华/华睿",
+        "model": "A3139MG000",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4412"
+      }
+    ]
+  },
+  {
+    "sensor": "CMV4000",
+    "chip_vendor_guess": "ams/CMOSIS",
+    "optical_format": "1\"",
+    "pixel_um": 5.5,
+    "res_w": 2048,
+    "res_h": 2048,
+    "res_text": "2048x2048",
+    "shutter_variants": "Global",
+    "color_variants": "Color",
+    "mp_variants": "4.19",
+    "camera_count": 1,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A5402CU90",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A5402CU90",
+        "series": "A",
+        "interface": "USB3.0",
+        "fps": 90.0,
+        "color": "Color",
+        "mp": 4.19,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=147"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX2505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "1/2\"",
+    "pixel_um": 2.5,
+    "res_w": 2592,
+    "res_h": 2160,
+    "res_text": "2592x2160",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "5.6",
+    "camera_count": 1,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A9507MX703",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A9507MX703",
+        "series": "A",
+        "interface": "CXP-6",
+        "fps": 210.0,
+        "color": "Mono",
+        "mp": 5.6,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4519"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4521",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "APS-C",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 4096,
+    "res_text": "5120x4096",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "20.97",
+    "camera_count": 1,
+    "brands": "大华/华睿",
+    "series": "AX",
+    "camera_models": "大华/华睿:AX5B17MP050",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AX5B17MP050",
+        "series": "AX",
+        "interface": "CXP",
+        "fps": 219.0,
+        "color": "Mono",
+        "mp": 20.97,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4007"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX990",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/2\"",
+    "pixel_um": 5.0,
+    "res_w": 1280,
+    "res_h": 1024,
+    "res_text": "1280x1024",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "1.31",
+    "camera_count": 1,
+    "brands": "大华/华睿",
+    "series": "APro",
+    "camera_models": "大华/华睿:AHS130MG000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AHS130MG000",
+        "series": "APro",
+        "interface": "GigE",
+        "fps": 92.0,
+        "color": "Mono",
+        "mp": 1.31,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5628"
+      }
+    ]
+  },
+  {
+    "sensor": "IMX992",
+    "chip_vendor_guess": "Sony",
+    "optical_format": "1/1,4''",
+    "pixel_um": 3.45,
+    "res_w": 2560,
+    "res_h": 2048,
+    "res_text": "2560x2048",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "5.24",
+    "camera_count": 1,
+    "brands": "大华/华睿",
+    "series": "APro",
+    "camera_models": "大华/华睿:AHS500MP000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AHS500MP000",
+        "series": "APro",
+        "interface": "CXP",
+        "fps": 132.1,
+        "color": "Mono",
+        "mp": 5.24,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=5856"
+      }
+    ]
+  },
+  {
+    "sensor": "IM×411",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.76,
+    "res_w": 14192,
+    "res_h": 10640,
+    "res_text": "14192x10640",
+    "shutter_variants": "",
+    "color_variants": "Color",
+    "mp_variants": "151.0",
+    "camera_count": 1,
+    "brands": "大华/华睿",
+    "series": "AX",
+    "camera_models": "大华/华睿:AX7Q10CX770",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AX7Q10CX770",
+        "series": "AX",
+        "interface": "CXP-6",
+        "fps": 6.2,
+        "color": "Color",
+        "mp": 151.0,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=4015"
+      }
+    ]
+  },
+  {
+    "sensor": "MT9J003",
+    "chip_vendor_guess": "onsemi",
+    "optical_format": "1/2.3",
+    "pixel_um": 1.67,
+    "res_w": 3840,
+    "res_h": 2748,
+    "res_text": "3840x2748",
+    "shutter_variants": "Rolling",
+    "color_variants": "Mono",
+    "mp_variants": "10.55",
+    "camera_count": 1,
+    "brands": "大华/华睿",
+    "series": "AB",
+    "camera_models": "大华/华睿:AB3A04MG000",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "AB3A04MG000",
+        "series": "AB",
+        "interface": "GigE",
+        "fps": 10.0,
+        "color": "Mono",
+        "mp": 10.55,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=450"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS2000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.2,
+    "res_w": 1920,
+    "res_h": 1200,
+    "res_text": "1920x1200",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "2.3",
+    "camera_count": 1,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A7201MG010",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7201MG010",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 52.0,
+        "color": "Mono",
+        "mp": 2.3,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3884"
+      }
+    ]
+  },
+  {
+    "sensor": "XGS8000",
+    "chip_vendor_guess": "Unknown",
+    "optical_format": null,
+    "pixel_um": 3.2,
+    "res_w": 4096,
+    "res_h": 2160,
+    "res_text": "4096x2160",
+    "shutter_variants": "",
+    "color_variants": "Mono",
+    "mp_variants": "8.85",
+    "camera_count": 1,
+    "brands": "大华/华睿",
+    "series": "A",
+    "camera_models": "大华/华睿:A7801MG400",
+    "sources": "irayple.com/productListNew?id=106",
+    "cameras": [
+      {
+        "brand": "大华/华睿",
+        "model": "A7801MG400",
+        "series": "A",
+        "interface": "GigE",
+        "fps": 13.0,
+        "color": "Mono",
+        "mp": 8.85,
+        "url": "https://www.irayple.com/cn/product/vision/detail?id=3967"
+      }
+    ]
+  }
+]

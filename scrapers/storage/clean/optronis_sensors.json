@@ -1,0 +1,553 @@
+[
+  {
+    "sensor": "GMAX3265",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "37.36 mm",
+    "pixel_um": 3.2,
+    "res_w": 9344,
+    "res_h": 7000,
+    "res_text": "9344x7000",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "65.0",
+    "camera_count": 8,
+    "brands": "OPTRONIS",
+    "series": "Cyclone; CycloneFiber; CyclonePlus",
+    "camera_models": "OPTRONIS:Cyclone-65-70-C; OPTRONIS:Cyclone-65-70-M; OPTRONIS:CycloneFiber-65-C; OPTRONIS:CycloneFiber-65-M; OPTRONIS:CyclonePlus-65-C; OPTRONIS:CyclonePlus-65-M; OPTRONIS:CyclonePlus-65LS-C; OPTRONIS:CyclonePlus-65LS-M",
+    "sources": "optronis.com/en/machine-vision+detail",
+    "cameras": [
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-65-70-C",
+        "series": "Cyclone",
+        "interface": "CXP12",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://optronis.com/en/products/cyclone-65-70/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-65-70-M",
+        "series": "Cyclone",
+        "interface": "CXP12",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://optronis.com/en/products/cyclone-65-70/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CycloneFiber-65-C",
+        "series": "CycloneFiber",
+        "interface": "CXP-over-Fiber",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://optronis.com/en/products/cyclonefiber-65/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CycloneFiber-65-M",
+        "series": "CycloneFiber",
+        "interface": "CXP-over-Fiber",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://optronis.com/en/products/cyclonefiber-65/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-65-C",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://optronis.com/en/products/cycloneplus-65/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-65-M",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://optronis.com/en/products/cycloneplus-65/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-65LS-C",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 71.0,
+        "color": "Color",
+        "mp": 65.0,
+        "url": "https://optronis.com/en/products/cycloneplus-65/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-65LS-M",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 71.0,
+        "color": "Mono",
+        "mp": 65.0,
+        "url": "https://optronis.com/en/products/cycloneplus-65/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT4521",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "29.5 mm",
+    "pixel_um": 4.5,
+    "res_w": 5120,
+    "res_h": 4096,
+    "res_text": "5120x4096",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "21.0",
+    "camera_count": 6,
+    "brands": "OPTRONIS",
+    "series": "Cyclone; CycloneFiber; CyclonePlus",
+    "camera_models": "OPTRONIS:Cyclone-21-230-C; OPTRONIS:Cyclone-21-230-M; OPTRONIS:CycloneFiber-21-C; OPTRONIS:CycloneFiber-21-M; OPTRONIS:CyclonePlus-21-C; OPTRONIS:CyclonePlus-21-M",
+    "sources": "optronis.com/en/machine-vision+detail",
+    "cameras": [
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-21-230-C",
+        "series": "Cyclone",
+        "interface": "CXP12",
+        "fps": 230.0,
+        "color": "Color",
+        "mp": 21.0,
+        "url": "https://optronis.com/en/products/cyclone-21-230/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-21-230-M",
+        "series": "Cyclone",
+        "interface": "CXP12",
+        "fps": 230.0,
+        "color": "Mono",
+        "mp": 21.0,
+        "url": "https://optronis.com/en/products/cyclone-21-230/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CycloneFiber-21-C",
+        "series": "CycloneFiber",
+        "interface": "CXP-over-Fiber",
+        "fps": 230.0,
+        "color": "Color",
+        "mp": 21.0,
+        "url": "https://optronis.com/en/products/cyclonefiber-21/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CycloneFiber-21-M",
+        "series": "CycloneFiber",
+        "interface": "CXP-over-Fiber",
+        "fps": 230.0,
+        "color": "Mono",
+        "mp": 21.0,
+        "url": "https://optronis.com/en/products/cyclonefiber-21/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-21-C",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 230.0,
+        "color": "Color",
+        "mp": 21.0,
+        "url": "https://optronis.com/en/products/cycloneplus-21/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-21-M",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 230.0,
+        "color": "Mono",
+        "mp": 21.0,
+        "url": "https://optronis.com/en/products/cycloneplus-21/"
+      }
+    ]
+  },
+  {
+    "sensor": "LUX19HS",
+    "chip_vendor_guess": "Luxima/Alexima",
+    "optical_format": "22.03 mm",
+    "pixel_um": 10.0,
+    "res_w": 1920,
+    "res_h": 1080,
+    "res_text": "1920x1080",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "2.0",
+    "camera_count": 5,
+    "brands": "OPTRONIS",
+    "series": "Cyclone; CycloneFiber; CyclonePlus",
+    "camera_models": "OPTRONIS:Cyclone-2-2000-C; OPTRONIS:Cyclone-2-2000-M; OPTRONIS:CycloneFiber-2-C; OPTRONIS:CycloneFiber-2-M; OPTRONIS:CyclonePlus-2-2000-C",
+    "sources": "optronis.com/en/machine-vision+detail",
+    "cameras": [
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-2-2000-C",
+        "series": "Cyclone",
+        "interface": "CXP12",
+        "fps": 2166.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://optronis.com/en/products/cycloneplus-2/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-2-2000-M",
+        "series": "Cyclone",
+        "interface": "CXP12",
+        "fps": 2166.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://optronis.com/en/products/cycloneplus-2/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CycloneFiber-2-C",
+        "series": "CycloneFiber",
+        "interface": "CXP-over-Fiber",
+        "fps": 2166.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://optronis.com/en/products/cyclonefiber-2/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CycloneFiber-2-M",
+        "series": "CycloneFiber",
+        "interface": "CXP-over-Fiber",
+        "fps": 2166.0,
+        "color": "Mono",
+        "mp": 2.0,
+        "url": "https://optronis.com/en/products/cyclonefiber-2/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-2-2000-C",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 2166.0,
+        "color": "Color",
+        "mp": 2.0,
+        "url": "https://optronis.com/en/products/cyclone-2-2000/"
+      }
+    ]
+  },
+  {
+    "sensor": "GMAX0505",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "18.1 mm",
+    "pixel_um": 2.5,
+    "res_w": 5120,
+    "res_h": 5120,
+    "res_text": "5120x5120",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "25.0",
+    "camera_count": 4,
+    "brands": "OPTRONIS",
+    "series": "Cyclone; CyclonePlus",
+    "camera_models": "OPTRONIS:Cyclone-25-150-C; OPTRONIS:Cyclone-25-150-M; OPTRONIS:CyclonePlus-25-C; OPTRONIS:CyclonePlus-25-M",
+    "sources": "optronis.com/en/machine-vision+detail",
+    "cameras": [
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-25-150-C",
+        "series": "Cyclone",
+        "interface": "CXP12",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://optronis.com/en/products/cyclone-25-150/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-25-150-M",
+        "series": "Cyclone",
+        "interface": "CXP12",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://optronis.com/en/products/cyclone-25-150/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-25-C",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 150.0,
+        "color": "Color",
+        "mp": 25.0,
+        "url": "https://optronis.com/en/products/cycloneplus-25/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-25-M",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 150.0,
+        "color": "Mono",
+        "mp": 25.0,
+        "url": "https://optronis.com/en/products/cycloneplus-25/"
+      }
+    ]
+  },
+  {
+    "sensor": "LUX13HS",
+    "chip_vendor_guess": "Luxima/Alexima",
+    "optical_format": "21.13 mm",
+    "pixel_um": 13.7,
+    "res_w": 1280,
+    "res_h": 860,
+    "res_text": "1280x860",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "1.0",
+    "camera_count": 4,
+    "brands": "OPTRONIS",
+    "series": "Cyclone; CyclonePlus",
+    "camera_models": "OPTRONIS:Cyclone-1-HS-M; OPTRONIS:Cyclone-1HS-C; OPTRONIS:CyclonePlus-1HS-C; OPTRONIS:CyclonePlus-1HS-M",
+    "sources": "optronis.com/en/machine-vision+detail",
+    "cameras": [
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-1-HS-M",
+        "series": "Cyclone",
+        "interface": "CXP12",
+        "fps": 3518.0,
+        "color": "Mono",
+        "mp": 1.0,
+        "url": "https://optronis.com/en/products/cyclone-1hs-3500/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-1HS-C",
+        "series": "Cyclone",
+        "interface": "CXP12",
+        "fps": 3518.0,
+        "color": "Color",
+        "mp": 1.0,
+        "url": "https://optronis.com/en/products/cyclone-1hs-3500/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-1HS-C",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 3518.0,
+        "color": "Color",
+        "mp": 1.0,
+        "url": "https://optronis.com/en/products/cycloneplus-1hs/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-1HS-M",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 3518.0,
+        "color": "Mono",
+        "mp": 1.0,
+        "url": "https://optronis.com/en/products/cycloneplus-1hs/"
+      }
+    ]
+  },
+  {
+    "sensor": "LUX51",
+    "chip_vendor_guess": "Luxima/Alexima",
+    "optical_format": "16.0 mm",
+    "pixel_um": 5.0,
+    "res_w": 2560,
+    "res_h": 1920,
+    "res_text": "2560x1920",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "5.0",
+    "camera_count": 4,
+    "brands": "OPTRONIS",
+    "series": "Cyclone; CyclonePlus",
+    "camera_models": "OPTRONIS:Cyclone-5-700-C; OPTRONIS:Cyclone-5-700-M; OPTRONIS:CyclonePlus-5-C; OPTRONIS:CyclonePlus-5-M",
+    "sources": "optronis.com/en/machine-vision+detail",
+    "cameras": [
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-5-700-C",
+        "series": "Cyclone",
+        "interface": "CXP-over-Fiber",
+        "fps": 693.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://optronis.com/en/products/cyclonefiber-5/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-5-700-M",
+        "series": "Cyclone",
+        "interface": "CXP-over-Fiber",
+        "fps": 693.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://optronis.com/en/products/cyclonefiber-5/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-5-C",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 693.0,
+        "color": "Color",
+        "mp": 5.0,
+        "url": "https://optronis.com/en/products/cycloneplus-5/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-5-M",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 693.0,
+        "color": "Mono",
+        "mp": 5.0,
+        "url": "https://optronis.com/en/products/cycloneplus-5/"
+      }
+    ]
+  },
+  {
+    "sensor": "GSPRINT5514",
+    "chip_vendor_guess": "Gpixel",
+    "optical_format": "30.46 mm",
+    "pixel_um": 5.5,
+    "res_w": 4608,
+    "res_h": 3072,
+    "res_text": "4608x3072",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "14.0",
+    "camera_count": 3,
+    "brands": "OPTRONIS",
+    "series": "CyclonePlus",
+    "camera_models": "OPTRONIS:CyclonePlus-14-C; OPTRONIS:CyclonePlus-14-M; OPTRONIS:CyclonePlus-14-UV",
+    "sources": "optronis.com/en/machine-vision+detail",
+    "cameras": [
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-14-C",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 312.0,
+        "color": "Color",
+        "mp": 14.0,
+        "url": "https://optronis.com/en/products/cycloneplus-14-gsprint5514/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-14-M",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 312.0,
+        "color": "Mono",
+        "mp": 14.0,
+        "url": "https://optronis.com/en/products/cycloneplus-14-gsprint5514/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-14-UV",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 312.0,
+        "color": "Mono",
+        "mp": 14.0,
+        "url": "https://optronis.com/en/products/cycloneplus-14-gsprint5514/"
+      }
+    ]
+  },
+  {
+    "sensor": "LUX160",
+    "chip_vendor_guess": "Luxima/Alexima",
+    "optical_format": "22.56 mm",
+    "pixel_um": 3.9,
+    "res_w": 4672,
+    "res_h": 3416,
+    "res_text": "4672x3416",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "16.0",
+    "camera_count": 2,
+    "brands": "OPTRONIS",
+    "series": "Cyclone",
+    "camera_models": "OPTRONIS:Cyclone-16-300-C; OPTRONIS:Cyclone-16-300-M",
+    "sources": "optronis.com/en/machine-vision+detail",
+    "cameras": [
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-16-300-C",
+        "series": "Cyclone",
+        "interface": "CXP12",
+        "fps": 284.0,
+        "color": "Color",
+        "mp": 16.0,
+        "url": "https://optronis.com/en/products/cyclone-16-300/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "Cyclone-16-300-M",
+        "series": "Cyclone",
+        "interface": "CXP12",
+        "fps": 284.0,
+        "color": "Mono",
+        "mp": 16.0,
+        "url": "https://optronis.com/en/products/cyclone-16-300/"
+      }
+    ]
+  },
+  {
+    "sensor": "LUX9506",
+    "chip_vendor_guess": "Luxima/Alexima",
+    "optical_format": "30.55 mm",
+    "pixel_um": 6.5,
+    "res_w": 4096,
+    "res_h": 2304,
+    "res_text": "4096x2304",
+    "shutter_variants": "Global",
+    "color_variants": "Color; Mono",
+    "mp_variants": "9.0",
+    "camera_count": 2,
+    "brands": "OPTRONIS",
+    "series": "CyclonePlus",
+    "camera_models": "OPTRONIS:CyclonePlus-9-C; OPTRONIS:CyclonePlus-9-M",
+    "sources": "optronis.com/en/machine-vision+detail",
+    "cameras": [
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-9-C",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 509.0,
+        "color": "Color",
+        "mp": 9.0,
+        "url": "https://optronis.com/en/products/cycloneplus-9/"
+      },
+      {
+        "brand": "OPTRONIS",
+        "model": "CyclonePlus-9-M",
+        "series": "CyclonePlus",
+        "interface": "CXP12",
+        "fps": 509.0,
+        "color": "Mono",
+        "mp": 9.0,
+        "url": "https://optronis.com/en/products/cycloneplus-9/"
+      }
+    ]
+  }
+]

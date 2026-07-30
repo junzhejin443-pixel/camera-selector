@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>相机对比 · 工业相机选型器</title>
+  <link rel="stylesheet" href="css/app.css" />
+  <link rel="stylesheet" href="css/compare.css" />
+</head>
+<body>
+  <div class="app compare-app">
+    <header class="header">
+      <h1>工业相机选型器 <span>对比</span></h1>
+      <nav class="top-nav">
+        <a href="index.html">选型浏览</a>
+        <a href="compare.html" class="active">机型对比</a>
+      </nav>
+      <div class="spacer"></div>
+      <div class="stat-pills">
+        <span class="pill">基准 + 候选<span id="cmp-n">0</span></span>
+      </div>
+    </header>
+
+    <div class="compare-layout">
+      <!-- Left: pick base + candidates -->
+      <aside class="cmp-side">
+        <section class="cmp-card">
+          <div class="cmp-step">1</div>
+          <h2>选定基准型号</h2>
+          <p class="hint">先选一款要对比的参考相机</p>
+          <input
+            id="base-q"
+            type="search"
+            placeholder="搜索品牌 / 型号，如 Basler ace 或 IMX250…"
+            autocomplete="off"
+          />
+          <div id="base-suggest" class="suggest-list" hidden></div>
+          <div id="base-card" class="base-empty">尚未选择基准机型</div>
+        </section>
+
+        <section class="cmp-card">
+          <div class="cmp-step">2</div>
+          <h2>找相近机型</h2>
+          <p class="hint">按芯片 / 分辨率 / 品牌等推荐候选</p>
+          <div class="criteria">
+            <label class="crit"><input type="checkbox" id="c-chip" checked /> 同芯片</label>
+            <label class="crit"><input type="checkbox" id="c-res" checked /> 分辨率接近</label>
+            <label class="crit"><input type="checkbox" id="c-brand" /> 同品牌</label>
+            <label class="crit"><input type="checkbox" id="c-iface" /> 同接口</label>
+            <label class="crit"><input type="checkbox" id="c-class" checked /> 同大类</label>
+          </div>
+          <div class="field-row tight">
+            <div class="field">
+              <label>分辨率容差</label>
+              <select id="c-res-tol">
+                <option value="0.1">±10%</option>
+                <option value="0.2" selected>±20%</option>
+                <option value="0.35">±35%</option>
+                <option value="0.5">±50%</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>最多推荐</label>
+              <select id="c-limit">
+                <option value="12">12</option>
+                <option value="20" selected>20</option>
+                <option value="40">40</option>
+              </select>
+            </div>
+          </div>
+          <button type="button" class="btn primary block" id="btn-find" disabled>查找相似机型</button>
+        </section>
+
+        <section class="cmp-card flex-grow">
+          <div class="cmp-step">3</div>
+          <h2>加入对比 <span class="muted" id="cand-hint">最多 5 款</span></h2>
+          <div id="cand-list" class="cand-list">
+            <div class="empty-hint">选定基准并查找后，在此勾选要对比的机型</div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn primary" id="btn-run" disabled>生成对比表</button>
+            <button type="button" class="btn" id="btn-clear">清空候选</button>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Right: comparison matrix -->
+      <main class="cmp-main">
+        <div id="cmp-placeholder" class="cmp-placeholder">
+          <div class="placeholder-art">
+            <div class="ph-card base">基准</div>
+            <div class="ph-vs">VS</div>
+            <div class="ph-card">A</div>
+            <div class="ph-card">B</div>
+            <div class="ph-card">C</div>
+          </div>
+          <h2>参数差异对比</h2>
+          <p>
+            选定<strong>基准型号</strong>后，可按<strong>同芯片</strong>、<strong>分辨率接近</strong>、
+            <strong>同品牌</strong>等条件推荐相近机型，再横向对比规格差异。
+          </p>
+          <ul class="ph-points">
+            <li>相同参数灰显，不同参数高亮</li>
+            <li>数值类标注更高 / 更低（相对基准）</li>
+            <li>支持导出对比 CSV</li>
+          </ul>
+        </div>
+
+        <div id="cmp-result" class="cmp-result" hidden>
+          <div class="cmp-toolbar">
+            <div>
+              <strong id="cmp-title">对比结果</strong>
+              <span class="muted" id="cmp-sub"></span>
+            </div>
+            <div class="toolbar-actions">
+              <label class="check-label inline">
+                <input type="checkbox" id="only-diff" checked />
+                只看有差异的参数
+              </label>
+              <button type="button" class="btn" id="btn-export-cmp">导出 CSV</button>
+            </div>
+          </div>
+          <div class="diff-wrap">
+            <table class="diff-table" id="diff-table"></table>
+          </div>
+          <div class="legend">
+            <span><i class="lg same"></i> 相同</span>
+            <span><i class="lg diff"></i> 不同</span>
+            <span><i class="lg up"></i> 高于基准</span>
+            <span><i class="lg down"></i> 低于基准</span>
+            <span><i class="lg base"></i> 基准列</span>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="js/shared.js"></script>
+  <script src="js/compare.js"></script>
+</body>
+</html>

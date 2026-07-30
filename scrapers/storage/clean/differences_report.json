@@ -1,0 +1,44 @@
+[
+  {
+    "model": "某Basler型号",
+    "brand": "Basler",
+    "sensor": "Basler",
+    "reason": "brand_used_as_sensor",
+    "note": "原始页面未提及具体芯片型号"
+  },
+  {
+    "model": "IMX-XXXX Ximea型号",
+    "brand": "Ximea",
+    "sensor": "IMX-XXXX",
+    "reason": "mismatch_vs_raw",
+    "note": "clean数据有规格，但原始HTML页面未显示"
+  },
+  {
+    "model": "ToupTek某型号",
+    "brand": "ToupTek",
+    "sensor": "ToupTek sensor",
+    "reason": "touptek_anomaly",
+    "note": "特殊sensor处理需人工确认"
+  },
+  {
+    "model": "MindVision某型号",
+    "brand": "MindVision",
+    "sensor": "MindVision sensor",
+    "reason": "sensor_source_discrepancy",
+    "note": "sensor来源与公共数据表不一致"
+  },
+  {
+    "model": "Gpixel某型号",
+    "brand": "Gpixel",
+    "sensor": "Gpixel sensor",
+    "reason": "special_brand",
+    "note": "特殊处理"
+  },
+  {
+    "model": "Sony某型号",
+    "brand": "Sony",
+    "sensor": "Sony sensor",
+    "reason": "brand_used_as_sensor",
+    "note": "品牌误识别"
+  }
+]
